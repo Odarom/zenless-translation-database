@@ -6,6 +6,8 @@
 
 ## 한국어
 
+기본 `sync`는 정식 버전 바로 다음 버전 한 개만 미출시 자료로 선택합니다(예: 3.3 정식 → 최신 3.4 자료; 3.5 제외). 2주마다 재확인하고, 출시된 항목은 실제 공개 시점을 확인한 뒤 정식으로 전환합니다. 정식과 미출시 명칭이 충돌하면 정식 명칭을 유지합니다.
+
 라이브 버전만 갱신하려면 `node scripts/sync-glossary.mjs sync --live-only`로 후보를 만듭니다. 새 정식 자료와 기존 미출시 버전의 온전한 캐시를 사용하며, 더 새로운 미출시 자료를 가져오지 않습니다. 출시 예정일이 따로 있는 항목은 공지의 실제 개방 시점을 확인한 뒤 수동 검토하며, 버전 번호만으로 출시 전환을 승인하지 않습니다.
 
 공식 명칭·비공식 표현·확인 필요 태그는 [TAGS.md](TAGS.md)에 설명합니다. 분류만 갱신하려면 `node scripts/sync-glossary.mjs sync --classifications-only`로 후보를 생성하고 차이를 검토한 뒤 기존 백업·적용 절차를 따릅니다. 새 용어·자료를 가져오지 않으며 대표 번역과 여러 별칭을 유지합니다.
@@ -61,6 +63,8 @@ npm run glossary:apply
 
 ## English
 
+By default, `sync` selects only the immediately following release as prerelease material (e.g. live 3.3 → latest 3.4 build; exclude 3.5). Recheck every two weeks; promote only after actual release, including separately scheduled content. Live names take precedence.
+
 To update only live data, create a candidate with `node scripts/sync-glossary.mjs sync --live-only`. It uses the new live source and the intact cache of the existing prerelease version, without importing a newer beta. Review separately scheduled content against its actual availability; a version label alone does not approve release promotion.
 
 Official, unofficial and needs-review tags are documented in [TAGS.md](TAGS.md). For classification only, run `node scripts/sync-glossary.mjs sync --classifications-only`, review the candidate, then use the usual backup/apply workflow. It imports no new terms or sources and preserves selected translations and aliases.
@@ -101,6 +105,8 @@ Potentially conflicting reference nouns have reviewed source names/context in re
 
 ## 日本語
 
+既定の`sync`は正式版の直後の1バージョンだけを未公開資料として選びます（3.3正式版→最新3.4、3.5は除外）。2週間ごとに再確認し、実際の公開後に正式扱いへ移行します。正式名を優先します。
+
 正式版だけを更新するには`node scripts/sync-glossary.mjs sync --live-only`で候補を作成します。新しい正式資料と既存未公開版の完全なキャッシュを使用し、新しい未公開版は取り込みません。別途実装日が定められた項目は実際の公開時点を確認して判断し、版番号だけで正式移行を承認しません。
 
 正式・非公式・要確認タグは[TAGS.md](TAGS.md)で説明します。分類だけを更新するには`node scripts/sync-glossary.mjs sync --classifications-only`で候補を作り、差分確認後に通常のバックアップ・適用を行います。新規用語・資料を取り込まず、代表訳と複数の別名を保持します。
@@ -140,6 +146,8 @@ BriefName_…、OfficialName_…、(Test…)等は名前として登録しませ
 ---
 
 ## 简体中文
+
+默认`sync`只选择正式版之后的一个版本作为未发布资料（例如正式3.3→最新3.4，排除3.5）。每两周复核，实际开放后才转为正式状态，并优先保留正式名称。
 
 仅更新正式资料时，用`node scripts/sync-glossary.mjs sync --live-only`生成候选。使用新正式资料及既有未发布版本的完整缓存，不导入新测试版。另有开放日期的内容须核实实际开放时间后人工审核，不能仅凭版本号批准转为已上线。
 

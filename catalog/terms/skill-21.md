@@ -1,6 +1,6 @@
-# 스킬·패시브 / Skills and passives / スキル・パッシブ / 技能与被动 (21/21)
+# 스킬·패시브 / Skills and passives / スキル・パッシブ / 技能与被动 (21/23)
 
-[←](./skill-20.md) · [분류 / Categories / 分類 / 分类](../BROWSE.md) · [전체 / Index / 全件 / 全部](../INDEX.md)
+[←](./skill-20.md) · [분류 / Categories / 分類 / 分类](../BROWSE.md) · [전체 / Index / 全件 / 全部](../INDEX.md) · [→](./skill-22.md)
 
 [한국어](#한국어) · [English](#english) · [日本語](#日本語) · [简体中文](#简体中文)
 
@@ -1431,4 +1431,94 @@ One ID represents one concept. Names, input aliases and community-style output h
 - 출처 / Sources / 出典 / 来源: [1](https://static.nanoka.cc/zzz/3.3/ko/character/1011.json) · [2](https://static.nanoka.cc/zzz/3.3/en/character/1011.json) · [3](https://static.nanoka.cc/zzz/3.3/ja/character/1011.json) · [4](https://static.nanoka.cc/zzz/3.3/zh/character/1011.json)
 
 
-[←](./skill-20.md) · [분류 / Categories / 分類 / 分类](../BROWSE.md) · [전체 / Index / 全件 / 全部](../INDEX.md)
+### skill:1071:assist:3
+
+| 한국어 | English | 日本語 | 简体中文 |
+|---|---|---|---|
+| 반격 지원: 철벽 제압 [공식 / Official / 正式 / 官方] | Counter Assist: Bastion Suppression [공식 / Official / 正式 / 官方] | カウンター支援：剛勇の覇道 [공식 / Official / 正式 / 官方] | 反制支援：铁壁压制 [공식 / Official / 正式 / 官方] |
+
+<details><summary>추가 언어 / More languages / その他の言語 / 其他语言</summary>
+
+| Language | Name |
+|---|---|
+| 繁體中文 (zh-Hant) | — |
+| Deutsch (de) | — |
+| Français (fr) | — |
+| Español (es) | — |
+| Português (pt) | — |
+| Русский (ru) | — |
+| ไทย (th) | — |
+| Tiếng Việt (vi) | — |
+| Bahasa Indonesia (id) | — |
+
+</details>
+
+- ID: skill:1071:assist:3 · Status: prerelease · autoUse: true
+- [태그 / Tags / タグ / 标签](../TAGS.md): 공식 / Official / 正式 / 官方
+- 입력 별칭 / Input aliases / 入力別名 / 输入别名 [공식 / Official / 正式 / 官方]: 반격 지원: 철벽 제압 · 반격지원:철벽제압 · 철벽 제압 · 철벽제압 · Counter Assist: Bastion Suppression · Bastion Suppression · カウンター支援：剛勇の覇道 · 剛勇の覇道 · 反制支援：铁壁压制 · 铁壁压制
+- 의미 / Meaning / 意味 / 含义: 젠레스 존 제로 skill 명칭. 동일 원본 항목의 언어별 표기를 연결함.
+- 적용 규칙 / Usage rule / 適用規則 / 使用规则: 해당 캐릭터의 전투·스킬 문맥에서 사용한다. 다른 캐릭터의 비슷한 이름이나 일반 문장과 혼동하지 않는다. 스킬 종류·구별되는 이름을 생략하거나 원문에 없는 입력·효과·수치를 추가하지 않는다.
+- 출처 / Sources / 出典 / 来源: [1](https://static.nanoka.cc/zzz/3.4.12+20888497/ko/character/1071.json) · [2](https://static.nanoka.cc/zzz/3.4.12+20888497/en/character/1071.json) · [3](https://static.nanoka.cc/zzz/3.4.12+20888497/ja/character/1071.json) · [4](https://static.nanoka.cc/zzz/3.4.12+20888497/zh/character/1071.json)
+
+
+### skill:1271:assist:3
+
+| 한국어 | English | 日本語 | 简体中文 |
+|---|---|---|---|
+| 반격 지원: 우렁찬 폭동 진압 [공식 / Official / 正式 / 官方] | Counter Assist: Thunderclap Suppressor [공식 / Official / 正式 / 官方] | カウンター支援：雷鳴鎮圧 [공식 / Official / 正式 / 官方] | 反制支援：惊雷镇暴 [공식 / Official / 正式 / 官方] |
+
+<details><summary>추가 언어 / More languages / その他の言語 / 其他语言</summary>
+
+| Language | Name |
+|---|---|
+| 繁體中文 (zh-Hant) | — |
+| Deutsch (de) | — |
+| Français (fr) | — |
+| Español (es) | — |
+| Português (pt) | — |
+| Русский (ru) | — |
+| ไทย (th) | — |
+| Tiếng Việt (vi) | — |
+| Bahasa Indonesia (id) | — |
+
+</details>
+
+- ID: skill:1271:assist:3 · Status: prerelease · autoUse: true
+- [태그 / Tags / タグ / 标签](../TAGS.md): 공식 / Official / 正式 / 官方
+- 입력 별칭 / Input aliases / 入力別名 / 输入别名 [공식 / Official / 正式 / 官方]: 반격 지원: 우렁찬 폭동 진압 · 반격지원:우렁찬폭동진압 · 우렁찬 폭동 진압 · 우렁찬폭동진압 · Counter Assist: Thunderclap Suppressor · Thunderclap Suppressor · カウンター支援：雷鳴鎮圧 · 雷鳴鎮圧 · 反制支援：惊雷镇暴 · 惊雷镇暴
+- 의미 / Meaning / 意味 / 含义: 젠레스 존 제로 skill 명칭. 동일 원본 항목의 언어별 표기를 연결함.
+- 적용 규칙 / Usage rule / 適用規則 / 使用规则: 해당 캐릭터의 전투·스킬 문맥에서 사용한다. 다른 캐릭터의 비슷한 이름이나 일반 문장과 혼동하지 않는다. 스킬 종류·구별되는 이름을 생략하거나 원문에 없는 입력·효과·수치를 추가하지 않는다.
+- 출처 / Sources / 出典 / 来源: [1](https://static.nanoka.cc/zzz/3.4.12+20888497/ko/character/1271.json) · [2](https://static.nanoka.cc/zzz/3.4.12+20888497/en/character/1271.json) · [3](https://static.nanoka.cc/zzz/3.4.12+20888497/ja/character/1271.json) · [4](https://static.nanoka.cc/zzz/3.4.12+20888497/zh/character/1271.json)
+
+
+### skill:1331:basic:4
+
+| 한국어 | English | 日本語 | 简体中文 |
+|---|---|---|---|
+| 일반 공격: 흩날리는 깃과 꽃 [공식 / Official / 正式 / 官方] | Basic Attack: Featherbloom [공식 / Official / 正式 / 官方] | 通常攻撃：花咲き羽落つ [공식 / Official / 正式 / 官方] | 普通攻击：落羽生花 [공식 / Official / 正式 / 官方] |
+
+<details><summary>추가 언어 / More languages / その他の言語 / 其他语言</summary>
+
+| Language | Name |
+|---|---|
+| 繁體中文 (zh-Hant) | — |
+| Deutsch (de) | — |
+| Français (fr) | — |
+| Español (es) | — |
+| Português (pt) | — |
+| Русский (ru) | — |
+| ไทย (th) | — |
+| Tiếng Việt (vi) | — |
+| Bahasa Indonesia (id) | — |
+
+</details>
+
+- ID: skill:1331:basic:4 · Status: prerelease · autoUse: false
+- [태그 / Tags / タグ / 标签](../TAGS.md): 공식 / Official / 正式 / 官方
+- 입력 별칭 / Input aliases / 入力別名 / 输入别名 [공식 / Official / 正式 / 官方]: 일반 공격: 흩날리는 깃과 꽃 · 일반공격:흩날리는깃과꽃 · 흩날리는 깃과 꽃 · 흩날리는깃과꽃 · Basic Attack: Featherbloom · Featherbloom · 通常攻撃：花咲き羽落つ · 花咲き羽落つ · 普通攻击：落羽生花 · 落羽生花
+- 의미 / Meaning / 意味 / 含义: 젠레스 존 제로 skill 명칭. 동일 원본 항목의 언어별 표기를 연결함.
+- 적용 규칙 / Usage rule / 適用規則 / 使用规则: 해당 캐릭터의 전투·스킬 문맥에서 사용한다. 다른 캐릭터의 비슷한 이름이나 일반 문장과 혼동하지 않는다. 스킬 종류·구별되는 이름을 생략하거나 원문에 없는 입력·효과·수치를 추가하지 않는다. 미출시 자료의 위치가 달라 기존 정식 스킬과 동일 명칭이므로 출시 후 위치를 재대조하기 전까지 자동 참조를 중지한다.
+- 출처 / Sources / 出典 / 来源: [1](https://static.nanoka.cc/zzz/3.4.12+20888497/ko/character/1331.json) · [2](https://static.nanoka.cc/zzz/3.4.12+20888497/en/character/1331.json) · [3](https://static.nanoka.cc/zzz/3.4.12+20888497/ja/character/1331.json) · [4](https://static.nanoka.cc/zzz/3.4.12+20888497/zh/character/1331.json)
+
+
+[←](./skill-20.md) · [분류 / Categories / 分類 / 分类](../BROWSE.md) · [전체 / Index / 全件 / 全部](../INDEX.md) · [→](./skill-22.md)

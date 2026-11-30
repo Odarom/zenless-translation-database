@@ -69,7 +69,7 @@ Language codes: `ko`, `en`, `ja`, `zh-CN`, `zh-Hant`, `de`, `fr`, `es`, `pt`, `r
 | `classification` | Classifies names, aliases and selected outputs separately as `official`, `unofficial` or `needs-review`. |
 | `tags` | Union of expression classifications in the concept. Use `classification` for individual expressions. |
 
-`live` does not imply official naming or publisher review. `prerelease` identifies existing unreleased material; `unspecified` means no release status was supplied. Preserve the source when a language has no name instead of inventing one. Meanings and rules retain their editorial language, currently mostly Korean.
+`live` does not imply official naming or publisher review. `prerelease` identifies existing unreleased material; `unspecified` means no confirmed release status. Missing source entries under review are exported as `unspecified` and `autoUse: false` for SDK compatibility; the full `zzz.json` retains `needs-review`. Preserve the source when a language has no name instead of inventing one. Meanings and rules retain their editorial language, currently mostly Korean.
 
 ## Request size and updates
 

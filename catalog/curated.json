@@ -3,6 +3,20 @@
   "description": "자동 수집 범위 밖의 게임 명칭을 출처와 대조해 보완한 항목. 커뮤니티 약어는 community.json에서 별도로 관리합니다.",
   "entries": [
     {
+      "id": "designation:enchainer",
+      "category": "combat-mechanic",
+      "aliases": ["결사", "Enchainer", "結使", "结使"],
+      "preferred": {"ko": "결사", "en": "Enchainer", "ja": "結使", "zh-CN": "结使"},
+      "meaning": "3.4 공식 소개에서 태양을 가져온 자에게 사용한 에이전트 분류 호칭.",
+      "rule": "게임에서 Enchainer 에이전트 분류를 뜻하는 문맥에 적용한다. 일반적인 단체 결사나 결사적 행동과 구별하고 단조(Armorer) 특성과 동일시하지 않는다. 원문의 성능이나 발동 조건을 보충하지 않는다.",
+      "status": "source-supported-curated",
+      "releaseVersion": "3.4",
+      "sourceVersion": "3.4",
+      "retrievedAt": "2026-11-30",
+      "sources": ["https://zenless.hoyoverse.com/ko-kr/news/167400", "https://zenless.hoyoverse.com/en-us/news/167400", "https://zenless.hoyoverse.com/ja-jp/news/167509", "https://zenless.hoyoverse.com/zh-cn/news/167400"],
+      "sourceNotes": "제작사 공개 소개의 네 언어 분류 명칭. 에이전트 개방 전까지 미출시 자료로 구분한다."
+    },
+    {
       "id": "mode:deadly-assault",
       "category": "game-mode",
       "aliases": [

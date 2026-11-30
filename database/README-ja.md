@@ -69,7 +69,7 @@ const glossary = db.prompt(candidates, {
 | `classification` | 名称・別名・現在の代表出力を個別に`official`・`unofficial`・`needs-review`で分類します。 |
 | `tags` | 概念内の表現分類の集合。個別表現は`classification`で確認します。 |
 
-`live`は正式名称や制作会社の監修を意味しません。`prerelease`は既存の未公開資料、`unspecified`は公開状態の指定なしです。対象言語に名称がなければ新作せず原文を維持します。意味・規則はDBの編集言語（現在は主に韓国語）を保ちます。
+`live`は正式名称や制作会社の監修を意味しません。`prerelease`は既存の未公開資料、`unspecified`は公開状態の未確定です。最新資料から消えた確認中の項目はSDK互換性のため`unspecified`、`autoUse: false`で提供し、完全版`zzz.json`では`needs-review`を維持します。対象言語に名称がなければ新作せず原文を維持します。意味・規則はDBの編集言語（現在は主に韓国語）を保ちます。
 
 ## リクエストサイズと更新
 

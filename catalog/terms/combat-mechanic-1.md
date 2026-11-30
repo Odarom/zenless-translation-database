@@ -231,4 +231,34 @@ One ID represents one concept. Names, input aliases and community-style output h
 - 출처 / Sources / 出典 / 来源: [1](https://git.mero.moe/dimbreath/ZenlessData/src/branch/master/TextMap/TextMap_ENOverwriteTemplateTb.json) · [2](https://git.mero.moe/dimbreath/ZenlessData/src/branch/master/TextMap/TextMap_KOOverwriteTemplateTb.json) · [3](https://git.mero.moe/dimbreath/ZenlessData/src/branch/master/TextMap/TextMap_JAOverwriteTemplateTb.json) · [4](https://git.mero.moe/dimbreath/ZenlessData/src/branch/master/TextMap/TextMapOverwriteTemplateTb.json)
 
 
+### designation:enchainer
+
+| 한국어 | English | 日本語 | 简体中文 |
+|---|---|---|---|
+| 결사 [공식 / Official / 正式 / 官方] | Enchainer [공식 / Official / 正式 / 官方] | 結使 [공식 / Official / 正式 / 官方] | 结使 [공식 / Official / 正式 / 官方] |
+
+<details><summary>추가 언어 / More languages / その他の言語 / 其他语言</summary>
+
+| Language | Name |
+|---|---|
+| 繁體中文 (zh-Hant) | — |
+| Deutsch (de) | — |
+| Français (fr) | — |
+| Español (es) | — |
+| Português (pt) | — |
+| Русский (ru) | — |
+| ไทย (th) | — |
+| Tiếng Việt (vi) | — |
+| Bahasa Indonesia (id) | — |
+
+</details>
+
+- ID: designation:enchainer · Status: prerelease · autoUse: true
+- [태그 / Tags / タグ / 标签](../TAGS.md): 공식 / Official / 正式 / 官方
+- 입력 별칭 / Input aliases / 入力別名 / 输入别名 [공식 / Official / 正式 / 官方]: 결사 · Enchainer · 結使 · 结使
+- 의미 / Meaning / 意味 / 含义: 3.4 공식 소개에서 태양을 가져온 자에게 사용한 에이전트 분류 호칭.
+- 적용 규칙 / Usage rule / 適用規則 / 使用规则: 게임에서 Enchainer 에이전트 분류를 뜻하는 문맥에 적용한다. 일반적인 단체 결사나 결사적 행동과 구별하고 단조(Armorer) 특성과 동일시하지 않는다. 원문의 성능이나 발동 조건을 보충하지 않는다.
+- 출처 / Sources / 出典 / 来源: [1](https://zenless.hoyoverse.com/ko-kr/news/167400) · [2](https://zenless.hoyoverse.com/en-us/news/167400) · [3](https://zenless.hoyoverse.com/ja-jp/news/167509) · [4](https://zenless.hoyoverse.com/zh-cn/news/167400)
+
+
 [분류 / Categories / 分類 / 分类](../BROWSE.md) · [전체 / Index / 全件 / 全部](../INDEX.md)

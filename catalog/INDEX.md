@@ -23,18 +23,23 @@ Use browser Find (Ctrl+F) for names in the four base languages and community out
 | ID | 한국어 | English | 日本語 | 简体中文 | 약어 / Shorthand / 略語 / 简称 | Status | Tags |
 |---|---|---|---|---|---|---|---|
 | [noun:3000007](terms/contextual-term-1.md#noun3000007) | \[감전\] | Shock | 「感電」 | \[感电\] |  | live | official |
+| [noun:1000053](terms/character-mechanic-1.md#noun1000053) | \[강세 박자\] | Accent Beat | 「アクセント」 | \[重音节拍\] |  | prerelease | official |
 | [noun:3000006](terms/contextual-term-1.md#noun3000006) | \[강타\] | Assault | 「強撃」 | \[强击\] |  | live | official |
 | [noun:3000037](terms/contextual-term-1.md#noun3000037) | \[강화 산탄\] | Enhanced Shotshells | 「強化散弾」 | \[强化霰弹\] |  | live | official |
+| [noun:3000043](terms/contextual-term-3.md#noun3000043) | \[검의\] | Blade Etiquette | 「剣儀」 | \[剑仪\] |  | prerelease | official |
 | [noun:1000029](terms/character-mechanic-1.md#noun1000029) | \[겨눠진 창\] | Unbridled Spear | 『槍術・穿貫の型』 | \[出枪式\] |  | live | official |
+| [noun:1000055](terms/character-mechanic-2.md#noun1000055) | \[격앙된 아리아\] | Rousing Aria | \[激情のアリア\] | \[激昂咏叹\] |  | prerelease | official |
 | [noun:1000021](terms/character-mechanic-1.md#noun1000021) | \[결산\] | Totalize | 「累算」 | \[决算\] |  | live | official |
 | [noun:3000024](terms/contextual-term-1.md#noun3000024) | \[결산\] | Totalize | 「累算」 | \[决算\] |  | live | official |
 | [noun:1000024](terms/character-mechanic-1.md#noun1000024) | \[골골골 에너지\] | Purr Energy | 「ゴロゴロパワー」 | \[呼噜能量\] |  | live | official |
 | [noun:1000016](terms/character-mechanic-1.md#noun1000016) | \[광역 사이클론\] | Sweeping Cyclone | 「竜巻」 | \[广域气旋\] |  | live | official |
 | [noun:1000015](terms/character-mechanic-1.md#noun1000015) | \[국소 사이클론\] | Condensed Cyclone | 「旋風」 | \[微域气旋\] |  | live | official |
+| [noun:3000044](terms/contextual-term-3.md#noun3000044) | \[극성 강타\] | Polarity Assault | 「極性強撃」 | \[极性强击\] |  | prerelease | official |
 | [noun:3000008](terms/contextual-term-1.md#noun3000008) | \[극성 혼돈\] | Polarity Disorder | 「極性混沌」 | \[极性紊乱\] |  | live | official |
 | [noun:3000025](terms/contextual-term-1.md#noun3000025) | \[급랭 충전\] | Flash Freeze Charge | 「急凍パワー」 | \[急冻充能\] |  | live | official |
 | [noun:1000013](terms/character-mechanic-1.md#noun1000013) | \[기술 격차\] | Tech Divide | 「技術格差」 | \[技术鸿沟\] |  | live | official |
 | [noun:3000036](terms/contextual-term-1.md#noun3000036) | \[기운\] | Adrenaline | 「アドレナリン」 | \[闪能\] |  | live | official |
+| [noun:1000059](terms/character-mechanic-2.md#noun1000059) | \[깃발 명령\] | \[Flag Order\] | 「旗槍の星」 | \[旗令\] |  | prerelease | official |
 | [noun:3000002](terms/contextual-term-1.md#noun3000002) | \[난개\] | Abloom | 「狂咲」 | \[异放\] |  | live | official |
 | [noun:3000004](terms/contextual-term-1.md#noun3000004) | \[난류\] | Vortex | 「乱流」 | \[乱流\] |  | live | official |
 | [noun:3000022](terms/contextual-term-1.md#noun3000022) | \[내리는 서리\] | Fallen Frost | 「落霜」 | \[落霜\] |  | live | official |
@@ -42,21 +47,29 @@ Use browser Find (Ctrl+F) for names in the four base languages and community out
 | [noun:1000032](terms/character-mechanic-1.md#noun1000032) | \[떠도는 빛\] | Floating Radiance | 「浮光」 | \[浮晖\] |  | live | official |
 | [noun:3000019](terms/contextual-term-1.md#noun3000019) | \[명심경\] | Enlightened Mind | 「澄心境」 | \[明心境\] |  | live | official |
 | [noun:3000009](terms/contextual-term-1.md#noun3000009) | \[몬스터 몰이\] | Gather Enemies | 集敵 | 聚怪 |  | live | official |
+| [noun:1000051](terms/character-mechanic-1.md#noun1000051) | \[무대 뒤 협주\] | Backstage Concerto | 「影の協奏」 | \[幕后协奏\] |  | prerelease | official |
 | [noun:2000002](terms/character-mechanic-1.md#noun2000002) | \[미아즈마 실드\] | Miasmic Shield | 「ミアズマシールド」 | \[秽盾\] |  | live | official |
 | [noun:1000039](terms/character-mechanic-1.md#noun1000039) | \[바람 에너지\] | Wind Energy | 「嵐力」 | \[风能\] |  | live | official |
 | [noun:1000040](terms/character-mechanic-1.md#noun1000040) | \[바람의 눈\] | Eye of the Storm | 「嵐の目」 | \[风眼\] |  | live | official |
 | [noun:2000006](terms/character-mechanic-1.md#noun2000006) | \[반격 지원\] | Counter Assist | 『カウンター支援』 | \[反制支援\] |  | live | official |
+| [noun:1000063](terms/character-mechanic-2.md#noun1000063) | \[백야\] | \[Eternal Day\] | 「不夜」 | \[极昼\] |  | prerelease | official |
 | [noun:1000047](terms/character-mechanic-1.md#noun1000047) | \[번염\] | Pyre | 「業火」 | \[燔焰\] |  | live | official |
 | [noun:3000013](terms/contextual-term-1.md#noun3000013) | \[범용형\] | Versatile | 汎用型 | 泛用型 |  | live | official |
+| [noun:1000050](terms/character-mechanic-1.md#noun1000050) | \[벼락불\] | Lightning Surge | 「紫電」 | \[掣电\] |  | prerelease | official |
 | [noun:1000031](terms/combat-mechanic-1.md#noun1000031) | \[변이\] | Refringe | 「昇華」 | \[异化\] |  | live | official |
 | [noun:3000012](terms/contextual-term-1.md#noun3000012) | \[빠른 교체\] | Quick Swap | 交代運用 | 速切 |  | live | official |
 | [noun:3000027](terms/contextual-term-1.md#noun3000027) | \[사냥꾼의 걸음\] | Hunter's Gait | 「猟歩」 | \[猎步\] |  | live | official |
+| [noun:1000045](terms/character-mechanic-1.md#noun1000045) | \[사냥의 서곡\] | Hunter's Overture | 「狩りの序曲」 | \[狩猎序曲\] |  | prerelease | official |
+| [noun:1000058](terms/character-mechanic-2.md#noun1000058) | \[사슬 톱니\] | \[Chain Teeth\] | 「輪刃の星」 | \[链齿\] |  | prerelease | official |
 | [noun:1000046](terms/character-mechanic-1.md#noun1000046) | \[산화 공격\] | Combustion Attack | 『焦熱攻撃』 | \[燃烧攻击\] |  | live | official |
 | [noun:1000035](terms/character-mechanic-1.md#noun1000035) | \[상변하는 시류\] | Phase Flow | 「相転時流」 | \[相变时流\] |  | live | official |
 | [noun:3000033](terms/contextual-term-1.md#noun3000033) | \[서리와 달 자세\] | Shimotsuki Stance | 「霜月の構え」 | \[霜月架势\] |  | live | official |
+| [noun:3000041](terms/contextual-term-3.md#noun3000041) | \[서릿발\] | Frostbite | 「霜寒」 | \[霜寒\] |  | prerelease | official |
 | [noun:1000026](terms/character-mechanic-1.md#noun1000026) | \[서프라이즈\] | Fright | 「ビックリ」 | \[惊吓\] |  | live | official |
 | [noun:1000042](terms/character-mechanic-1.md#noun1000042) | \[섬영\] | Shadowflash | 「シェード」 | \[烁影\] |  | live | official |
+| [noun:1000052](terms/character-mechanic-1.md#noun1000052) | \[성채 게이지\] | Starglow | 「シャイン」 | \[星耀值\] |  | prerelease | official |
 | [noun:1000038](terms/combat-mechanic-1.md#noun1000038) | \[속성 정화\] | Cleanse | 「清浄」 | \[净化\] |  | live | official |
+| [noun:1000054](terms/character-mechanic-2.md#noun1000054) | \[수호의 아리아\] | Guardian Aria | \[守護のアリア\] | \[守护咏叹\] |  | prerelease | official |
 | [noun:3000034](terms/contextual-term-1.md#noun3000034) | \[순행\] | Roaming | 「遊狩」 | \[巡游\] |  | live | official |
 | [noun:3000014](terms/contextual-term-1.md#noun3000014) | \[순환\] | Cycle | スキル回し | 循环 |  | live | official |
 | [noun:3000035](terms/contextual-term-1.md#noun3000035) | \[술법\] | Technique Point | 「術法値」 | \[术法值\] |  | live | official |
@@ -65,6 +78,8 @@ Use browser Find (Ctrl+F) for names in the four base languages and community out
 | [noun:1000019](terms/character-mechanic-1.md#noun1000019) | \[아지랑이\] | Mirage | 「陽炎」 | \[阳炎\] |  | live | official |
 | [noun:1000011](terms/character-mechanic-1.md#noun1000011) | \[약실 예열\] | Preheated Chamber | 「プレヒート」 | \[预热膛温\] |  | live | official |
 | [noun:3000001](terms/contextual-term-1.md#noun3000001) | \[에테르 장막\] | Ether Veil | 「エーテルベール」 | \[以太帷幕\] |  | live | official |
+| [noun:1000057](terms/character-mechanic-2.md#noun1000057) | \[염원의 불\] | \[Wishfire\] | \[願火\] | \[愿火\] |  | prerelease | official |
+| [noun:1000060](terms/character-mechanic-2.md#noun1000060) | \[염원의 핵\] | \[Wishcore\] | \[「願う心」\] | \[愿核\] |  | prerelease | official |
 | [noun:3000016](terms/contextual-term-1.md#noun3000016) | \[예리 피해\] | Sharp DMG | 「鋭撃ダメージ」 | \[锐化伤害\] |  | live | official |
 | [noun:3000040](terms/contextual-term-1.md#noun3000040) | \[예리\] | Sharpness | 「シャープネス」 | \[锐能\] |  | live | official |
 | [noun:3000010](terms/contextual-term-1.md#noun3000010) | \[오염\] | Contamination | 「浸透」 | \[浸染\] |  | live | official |
@@ -77,9 +92,12 @@ Use browser Find (Ctrl+F) for names in the four base languages and community out
 | [noun:1000022](terms/character-mechanic-1.md#noun1000022) | \[잔불\] | Cinderfire | 「残火」 | \[烬火\] |  | live | official |
 | [noun:1000037](terms/character-mechanic-1.md#noun1000037) | \[잔혹한 날\] | Remnant Edge | 「残鋭」 | \[残锋\] |  | live | official |
 | [noun:3000038](terms/contextual-term-1.md#noun3000038) | \[잔흔\] | Gash | 「残痕」 | \[残痕\] |  | live | official |
+| [noun:1000065](terms/character-mechanic-2.md#noun1000065) | \[정비\] | \[Tune-Up\] | \[整備\] | \[整备\] |  | prerelease | official |
 | [noun:3000029](terms/contextual-term-1.md#noun3000029) | \[제압 모드\] | Suppressive Mode | 「制圧モード」 | \[压制模式\] |  | live | official |
 | [noun:2000003](terms/character-mechanic-1.md#noun2000003) | \[제어 스킬\] | Control Skill | 『封殺スキル』 | \[控制技\] |  | live | official |
 | [noun:1000025](terms/character-mechanic-1.md#noun1000025) | \[젤리 어택\] | Pawpad Ambush | 「肉球ラッシュ」 | \[肉球突袭\] |  | live | official |
+| [noun:1000064](terms/character-mechanic-2.md#noun1000064) | \[중지일심\] | \[All Wishes United\] | 「夢を一つに」 | \[众愿一心\] |  | prerelease | official |
+| [noun:1000044](terms/character-mechanic-1.md#noun1000044) | \[즉흥 연주\] | Improvised Performance | 「即興演奏」 | \[即兴宣奏\] |  | prerelease | official |
 | [noun:1000036](terms/character-mechanic-1.md#noun1000036) | \[진홍 각인\] | Crimson Inscription | 「ブラッドエンブレム」 | \[猩红铭刻\] |  | live | official |
 | [noun:3000017](terms/contextual-term-1.md#noun3000017) | \[창술·회수\] | Converging Spear | 『槍術・円舞の型』 | \[敛枪式\] |  | live | official |
 | [noun:1000017](terms/character-mechanic-1.md#noun1000017) | \[채색\] | Chromatic Tint | 「彩色」 | \[赋彩\] |  | live | official |
@@ -97,8 +115,12 @@ Use browser Find (Ctrl+F) for names in the four base languages and community out
 | [noun:1000020](terms/character-mechanic-1.md#noun1000020) | \[플레어\] | Sunflare | 「増光」 | \[耀斑\] |  | live | official |
 | [noun:1000030](terms/character-mechanic-1.md#noun1000030) | \[하늘을 지키는 창\] | Aerial Patrol Spear | 「不落の構え」 | \[巡空枪势\] |  | live | official |
 | [noun:1000033](terms/character-mechanic-1.md#noun1000033) | \[허무\] | Voidflare | 「虚光」 | \[虚曜\] |  | live | official |
+| [noun:3000042](terms/contextual-term-3.md#noun3000042) | \[현묵\] | Auric Ink Point | 「玄墨値」 | \[玄墨值\] |  | prerelease | official |
 | [noun:3000003](terms/contextual-term-1.md#noun3000003) | \[혼돈\] | Disorder | 「混沌」 | \[紊乱\] |  | live | official |
 | [noun:1000018](terms/character-mechanic-1.md#noun1000018) | \[홍염\] | Solar Prominence | 「紅焔」 | \[日珥\] |  | live | official |
+| [noun:1000056](terms/character-mechanic-2.md#noun1000056) | \[화음 실드\] | Harmonic Shield | 「合奏の盾」 | \[和鸣护盾\] |  | prerelease | official |
+| [noun:1000062](terms/character-mechanic-2.md#noun1000062) | \[화형\] | \[Emberburst\] | \[燼滅\] | \[烬灭\] |  | prerelease | official |
+| [noun:1000061](terms/character-mechanic-2.md#noun1000061) | \[화흔\] | \[Embermark\] | 「燼痕」 | \[烬痕\] |  | prerelease | official |
 | [noun:1000034](terms/character-mechanic-1.md#noun1000034) | \[휘광\] | Luminize | 「耀変」 | \[耀变\] |  | live | official |
 | [talent:1331:4](terms/mindscape-name-4.md#talent13314) | 〈갈대숲의 바람〉 | "The Wind Between the Reeds" | 『葦間の風』 | 《苇间风》 |  | live | official |
 | [talent:1491:2](terms/mindscape-name-6.md#talent14912) | 〈고양이의 뜻대로〉 | "Feline Go-With-the-Flow" | 『猫のまにまに』 | 《猫的随波逐流》 |  | live | official |
@@ -149,6 +171,7 @@ Use browser Find (Ctrl+F) for names in the four base languages and community out
 | [weapon:12013](terms/w-engine-1.md#weapon12013) | 「아이덴티티」-베이스 | \[Identity\] Base | 「恒等式」-本格 | 「恒等式」-本格 |  | live | official |
 | [weapon:12014](terms/w-engine-1.md#weapon12014) | 「아이덴티티」-인플렉션 | \[Identity\] Inflection | 「恒等式」-変格 | 「恒等式」-变格 |  | live | official |
 | [talent:1361:2](terms/mindscape-name-5.md#talent13612) | 「에테르 비전」 | "Ether Vision" | 「エーテル・サイト」 | 「以太视域」 |  | live | official |
+| [monster:30058](terms/enemy-6.md#monster30058) | 「예언자」 | Prophet | 「予言者」 | 「预言家」 |  | prerelease | official |
 | [monster:30021](terms/enemy-3.md#monster30021) | 「오버로드 침식체·폼페이」 | Corrupted Overlord - Pompey | 「覇者侵蝕体・ポンペイ」 | 「霸主侵蚀体·庞培」 |  | live | official |
 | [talent:1201:1](terms/mindscape-name-3.md#talent12011) | 「왕성한 기합」 | "High Spirit" | 「意気揚々」 | 「意气风发」 |  | live | official |
 | [talent:1461:6](terms/mindscape-name-6.md#talent14616) | 「유심론」 | "Theory of the Heart" | 「有心説」 | 「有心论」 |  | live | official |
@@ -167,6 +190,7 @@ Use browser Find (Ctrl+F) for names in the four base languages and community out
 | [monster:300081](terms/enemy-5.md#monster300081) | 「티폰·슬러거」 | Typhon Slugger | 「テューポーン・スラッガー」 | 「提丰·重击者型」 |  | live | official |
 | [monster:30008](terms/enemy-2.md#monster30008) | 「티폰·챌린저」 | Typhon Challenger | 「テューポーン・チャレンジャー」 | 「提丰·挑战者型」 |  | live | official |
 | [monster:300083](terms/enemy-5.md#monster300083) | 「티폰·챌린저」 | Typhon Challenger | 「テューポーン・チャレンジャー」 | 「提丰·挑战者型」 |  | live | official |
+| [bangboo:54025](terms/bangboo-1.md#bangboo54025) | 「폼폼」 | Pom-Pom | 「パム」 | 「帕姆」 |  | prerelease | official |
 | [item:100941](terms/material-1.md#item100941) | 「햄스터 우리」 접근기 | Hamster Cage Pass | アクセサリ「ハムスターケージ」 | 「仓鼠笼」访问器 |  | live | official |
 | [talent:1461:2](terms/mindscape-name-6.md#talent14612) | 「흡광법」 | "Light Absorption Technique" | 「吸光法」 | 「汲光法」 |  | live | official |
 | [talent:1421:5](terms/mindscape-name-5.md#talent14215) | 「희귀한 시렌」 | "Thiren" | 「稀なるシリオン」 | 「稀人」 |  | live | official |
@@ -224,6 +248,10 @@ Use browser Find (Ctrl+F) for names in the four base languages and community out
 | [skill:1251:special:1](terms/skill-8.md#skill1251special1) | 강화 특수 스킬: 달에 걸린 해당화 | EX Special Attack: Moonlit Begonia | 強化特殊スキル：月上海棠 | 强化特殊技：月上海棠 |  | live | official |
 | [skill:1391:special:1](terms/skill-13.md#skill1391special1) | 강화 특수 스킬: 대호칠식·개조·산에서 내려온 맹호 | EX Special Attack: Tiger Seven Forms Alt - Mountain-Descending Savage Tiger | 強化特殊スキル：悪虎の型・山下り・改 | 强化特殊技：恶虎七式改·下山猛虎 |  | live | official |
 | [skill:1521:special:1](terms/skill-17.md#skill1521special1) | 강화 특수 스킬: 독니 | EX Special Attack: Venomous Bite | 強化特殊スキル：毒牙 | 强化特殊技：毒牙 |  | live | official |
+| [skill:1601:special:5](terms/skill-22.md#skill1601special5) | 강화 특수 스킬: 등불을 켜다·사라진 어둠 | EX Special Attack: Kindled Light - Fading Darkness | 強化特殊スキル：導くとうか灯火・闇の果て | 强化特殊技：燃灯·晦尽 |  | prerelease | official |
+| [skill:1601:special:6](terms/skill-22.md#skill1601special6) | 강화 특수 스킬: 등불을 켜다·사라진 어둠·개조 | EX Special Attack: Kindled Light - Fading Darkness (Modified) | 強化特殊スキル：導くとうか灯火・闇の果て（改） | 强化特殊技：燃灯·晦尽（改） |  | prerelease | official |
+| [skill:1601:special:7](terms/skill-22.md#skill1601special7) | 강화 특수 스킬: 등불을 켜다·영원의 횃불 | EX Special Attack: Kindled Light - Torch of Eternal Day | 強化特殊スキル：導くとうか灯火・とわ永遠のかがりび篝火 | 强化特殊技：燃灯·永昼之炬 |  | prerelease | official |
+| [skill:1331:special:2](terms/skill-22.md#skill1331special2) | 강화 특수 스킬: 떠오르는 치맛자락·낙하 습격 | EX Special Attack: Fluttering Frock - Plunge | 強化特殊スキル：スカートフロート・乱墜 | 强化特殊技：裙裾浮游·坠袭 |  | prerelease | official |
 | [skill:1121:special:1](terms/skill-4.md#skill1121special1) | 강화 특수 스킬: 만기를 알리는 주먹 | EX Special Attack: Cashflow Counter | 強化特殊スキル：債「拳」弁砕 | 强化特殊技：到期还拳 |  | live | official |
 | [skill:1501:special:2](terms/skill-17.md#skill1501special2) | 강화 특수 스킬: 망상에 빠지다 | EX Special Attack: Fall Into Delusion | 強化特殊スキル：モーソーに落ちて | 强化特殊技：坠入妄想 |  | live | official |
 | [skill:1371:special:3](terms/skill-12.md#skill1371special3) | 강화 특수 스킬: 먹과 함께 사라져라 | EX Special Attack: Ashen Ink Becomes Shadows | 強化特殊スキル：墨散影消 | 强化特殊技：墨烬影消 |  | live | official |
@@ -237,6 +265,9 @@ Use browser Find (Ctrl+F) for names in the four base languages and community out
 | [skill:1241:special:1](terms/skill-8.md#skill1241special1) | 강화 특수 스킬: 벅샷 연사 | EX Special Attack: Full Barrage | 強化特殊スキル：全弾連射 | 强化特殊技：全弹连射 |  | live | official |
 | [skill:1131:special:1](terms/skill-5.md#skill1131special1) | 강화 특수 스킬: 벌레 쫓기 | EX Special Attack: Fanning Mosquitoes | 強化特殊スキル：ハエたたき | 强化特殊技：扇走蚊虫 |  | live | official |
 | [skill:1481:special:4](terms/skill-16.md#skill1481special4) | 강화 특수 스킬: 보! | EX Special Attack: Paper! | 強化特殊スキル：パー！ | 强化特殊技：布！ |  | live | official |
+| [skill:1601:special:3](terms/skill-22.md#skill1601special3) | 강화 특수 스킬: 불타는 밤·긴 어둠의 끝 | EX Special Attack: Nightburn - Eternal Darkness's Demise | 『強化特殊スキル』：焼ける夜・永夜の終焉 | 强化特殊技：焚夜·长暗终焉 |  | prerelease | official |
+| [skill:1601:special:1](terms/skill-22.md#skill1601special1) | 강화 특수 스킬: 불타는 밤·아침 해 | EX Special Attack: Nightburn - Dawnrise | 強化特殊スキル：焼ける夜・暁の芽生え | 强化特殊技：焚夜·曦生 |  | prerelease | official |
+| [skill:1601:special:2](terms/skill-22.md#skill1601special2) | 강화 특수 스킬: 불타는 밤·아침 해·개조 | EX Special Attack: Nightburn - Dawnrise (Modified) | 『強化特殊スキル』：焼ける夜・暁の芽生え（改） | 强化特殊技：焚夜·曦生（改） |  | prerelease | official |
 | [skill:1501:special:3](terms/skill-17.md#skill1501special3) | 강화 특수 스킬: 빛의 속도로 입덕 | EX Special Attack: Instantly Hooked | 強化特殊スキル：秒でハマって | 强化特殊技：光速入坑 |  | live | official |
 | [skill:1031:special:1](terms/skill-1.md#skill1031special1) | 강화 특수 스킬: 빵빵한 사탕발림 포탄 | EX Special Attack: Stuffed Sugarcoated Bullet | 強化特殊スキル：シュガーボム・サンド | 强化特殊技：夹心糖衣炮弹 |  | live | official |
 | [skill:1451:special:1](terms/skill-15.md#skill1451special1) | 강화 특수 스킬: 사신 협주곡·여명 | EX Special Attack: Symphony of the Reaper - Daybreak | 強化特殊スキル：死神協奏曲・暁 | 强化特殊技：死神协奏曲·破晓 |  | live | official |
@@ -247,6 +278,7 @@ Use browser Find (Ctrl+F) for names in the four base languages and community out
 | [skill:1051:special:1](terms/skill-2.md#skill1051special1) | 강화 특수 스킬: 서리감기 | EX Special Attack: Frost Coil | 強化特殊スキル：氷霜 | 强化特殊技：缠霜 |  | live | official |
 | [skill:1321:special:2](terms/skill-11.md#skill1321special2) | 강화 특수 스킬: 속박식·최종형 | EX Special Attack: Binding Sunder - Final Form | 強化特殊スキル：縛裂式・終型 | 强化特殊技：束裂式·终型 |  | live | official |
 | [skill:1591:special:2](terms/skill-20.md#skill1591special2) | 강화 특수 스킬: 쇄옥 | EX Special Attack: Shattered Jade | 強化特殊スキル：砕け散る氷 | 强化特殊技：碎玉 |  | live | official |
+| [skill:1331:special:3](terms/skill-22.md#skill1331special3) | 강화 특수 스킬: 숙녀의 예법·우아한 선회 | EX Special Attack: Noblewoman - Twirl | 強化特殊スキル：淑女の作法・りんぶ輪舞 | 强化特殊技：淑女礼仪·翩旋 |  | prerelease | official |
 | [skill:1081:special:1](terms/skill-3.md#skill1081special1) | 강화 특수 스킬: 스위퍼 타임 | EX Special Attack: Clearance Time | 強化特殊スキル：スイーパー・タイム | 强化特殊技：清场时间 |  | live | official |
 | [skill:1281:special:3](terms/skill-9.md#skill1281special3) | 강화 특수 스킬: 아주아주 무거워 | EX Special Attack: Really Heavy | 強化特殊スキル：兆、重たい | 强化特殊技：非常重 |  | live | official |
 | [skill:1021:special:2](terms/skill-1.md#skill1021special2) | 강화 특수 스킬: 앙~칼진 기습! | EX Special Attack: Super Surprise Attack! | 強化特殊スキル：めちゃコワ奇襲！ | 强化特殊技：超~凶奇袭！ |  | live | official |
@@ -265,6 +297,7 @@ Use browser Find (Ctrl+F) for names in the four base languages and community out
 | [skill:1561:special:1](terms/skill-19.md#skill1561special1) | 강화 특수 스킬: 윈드 시어·정화 | EX Special Attack: Wind Shear - Purifying Rise | 強化特殊スキル：ウィンドシア・ルセント | 强化特殊技：风切变·扬清 |  | live | official |
 | [skill:1561:special:3](terms/skill-19.md#skill1561special3) | 강화 특수 스킬: 윈드 시어·폭풍의 눈 | EX Special Attack: Wind Shear - Eye of the Storm | 強化特殊スキル：ウィンドシア・ストームアイ | 强化特殊技：风切变·风暴眼 |  | live | official |
 | [skill:1531:special:2](terms/skill-18.md#skill1531special2) | 강화 특수 스킬: 윌리 스턴트 | EX Special Attack: Cool Wheelie | 強化特殊スキル：ウィリー・ビリー・アッパー | 强化特殊技：孤轮特技 |  | live | official |
+| [skill:1661:special:2](terms/skill-23.md#skill1661special2) | 강화 특수 스킬: 음률의 공명 | EX Special Attack: Seismic Chorus | 強化特殊スキル：旋律のきょうえん饗宴 | 强化特殊技：震律齐鸣 |  | prerelease | official |
 | [skill:1301:special:4](terms/skill-10.md#skill1301special4) | 강화 특수 스킬: 응축된 열에너지 | EX Special Attack: Heat Charge | 強化特殊スキル：蓄熱チャージ | 强化特殊技：蓄热充能 |  | live | official |
 | [skill:1531:special:3](terms/skill-18.md#skill1531special3) | 강화 특수 스킬: 이게 「그립」이다! | EX Special Attack: High-Traction Wheels | 強化特殊スキル：これが「グリップ」だ！ | 强化特殊技：抓地轮毂 |  | live | official |
 | [skill:1171:special:1](terms/skill-6.md#skill1171special1) | 강화 특수 스킬: 이글이글 쉐이킹 | EX Special Attack: Intense Heat Stirring Method | 強化特殊スキル：ヒートシェイキング・メソッド | 强化特殊技：灼热摇荡法 |  | live | official |
@@ -305,6 +338,8 @@ Use browser Find (Ctrl+F) for names in the four base languages and community out
 | [skill:1291:special:1](terms/skill-10.md#skill1291special1) | 강화 특수 스킬: 혼령 사냥·징벌 | EX Special Attack: Soul Hunter - Punishment | 強化特殊スキル：魂狩り・懲罰 | 强化特殊技：魂狩·惩戒 |  | live | official |
 | [skill:1151:special:1](terms/skill-5.md#skill1151special1) | 강화 특수 스킬: 홈런! | EX Special Attack: Home Run! | 強化特殊スキル：ホームラン！ | 强化特殊技：全垒打！ |  | live | official |
 | [skill:1571:special:3](terms/skill-19.md#skill1571special3) | 강화 특수 스킬: 화력 실험 | EX Special Attack: Explosive Experiment | 強化特殊スキル：ドッカン実験 | 强化特殊技：火力实验 |  | live | official |
+| [skill:1651:special:2](terms/skill-22.md#skill1651special2) | 강화 특수 스킬: 황혼의 사냥곡·레치타티보 | EX Special Attack: Nocturne Hunt - Recitative | 強化特殊スキル：よいやみのしゅりょうきょく宵闇の狩猟曲・レチタティーヴォ | 强化特殊技：暮夜猎曲·宣叙 |  | prerelease | official |
+| [skill:1651:special:3](terms/skill-22.md#skill1651special3) | 강화 특수 스킬: 황혼의 사냥곡·아리아 | EX Special Attack: Nocturne Hunt - Aria | 強化特殊スキル：よいやみのしゅりょうきょく宵闇の狩猟曲・アリア | 强化特殊技：暮夜猎曲·咏叹 |  | prerelease | official |
 | [skill:1191:special:1](terms/skill-7.md#skill1191special1) | 강화 특수 스킬: 휩쓸기 | EX Special Attack: Tail Swipe | 強化特殊スキル：一掃 | 强化特殊技：横扫 |  | live | official |
 | [skill:1591:special:1](terms/skill-20.md#skill1591special1) | 강화 특수 스킬: 흐트러진 옥 | EX Special Attack: Scattered Jade | 強化特殊スキル：乱れ舞う雪 | 强化特殊技：乱琼 |  | live | official |
 | [skill:1471:special:0](terms/skill-16.md#skill1471special0) | 강화 특수 스킬: 흔들리는 땅 | EX Special Attack: Earth Shaker | 強化特殊スキル：地鳴 | 强化特殊技：地动 |  | live | official |
@@ -323,6 +358,7 @@ Use browser Find (Ctrl+F) for names in the four base languages and community out
 | [talent:1061:1](terms/mindscape-name-1.md#talent10611) | 개방성 외상 | Open Trauma | 開放性損傷 | 开放性创伤 |  | live | official |
 | [talent:1281:5](terms/mindscape-name-4.md#talent12815) | 개인적인 취미 | Personal Hobbies | 個人的な趣味 | 私人爱好 |  | live | official |
 | [weapon:13001](terms/w-engine-1.md#weapon13001) | 거리의 슈퍼스타 | Street Superstar | ストリートスター | 街头巨星 |  | live | official |
+| [weapon:14165](terms/w-engine-3.md#weapon14165) | 거미가 남긴 악장 | Requiem Araneae | 蜘蛛の遺せる楽章 | 蛛蜕遗歌 |  | prerelease | official |
 | [talent:1481:5](terms/mindscape-name-6.md#talent14815) | 거짓말 | Lies | うそ | 谎话 |  | live | official |
 | [bangboo:54014](terms/bangboo-1.md#bangboo54014) | 걸리버 요원 | Agent Gulliver | ガリバー隊員 | 格列佛探员 |  | live | official |
 | [talent:1401:2](terms/mindscape-name-5.md#talent14012) | 검 끝의 세이지 | Sage at the Sword's Tip | 剣先のセージ | 剑尖的鼠尾草 |  | live | official |
@@ -333,10 +369,12 @@ Use browser Find (Ctrl+F) for names in the four base languages and community out
 | [bangboo:53015](terms/bangboo-1.md#bangboo53015) | 격투부 | Brawlerboo | カクトウボンプ | 格斗布 |  | live | official |
 | [noun:4000034](terms/contextual-term-2.md#noun4000034) | 격파 | Stun | 撃破 | 击破 |  | live | official |
 | [item:101011](terms/material-1.md#item101011) | 격파 부품 | Stun Component | 撃破キット | 击破组件 |  | live | official |
+| [designation:enchainer](terms/combat-mechanic-1.md#designationenchainer) | 결사 | Enchainer | 結使 | 结使 |  | prerelease | official |
 | [talent:1161:5](terms/mindscape-name-2.md#talent11615) | 결정권자 | Decision Maker | 決断を下す者 | 决策者 |  | live | official |
 | [monster:10006](terms/enemy-1.md#monster10006) | 경무장 엽병 | Light Jaeger | 軽装猟兵 | 轻装猎兵 |  | live | official |
 | [talent:1421:3](terms/mindscape-name-5.md#talent14213) | 경외기혈 | Non-Meridian Pressure Point | 天外経穴 | 经外奇穴 |  | live | official |
 | [talent:1541:6](terms/mindscape-name-7.md#talent15416) | 계속될 이야기 | To Be Continued | 物語は続く | 故事未完待续 |  | live | official |
+| [talent:1601:2](terms/mindscape-name-8.md#talent16012) | 계승자의 반기 | Heir's Rebel Flag | 継承者の反旗 | 继承者的叛旗 |  | prerelease | official |
 | [item:100221](terms/material-1.md#item100221) | 고급 강공 휘장 | Advanced Attack Certification Seal | 高級強攻認証バッジ | 高阶强攻认证章 |  | live | official |
 | [item:100222](terms/material-1.md#item100222) | 고급 격파 휘장 | Advanced Stun Certification Seal | 高級撃破認証バッジ | 高阶击破认证章 |  | live | official |
 | [item:100227](terms/material-1.md#item100227) | 고급 단조 휘장 | Advanced Armorer Certification Seal | 高級鋭御認証バッジ | 高阶锋御认证章 |  | live | official |
@@ -365,6 +403,7 @@ Use browser Find (Ctrl+F) for names in the four base languages and community out
 | [item:110513](terms/material-3.md#item110513) | 고차원 데이터: 부식된 집게 코어 | Higher Dimensional Data: Spiked Corruption Core | 高次元データ：蝕まれた刺 | 高维数据：淬刺蚀芯 |  | live | official |
 | [item:110510](terms/material-2.md#item110510) | 고차원 데이터: 오염된 겉날개 | Higher Dimensional Data: Miasmic Elytron | 高次元データ：穢れた鞘翅 | 高维数据：鞘翅秽种 |  | live | official |
 | [item:110507](terms/material-2.md#item110507) | 고차원 데이터: 잠습하는 그림자 | Higher Dimensional Data: Stealth Phantom | 高次元データ：奇襲する魅影 | 高维数据：潜袭魅影 |  | live | official |
+| [item:110517](terms/material-3.md#item110517) | 고차원 데이터: 저열한 꿈의 베일 | Higher Dimensional Data: Tattered Dreamveil | 高次元データ：朽ちた夢のベール | 高维数据：劣梦残纱 |  | prerelease | official |
 | [item:110509](terms/material-2.md#item110509) | 고차원 데이터: 죽음의 제벌 | Higher Dimensional Data: Mortal Cleave | 高次元データ：断命の除伐 | 高维数据：索命切割 |  | live | official |
 | [item:110502](terms/material-2.md#item110502) | 고차원 데이터: 진홍색 공포 | Higher Dimensional Data: Crimson Awe | 高次元データ：深紅の震慄 | 高维数据：殷红震慑 |  | live | official |
 | [item:110503](terms/material-2.md#item110503) | 고차원 데이터: 추격의 잔영 | Higher Dimensional Data: Ethereal Pursuit | 高次元データ：追襲の骸影 | 高维数据：追袭骸影 |  | live | official |
@@ -396,9 +435,12 @@ Use browser Find (Ctrl+F) for names in the four base languages and community out
 | [weapon:14143](terms/w-engine-2.md#weapon14143) | 구름을 헤친 빛 | Cloudcleave Radiance | 孤光彩雲 | 云霓孤光 |  | live | official |
 | [weapon:14114](terms/w-engine-2.md#weapon14114) | 구속된 자 | The Restrained | 拘縛されし者 | 拘缚者 |  | live | official |
 | [talent:1501:6](terms/mindscape-name-6.md#talent15016) | 구조체의 꿈 | Construct's Dream | 構造体の夢 | 构造体之梦 |  | live | official |
+| [noun:4000059](terms/contextual-term-3.md#noun4000059) | 군영 | Heroes | 仲間 | 群英 |  | prerelease | official |
 | [weapon:13111](terms/w-engine-1.md#weapon13111) | 굴착기-붉은 축 | Drill Rig - Red Axis | ドリルリグ-レッドシャフト | 旋钻机-赤轴 |  | live | official |
 | [combat:ultimate](terms/combat-action-1.md#combatultimate) | 궁극기 | Ultimate | 終結スキル | 终结技 | ko: 궁 · en: ult | live | official · unofficial |
 | [skill:1311:chain:1](terms/skill-10.md#skill1311chain1) | 궁극기: 〈환상 소나타〉 | Ultimate: "Fantasian Sonata" | 終結スキル：幻想のソナタ | 终结技：《幻想式奏鸣》 |  | live | official |
+| [skill:1601:chain:3](terms/skill-22.md#skill1601chain3) | 궁극기: 「소원, 만상을 다시 빚어내리」 | Ultimate: "This Wish, Shall Reshape the World" | 『終結スキル』：「この願い、万象をさいこう再構せん」 | 终结技：「此愿，重塑万象」 |  | prerelease | official |
+| [skill:1601:chain:1](terms/skill-22.md#skill1601chain1) | 궁극기: 「여정, 함께 나아가리」 | Ultimate: "Face the Road Ahead, Together" | 『終結スキル』：「この歩みは、未来へ進む」 | 终结技：「此行，共赴前路」 |  | prerelease | official |
 | [skill:1451:chain:1](terms/skill-15.md#skill1451chain1) | 궁극기: 거대한 갑옷, 진격! | Ultimate: Charge, Great Armor! | 終結スキル：突撃、デカ腕マン！ | 终结技：进击，大铠甲！ |  | live | official |
 | [skill:1481:chain:1](terms/skill-16.md#skill1481chain1) | 궁극기: 고객님의 번호가 정지되었습니다 | Ultimate: Service Stopped for Number Dialed | 終結スキル：あんたはサービス停止です！ | 终结技：拨打用户即刻停机 |  | live | official |
 | [skill:1461:chain:1](terms/skill-15.md#skill1461chain1) | 궁극기: 기계식 꽃밭·만개 | Ultimate: Clockwork Garden - Bloom! | 終結スキル：機巧ガーデン・開花！ | 终结技：机芯花园·绽放！ |  | live | official |
@@ -418,6 +460,7 @@ Use browser Find (Ctrl+F) for names in the four base languages and community out
 | [skill:1021:chain:1](terms/skill-1.md#skill1021chain1) | 궁극기: 발톱 강습 | Ultimate: Claw Smash | 終結スキル：クロースマッシュ | 终结技：刃爪强袭 |  | live | official |
 | [skill:1221:chain:1](terms/skill-8.md#skill1221chain1) | 궁극기: 번쩍이는 번개의 그림자 | Ultimate: Raiei Tenge | 終結スキル：雷影天華 | 终结技：雷影天华 |  | live | official |
 | [skill:1401:chain:1](terms/skill-13.md#skill1401chain1) | 궁극기: 별빛 피날레 | Ultimate: Starfall Finale | 終結スキル：降る星のフィナーレ | 终结技：星芒终章 |  | live | official |
+| [skill:1661:chain:1](terms/skill-23.md#skill1661chain1) | 궁극기: 별의 협주곡 | Ultimate: Stellar Concerto | 終結スキル：星々のコンチェルト | 终结技：星辰协奏曲 |  | prerelease | official |
 | [skill:1331:chain:1](terms/skill-11.md#skill1331chain1) | 궁극기: 비조의 송가 | Ultimate: Soaring Bird's Song | 終結スキル：鳥鳴讃歌 | 终结技：飞鸟鸣颂 |  | live | official |
 | [skill:1111:chain:1](terms/skill-4.md#skill1111chain1) | 궁극기: 빙글빙글 돌아라! | Ultimate: Go Go Go Go Go! | 終結スキル：回れ！回れ！！回れ！！！ | 终结技：转转转转转！ |  | live | official |
 | [skill:1141:chain:1](terms/skill-5.md#skill1141chain1) | 궁극기: 사명 완수 | Ultimate: Mission Complete | 終結スキル：使命を果たす | 终结技：不辱使命 |  | live | official |
@@ -430,6 +473,7 @@ Use browser Find (Ctrl+F) for names in the four base languages and community out
 | [skill:1551:chain:2](terms/skill-19.md#skill1551chain2) | 궁극기: 승리의 길 | Ultimate: Triumphant Return | 終結スキル：凱旋洋々 | 终结技：凯旋坦途 |  | live | official |
 | [skill:1291:chain:1](terms/skill-10.md#skill1291chain1) | 궁극기: 신을 모독한 자 | Ultimate: Blaspheme | 終結スキル：涜神せしもの | 终结技：渎神者 |  | live | official |
 | [skill:1511:chain:1](terms/skill-17.md#skill1511chain1) | 궁극기: 쏟아지는 별무리 | Ultimate: Meteor Shower | 終結スキル：流星ハンマー雨あられ | 终结技：流落星群 |  | live | official |
+| [skill:1651:chain:1](terms/skill-22.md#skill1651chain1) | 궁극기: 어제에 바치는 만가 | Ultimate: Requiem for Yesterday | 終結スキル：きのう昨日へ捧ぐばんか挽歌 | 终结技：致昨日的挽歌 |  | prerelease | official |
 | [skill:1501:chain:1](terms/skill-17.md#skill1501chain1) | 궁극기: 에너지 100% | Ultimate: 100% Energy | 終結スキル：元気満タン100パーセント！ | 终结技：元气百分百 |  | live | official |
 | [skill:1011:chain:1](terms/skill-1.md#skill1011chain1) | 궁극기: 엔진 과부하 | Ultimate: Overdrive Engine | 終結スキル：オーバードライブエンジン | 终结技：过载引擎 |  | live | official |
 | [skill:1211:chain:1](terms/skill-7.md#skill1211chain1) | 궁극기: 여왕의 시종들 | Ultimate: The Queen's Attendants | 終結スキル：女王の侍従たち | 终结技：女王的侍从们 |  | live | official |
@@ -519,6 +563,7 @@ Use browser Find (Ctrl+F) for names in the four base languages and community out
 | [talent:1421:6](terms/mindscape-name-5.md#talent14216) | 기혈론 | Meridian Theory | 気穴学 | 气穴论 |  | live | official |
 | [talent:1011:5](terms/mindscape-name-1.md#talent10115) | 길거리에서 쌓은 경험 | Street Experience | ストリートの経験 | 街头经验 |  | live | official |
 | [equipment:34100](terms/drive-disc-1.md#equipment34100) | 깃털에 얽힌 맹세 | Feathered Fate | 契る翼の運命 | 谶羽之誓 |  | live | official |
+| [talent:1651:2](terms/mindscape-name-8.md#talent16512) | 깊은 안개 속의 악몽 | Nightmare in the Mist | 霧の奥に潜む悪夢 | 雾霭深处的梦魇 |  | prerelease | official |
 | [talent:1081:1](terms/mindscape-name-1.md#talent10811) | 깜짝 등장 | Dazzling Entrance | 堂々登場 | 闪亮登场 |  | live | official |
 | [weapon:14150](terms/w-engine-2.md#weapon14150) | 껍데기 속 영혼 | Angel in the Shell | 殻の中の魂 | 壳中之灵 |  | live | official |
 | [talent:1351:5](terms/mindscape-name-5.md#talent13515) | 꼬리 게임 | Tail Game | 尻尾遊戯 | 尾巴游戏 |  | live | official |
@@ -549,6 +594,7 @@ Use browser Find (Ctrl+F) for names in the four base languages and community out
 | [weapon:14141](terms/w-engine-2.md#weapon14141) | 너구리의 7단 변신 | Metanukimorphosis | 狸の七変化 | 狸法七变化 |  | live | official |
 | [weapon:14151](terms/w-engine-2.md#weapon14151) | 네온사인 망상 | Neon Fantasies | 妄想ディスコテック | 霓虹妄想 |  | live | official |
 | [character:1021](terms/agent-1.md#character1021) | 네코마타 | Nekomata | 猫又 | 猫又 |  | live | official |
+| [talent:1661:5](terms/mindscape-name-8.md#talent16615) | 노래는 끝났지만 떠나지 않는 사람 | The Song Ends, but We Remain | 曲は終われど、人は去らず | 曲终人未散 |  | prerelease | official |
 | [monster:100151](terms/enemy-4.md#monster100151) | 노략꾼 | Looter | 強奪者 | 劫掠者 |  | live | official |
 | [character:1571](terms/agent-2.md#character1571) | 노르마 | Norma | ノルムー | 诺姆 |  | live | official |
 | [talent:1321:5](terms/mindscape-name-4.md#talent13215) | 노을처럼 붉은 실 | Crimson Threads Like the Dawn | 朝焼け色の糸 | 丹缕如霞 |  | live | official |
@@ -572,6 +618,7 @@ Use browser Find (Ctrl+F) for names in the four base languages and community out
 | [noun:4000008](terms/contextual-term-1.md#noun4000008) | 단색 주문 | Single-Color Order | 一色オーダー | 单色单 |  | live | official |
 | [specialty:armorer](terms/contextual-term-2.md#specialtyarmorer) | 단조 | Armorer | 鋭御 | 锋御 |  | live | official · unofficial |
 | [item:101016](terms/material-2.md#item101016) | 단조 부품 | Armorer Component | 鋭御キット | 锋御组件 |  | live | official |
+| [talent:1651:4](terms/mindscape-name-8.md#talent16514) | 달그림자 아래의 사냥 | Hunting by Moonlight | 月影の下の狩猟 | 月影之下的狩猎 |  | prerelease | official |
 | [equipment:33400](terms/drive-disc-1.md#equipment33400) | 달빛 기사의 칭송 | Moonlight Lullaby | 月光騎士の讃歌 | 月光骑士颂 |  | live | official |
 | [skill:1411:special:3](terms/skill-14.md#skill1411special3) | 달콤한 공포 | Sweet Scare | スイートパニック | 甜蜜惊吓 |  | live | official |
 | [talent:1611:3](terms/mindscape-name-8.md#talent16113) | 달콤한 선언 | Oath Written in Frosting | 砂糖で書かれた誓い | 糖霜宣言 |  | live | official |
@@ -626,10 +673,12 @@ Use browser Find (Ctrl+F) for names in the four base languages and community out
 | [skill:1621:dodge:1](terms/skill-20.md#skill1621dodge1) | 대시 공격: 실례합니다 | Dash Attack: Forgive My Rudeness | ダッシュ攻撃：失礼します | 冲刺攻击：失礼 |  | live | official |
 | [skill:1011:dodge:1](terms/skill-1.md#skill1011dodge1) | 대시 공격: 아크 블라스트 | Dash Attack: Taser Blast | ダッシュ攻撃：電弧斬り | 冲刺攻击：电弧斩 |  | live | official |
 | [skill:1641:dodge:1](terms/skill-21.md#skill1641dodge1) | 대시 공격: 앞으로 베기 | Dash Attack: Lunge | ダッシュ攻撃：前のめり | 冲刺攻击：倾身 |  | live | official |
+| [skill:1651:dodge:1](terms/skill-22.md#skill1651dodge1) | 대시 공격: 약탈 | Dash Attack: Plunder | ダッシュ攻撃：略奪 | 冲刺攻击：掠夺 |  | prerelease | official |
 | [skill:1021:dodge:2](terms/skill-1.md#skill1021dodge2) | 대시 공격: 어디 보는 거냐? | Dash Attack: Over Here! | ダッシュ攻撃：どこを見てるの？ | 冲刺攻击：你在看哪边？ |  | live | official |
 | [skill:1261:dodge:1](terms/skill-9.md#skill1261dodge1) | 대시 공격: 에지 점프 | Dash Attack: Edge Jump | ダッシュ攻撃：エッジ・ジャンプ | 冲刺攻击：刀刃跳 |  | live | official |
 | [skill:1581:dodge:1](terms/skill-19.md#skill1581dodge1) | 대시 공격: 예리한 빛 | Dash Attack: Keen Light | ダッシュ攻撃：光芒 | 冲刺攻击：锐芒 |  | live | official |
 | [skill:1051:dodge:1](terms/skill-2.md#skill1051dodge1) | 대시 공격: 요동치는 서릿발 | Dash Attack: Frostbloom Impact | ダッシュ攻撃：霜花疾駆 | 冲刺攻击：霜华突撼 |  | live | official |
+| [skill:1601:dodge:6](terms/skill-22.md#skill1601dodge6) | 대시 공격: 원정·그림자 영역 급습 | Dash Attack: Expedition - Shadowrealm Assault | ダッシュ攻撃：せいどう征道・影を穿つ | 冲刺攻击：巡征·影域穿袭 |  | prerelease | official |
 | [skill:1361:dodge:1](terms/skill-12.md#skill1361dodge1) | 대시 공격: 원혼의 귀환 | Dash Attack: Vengeful Specter | ダッシュ攻撃：怨魂返し | 冲刺攻击：怨魂返 |  | live | official |
 | [skill:1171:dodge:1](terms/skill-6.md#skill1171dodge1) | 대시 공격: 위험한 발효 | Dash Attack: Dangerous Fermentation | ダッシュ攻撃：アブない醸造 | 冲刺攻击：危险发酵式 |  | live | official |
 | [skill:1331:dodge:1](terms/skill-11.md#skill1331dodge1) | 대시 공격: 은빛 가시의 무곡 | Dash Attack: Silver Thorned Melody | ダッシュ攻撃：銀棘の円舞曲 | 冲刺攻击：银刺舞曲 |  | live | official |
@@ -645,12 +694,15 @@ Use browser Find (Ctrl+F) for names in the four base languages and community out
 | [skill:1491:dodge:1](terms/skill-16.md#skill1491dodge1) | 대시 공격: 치솟는 망치 | Dash Attack: Skyward Hammer | ダッシュ攻撃：スカイスマッシュ | 冲刺攻击：冲天锤 |  | live | official |
 | [skill:1371:dodge:1](terms/skill-12.md#skill1371dodge1) | 대시 공격: 하늘을 찌르는 기세 | Dash Attack: Skybreaker | ダッシュ攻撃：凌雲・破壊の術 | 冲刺攻击：凌云破 |  | live | official |
 | [skill:1191:dodge:6](terms/skill-7.md#skill1191dodge6) | 대시 공격: 한파 | Dash Attack: Cold Snap | ダッシュ攻撃：寒潮 | 冲刺攻击：寒潮 |  | live | official |
+| [skill:1601:dodge:1](terms/skill-22.md#skill1601dodge1) | 대시 공격: 허공을 찢고 | Dash Attack: Void Cleave | ダッシュ攻撃：こくうざんぱ虚空斬破 | 冲刺攻击：虚空斩进 |  | prerelease | official |
 | [skill:1261:dodge:2](terms/skill-9.md#skill1261dodge2) | 대시 공격: 허상 찌르기 | Dash Attack: Phantom Thrust | ダッシュ攻撃：虚像のつらぬき | 冲刺攻击：虚像突刺 |  | live | official |
+| [skill:1601:dodge:4](terms/skill-22.md#skill1601dodge4) | 대시 공격: 허와 실 역전 | Dash Attack: Reality Reversal | ダッシュ攻撃：きょじつはんてん虚実反転 | 冲刺攻击：虚实逆转 |  | prerelease | official |
 | [skill:1241:dodge:1](terms/skill-8.md#skill1241dodge1) | 대시 공격: 화력 기습 | Dash Attack: Firepower Offensive | ダッシュ攻撃：火力奇襲 | 冲刺攻击：火力奇袭 |  | live | official |
 | [skill:1241:dodge:2](terms/skill-8.md#skill1241dodge2) | 대시 공격: 화력 제압 | Dash Attack: Overwhelming Firepower | ダッシュ攻撃：火力制圧 | 冲刺攻击：火力压制 |  | live | official |
 | [skill:1041:dodge:2](terms/skill-2.md#skill1041dodge2) | 대시 공격: 화력 진압 | Dash Attack: Fire Suppression | ダッシュ攻撃：火力鎮圧 | 冲刺攻击：火力镇压 |  | live | official |
 | [skill:1511:dodge:1](terms/skill-17.md#skill1511dodge1) | 대시 공격: 회전하는 유성 | Dash Attack: Spinning Meteor | ダッシュ攻撃：くるくる流れ星 | 冲刺攻击：回转流星 |  | live | official |
 | [skill:1471:dodge:3](terms/skill-16.md#skill1471dodge3) | 대시 공격: 휘날리는 모래 | Dash Attack: Scattering Sands | ダッシュ攻撃：飛び礫 | 冲刺攻击：飞砂 |  | live | official |
+| [skill:1661:dodge:1](terms/skill-23.md#skill1661dodge1) | 대시 공격: 흩날리는 스텝 | Dash Attack: Musical Featherstep | ダッシュ攻撃：はねま羽根舞うステップ | 冲刺攻击：飘羽踏音 |  | prerelease | official |
 | [noun:3000032](terms/contextual-term-1.md#noun3000032) | 대시 베기 | Dashing Slash | ダッシュ斬撃 | 冲刺斩击 |  | live | official |
 | [skill:1191:dodge:1](terms/skill-6.md#skill1191dodge1) | 대시: 사냥 순행 | Dash: Roaming Hunt | ダッシュ：狩り遊ぶ | 冲刺：狩猎巡游 |  | live | official |
 | [talent:1401:3](terms/mindscape-name-5.md#talent14013) | 대칭주의 | Symmetrism | シンメトリー | 对称主义 |  | live | official |
@@ -670,6 +722,7 @@ Use browser Find (Ctrl+F) for names in the four base languages and community out
 | [monster:30051](terms/enemy-3.md#monster30051) | 도플갱어·스타라이트·빌리 | Doppelganger - Starlight - Billy | ドッペルゲンガー・スターライト・ビリー | 多佩冈亚·星徽·比利 |  | live | official |
 | [monster:300301](terms/enemy-5.md#monster300301) | 도플갱어·암연 징벌자 | Doppelganger - Abyssal Enforcer | ドッペルゲンガー・深淵の断罪者 | 多佩冈亚·暗渊惩戒者 |  | live | official |
 | [monster:30020](terms/enemy-3.md#monster30020) | 도플갱어·제인 | Doppelganger - Jane | ドッペルゲンガー・ジェーン | 多佩冈亚·简 |  | live | official |
+| [monster:30059](terms/enemy-6.md#monster30059) | 도플갱어·카프카 | Doppelganger - Kafka | ドッペルゲンガー・カフカ | 多佩冈亚·卡芙卡 |  | prerelease | official |
 | [monster:300401](terms/enemy-5.md#monster300401) | 도플갱어·코마노 마나토 | Doppelganger Komano Manato | ドッペルゲンガー・狛野真斗 | 多佩冈亚·狛野真斗 |  | live | official |
 | [monster:200241](terms/enemy-5.md#monster200241) | 도플갱어·펄크라 | Doppelganger - Pulchra | ドッペルゲンガー・プルクラ | 多佩冈亚·波可娜 |  | live | official |
 | [talent:1291:3](terms/mindscape-name-4.md#talent12913) | 독수독과 | Fruit of the Poisonous Tree | 毒樹の果実 | 毒树之果 |  | live | official |
@@ -694,6 +747,7 @@ Use browser Find (Ctrl+F) for names in the four base languages and community out
 | [weapon:13020](terms/w-engine-1.md#weapon13020) | 들끓는 가마솥 | The Simmering Pot | 炎々沸々鍋一丁 | 炎炙沸釜 |  | live | official |
 | [talent:1431:6](terms/mindscape-name-6.md#talent14316) | 등불의 바람 | Lantern Wish | ともし火の願い | 明灯愿 |  | live | official |
 | [combat:entry-skill](terms/combat-action-1.md#combatentry-skill) | 등장 스킬 | Entry Skill | 入場スキル | 登场技 |  | live | official |
+| [skill:1661:assist:0](terms/skill-23.md#skill1661assist0) | 등장 스킬: 별빛의 순간 | Entry Skill: Moment of Starglow | 入場スキル：スターが輝くとき | 登场技：星耀时刻 |  | prerelease | official |
 | [skill:1431:assist:0](terms/skill-14.md#skill1431assist0) | 등장 스킬: 비춰진 그림자 | Entry Skill: Illuminating Darkness | 入場スキル：鏡影 | 登场技：照影 |  | live | official |
 | [skill:1341:assist:0](terms/skill-11.md#skill1341assist0) | 등장 스킬: 서리 폭발 | Entry Skill: Burst of Frost | 入場スキル：霜奔る | 登场技：霜迸 |  | live | official |
 | [skill:1631:assist:3](terms/skill-21.md#skill1631assist3) | 등장 스킬: 소탕의 시간 | Entry Skill: Clear Out | 入場スキル：制圧開始 | 登场技：清场时刻 |  | live | official |
@@ -713,6 +767,7 @@ Use browser Find (Ctrl+F) for names in the four base languages and community out
 | [monster:100211](terms/enemy-4.md#monster100211) | 레이븐 드론·활성형 | Raven UAV - Activated | レイヴンドローン・活性型 | 渡鸦无人机·活化型 |  | live | official |
 | [monster:40003](terms/enemy-3.md#monster40003) | 레플리카·피의 청소부 | Rewritten - Sanguine Sweeper | レプリカ・血狩りの掃除屋 | 复写体·猎血清道夫 |  | live | official |
 | [bangboo:54016](terms/bangboo-1.md#bangboo54016) | 로빈 | Robin | ロビン | 罗宾 |  | live | official |
+| [character:1661](terms/agent-2.md#character1661) | 로빈 | Robin | ロビン | 知更鸟 |  | prerelease | official |
 | [talent:1311:5](terms/mindscape-name-4.md#talent13115) | 로프꾼과 현 | Proxy and Silk String | プロキシとワイヤー | 绳匠与丝弦 |  | live | official |
 | [item:201](terms/currency-1.md#item201) | 로프넷 신용 | Inter-Knot Credit | クレジット | 绳网信用 |  | live | official |
 | [monster:30003](terms/enemy-2.md#monster30003) | 록스프링 | Lockspring | ロックスプリング | 缄枢 |  | live | official |
@@ -761,8 +816,11 @@ Use browser Find (Ctrl+F) for names in the four base languages and community out
 | [community:m0w1-build](terms/community-1.md#communitym0w1-build) | 명함과 전용 W-엔진 1단계 | M0 with a signature W-Engine at overclock level 1 | M0W1 | M0W1 | ko: 명전 · en: M0W1 · ja: M0W1 · zh-CN: M0W1 | live | unofficial · needs-review |
 | [item:101](terms/currency-1.md#item101) | 모노크롬 | Monochrome | モノクローム | 菲林底片 |  | live | official |
 | [monster:20023](terms/enemy-2.md#monster20023) | 모르스 | Mors | モルス | 莫尔斯 |  | live | official |
+| [bangboo:54024](terms/bangboo-1.md#bangboo54024) | 몽유부 | Sleepwalkerboo | ムユウノボンプ | 梦游布 |  | prerelease | official |
+| [weapon:14160](terms/w-engine-3.md#weapon14160) | 몽환의 흑염 | Dragonfire Mirage | 夢幻の黒炎 | 蜃炎梦火 |  | prerelease | official |
 | [weapon:13017](terms/w-engine-1.md#weapon13017) | 묘운이 눈앞에 | Catty Luck | ニャン運到来 | 喵运当头 |  | live | official |
 | [talent:1341:6](terms/mindscape-name-4.md#talent13416) | 무가치도 가치다 | No Value Has Its Own Value | 値札のないもの | 无价亦是价值 |  | live | official |
+| [talent:1661:4](terms/mindscape-name-8.md#talent16614) | 무대 위와 무대 뒤 | Onstage and Backstage | 舞台の表と裏 | 台前与幕后 |  | prerelease | official |
 | [talent:1511:5](terms/mindscape-name-6.md#talent15115) | 무대 중앙 | Center Stage | ステージの中心で | 舞台中央 |  | live | official |
 | [talent:1171:2](terms/mindscape-name-2.md#talent11712) | 무료 사이즈 업 | Extra at No Additional Charge | お値段そのまま増量フェア | 加量不加价 |  | live | official |
 | [talent:1261:3](terms/mindscape-name-3.md#talent12613) | 무명인 | Anonymity | 名無し | 无名氏 |  | live | official |
@@ -814,6 +872,10 @@ Use browser Find (Ctrl+F) for names in the four base languages and community out
 | [skill:1621:special:4](terms/skill-21.md#skill1621special4) | 바람의 눈 | Eye of the Storm | 嵐の目 | 风眼 |  | live | official |
 | [combat:counter-assist](terms/combat-action-1.md#combatcounter-assist) | 반격 지원 | Counter Assist | カウンター支援 | 反制支援 |  | live | official |
 | [skill:1611:assist:4](terms/skill-20.md#skill1611assist4) | 반격 지원: 꿋꿋한 쇠붙이 | Counter Assist: Give Not an Inch of Steel | カウンター支援：すんてつ寸鉄も譲らず | 反制支援：寸铁不让 |  | live | official |
+| [skill:1661:assist:4](terms/skill-23.md#skill1661assist4) | 반격 지원: 끝없는 화음 | Counter Assist: Neverending Harmony | カウンター支援：終わらないハーモニー | 反制支援：不息和鸣 |  | prerelease | official |
+| [skill:1271:assist:3](terms/skill-21.md#skill1271assist3) | 반격 지원: 우렁찬 폭동 진압 | Counter Assist: Thunderclap Suppressor | カウンター支援：雷鳴鎮圧 | 反制支援：惊雷镇暴 |  | prerelease | official |
+| [skill:1071:assist:3](terms/skill-21.md#skill1071assist3) | 반격 지원: 철벽 제압 | Counter Assist: Bastion Suppression | カウンター支援：剛勇の覇道 | 反制支援：铁壁压制 |  | prerelease | official |
+| [skill:1601:assist:5](terms/skill-22.md#skill1601assist5) | 반격 지원: 희망의 보루 | Counter Assist: Bastion of Hope | カウンター支援：希望のとりで砦 | 反制支援：希望堡垒 |  | prerelease | official |
 | [character:1471](terms/agent-1.md#character1471) | 반악 | Banyue | 盤岳 | 般岳 |  | live | official |
 | [character:1421](terms/agent-1.md#character1421) | 반인호 | Pan Yinhu | 潘引壺 | 潘引壶 |  | live | official |
 | [talent:1121:1](terms/mindscape-name-2.md#talent11211) | 반작용력 | Reacting Force | 反作用力 | 反作用力 |  | live | official |
@@ -846,6 +908,7 @@ Use browser Find (Ctrl+F) for names in the four base languages and community out
 | [weapon:14133](terms/w-engine-2.md#weapon14133) | 별빛 꿈을 누비는 새 | Flight of Fancy | 鳥は夢へと羽ばたいて | 飞鸟星梦 |  | live | official |
 | [weapon:13004](terms/w-engine-1.md#weapon13004) | 별빛 엔진 | Starlight Engine | スターライトエンジン | 星徽引擎 |  | live | official |
 | [weapon:13108](terms/w-engine-1.md#weapon13108) | 별빛 엔진 레플리카 | Starlight Engine Replica | なんちゃってスターライトエンジン | 仿制星徽引擎 |  | live | official |
+| [equipment:34300](terms/drive-disc-1.md#equipment34300) | 별의 비석 | Monument of the Star | 星の碑 | 星之碑 |  | prerelease | official |
 | [noun:4000003](terms/contextual-term-1.md#noun4000003) | 병뚜껑 | Bottle Cap | キャップ | 瓶盖 |  | live | official |
 | [noun:4000018](terms/contextual-term-2.md#noun4000018) | 보강 | Charge Up | 闘志 | 蓄势 |  | live | official |
 | [noun:4000023](terms/contextual-term-2.md#noun4000023) | 보강 | Charge Up | 闘志 | 蓄势 |  | live | official |
@@ -877,12 +940,14 @@ Use browser Find (Ctrl+F) for names in the four base languages and community out
 | [bangboo:53013](terms/bangboo-1.md#bangboo53013) | 불량부 | Baddieboo | カチコミボンプ | 不良布 |  | live | official |
 | [talent:1621:3](terms/mindscape-name-8.md#talent16213) | 불면 동화 | Tales of Insomnia | 不眠の怪人 | 失眠奇谭 |  | live | official |
 | [equipment:32200](terms/drive-disc-1.md#equipment32200) | 불지옥 메탈 | Inferno Metal | 炎獄のヘヴィメタル | 炎狱重金属 |  | live | official |
+| [equipment:34400](terms/drive-disc-1.md#equipment34400) | 붉은 날개의 야상곡 | Bloodwing Nocturne | 紅き翼の夜想曲 | 赤翼夜曲 |  | prerelease | official |
 | [talent:1611:4](terms/mindscape-name-8.md#talent16114) | 붉은 달의 방황 | Crimson Moon Wanderer | 赤き月がさまよう | 赤月彷徨 |  | live | official |
 | [monster:10004](terms/enemy-1.md#monster10004) | 블라스트크롤러 | Blastcrawler | ブラストスパイダー | 雷蛛 |  | live | official |
 | [monster:930154](terms/enemy-5.md#monster930154) | 블라스트크롤러 | Blastcrawler | ブラストスパイダー | 雷蛛 |  | live | official |
 | [monster:930164](terms/enemy-6.md#monster930164) | 블라스트크롤러 | Blastcrawler | ブラストスパイダー | 雷蛛 |  | live | official |
 | [monster:100041](terms/enemy-4.md#monster100041) | 블라스트크롤러·에너지형 | Blastcrawler - Energized | ブラストスパイダー・蓄エネ型 | 雷蛛·蓄能型 |  | live | official |
 | [bangboo:53019](terms/bangboo-1.md#bangboo53019) | 블록부 | Bild N. Boolok | ブロックボンプ | 乐玩布 |  | live | official |
+| [talent:1651:3](terms/mindscape-name-8.md#talent16513) | 비극 끝의 떨리는 소리 | Twilight Trill | 悲劇の果てのトレモロ | 悲剧尽头的颤音 |  | prerelease | official |
 | [bangboo:54020](terms/bangboo-1.md#bangboo54020) | 비르크블리크 | Birkblick | ビャークブリック | 比克布利克 |  | live | official |
 | [talent:1451:1](terms/mindscape-name-6.md#talent14511) | 비밀 친구 | Secret Friend | 秘密の友達 | 秘密朋友 |  | live | official |
 | [character:1331](terms/agent-1.md#character1331) | 비비안 | Vivian | ビビアン | 薇薇安 |  | live | official |
@@ -901,6 +966,7 @@ Use browser Find (Ctrl+F) for names in the four base languages and community out
 | [combat:quick-assist](terms/combat-action-1.md#combatquick-assist) | 빠른 지원 | Quick Assist | クイック支援 | 快速支援 | ko: 빠지 · en: QA | live | official · unofficial |
 | [skill:1311:assist:0](terms/skill-10.md#skill1311assist0) | 빠른 지원: 〈하늘을 수놓은 불꽃〉 | Quick Assist: "One Luminous Sky" | クイック支援：一面の花火 | 快速支援：《一川烟火》 |  | live | official |
 | [skill:1131:assist:0](terms/skill-5.md#skill1131assist0) | 빠른 지원: 2인 세트 | Quick Assist: A Set for Two | クイック支援：2人前 | 快速支援：双人套餐 |  | live | official |
+| [skill:1651:assist:0](terms/skill-22.md#skill1651assist0) | 빠른 지원: 감상 | Quick Assist: Caress | クイック支援：たわむ戯れ | 快速支援：摩挲 |  | prerelease | official |
 | [skill:1261:assist:0](terms/skill-9.md#skill1261assist0) | 빠른 지원: 검은 가시 | Quick Assist: Dark Thorn | クイック支援：黒茨 | 快速支援：乌刺 |  | live | official |
 | [skill:1521:assist:0](terms/skill-17.md#skill1521assist0) | 빠른 지원: 경보 장치 | Quick Assist: Alarm System | クイック支援：なんかブザー鳴った？ | 快速支援：报警装置 |  | live | official |
 | [skill:1421:assist:0](terms/skill-14.md#skill1421assist0) | 빠른 지원: 고개를 들면 행운이 있을지니 | Quick Assist: Lift Your Gaze to Good Fortune | クイック支援：仰げば招福 | 快速支援：抬头见喜 |  | live | official |
@@ -920,6 +986,7 @@ Use browser Find (Ctrl+F) for names in the four base languages and community out
 | [skill:1141:assist:0](terms/skill-5.md#skill1141assist0) | 빠른 지원: 늑대 무리 | Quick Assist: Wolf Pack | クイック支援：群狼 | 快速支援：狼群 |  | live | official |
 | [skill:1581:assist:0](terms/skill-20.md#skill1581assist0) | 빠른 지원: 다시 태어난 깃털 | Quick Assist: Featherglow Rebirth | クイック支援：片翼の息吹 | 快速支援：片羽新生 |  | live | official |
 | [skill:1211:assist:0](terms/skill-7.md#skill1211assist0) | 빠른 지원: 두 박자의 알망드 | Quick Assist: Duple Meter Allemande | クイック支援：二拍子のアルマンド | 快速支援：二拍的阿勒芒德 |  | live | official |
+| [skill:1601:assist:0](terms/skill-22.md#skill1601assist0) | 빠른 지원: 두려움 없는 돌격 | Quick Assist: Fearless Aid | クイック支援：勇敢な加勢 | 快速支援：无畏驰援 |  | prerelease | official |
 | [skill:1411:assist:0](terms/skill-14.md#skill1411assist0) | 빠른 지원: 디저트 타임 | Quick Assist: Dessert Time | クイック支援：おやつの時間 | 快速支援：甜点时间 |  | live | official |
 | [skill:1321:assist:0](terms/skill-11.md#skill1321assist0) | 빠른 지원: 뜨거운 칼날 | Quick Assist: Fierce Blade | クイック支援：フィアース・ブレード | 快速支援：烈锋 |  | live | official |
 | [skill:1261:assist:1](terms/skill-9.md#skill1261assist1) | 빠른 지원: 루츠 점프 | Quick Assist: Lutz Jump | クイック支援：ルッツ・ジャンプ | 快速支援：勾手跳 |  | live | official |
@@ -945,11 +1012,13 @@ Use browser Find (Ctrl+F) for names in the four base languages and community out
 | [skill:1611:assist:0](terms/skill-20.md#skill1611assist0) | 빠른 지원: 액월의 재림 | Quick Assist: Return of the Dire Moon | クイック支援：きょうげつさいりん凶月再臨 | 快速支援：厄月再临 |  | live | official |
 | [skill:1401:assist:0](terms/skill-13.md#skill1401assist0) | 빠른 지원: 얼터네이트 스탭 | Quick Assist: Intertwined Stab | クイック支援：オルタナスラスト | 快速支援：交替穿刺 |  | live | official |
 | [skill:1241:assist:0](terms/skill-8.md#skill1241assist0) | 빠른 지원: 엄호 사격 | Quick Assist: Covering Shot | クイック支援：火力援護 | 快速支援：掩护射击 |  | live | official |
+| [skill:1601:assist:2](terms/skill-22.md#skill1601assist2) | 빠른 지원: 예기가 향하는 곳 | Quick Assist: Blade's Path | クイック支援：矛先の帰結 | 快速支援：锋芒所向 |  | prerelease | official |
 | [skill:1221:assist:0](terms/skill-8.md#skill1221assist0) | 빠른 지원: 우아한 참격 | Quick Assist: Blade of Elegance | クイック支援：風花斬り | 快速支援：风华斩 |  | live | official |
 | [skill:1381:assist:0](terms/skill-13.md#skill1381assist0) | 빠른 지원: 운간 방전 | Quick Assist: Cloud Flash | クイック支援：雲間の一閃 | 快速支援：云闪 |  | live | official |
 | [skill:1371:assist:0](terms/skill-12.md#skill1371assist0) | 빠른 지원: 유운의 그림자 | Quick Assist: Cloudstream Shadow | クイック支援：流雲影身 | 快速支援：流云影身 |  | live | official |
 | [skill:1641:assist:0](terms/skill-21.md#skill1641assist0) | 빠른 지원: 응급 처치 | Quick Assist: Emergency Aid | クイック支援：応急処置 | 快速支援：急救 |  | live | official |
 | [skill:1031:assist:0](terms/skill-1.md#skill1031assist0) | 빠른 지원: 응급 포격 | Quick Assist: Emergency Bombard | クイック支援：救急砲撃 | 快速支援：救急炮击 |  | live | official |
+| [skill:1661:assist:1](terms/skill-23.md#skill1661assist1) | 빠른 지원: 임시 등장 | Quick Assist: Last-Minute Entrance | クイック支援：飛び入りステージ | 快速支援：临时登场 |  | prerelease | official |
 | [skill:1291:assist:0](terms/skill-10.md#skill1291assist0) | 빠른 지원: 장송곡 | Quick Assist: Elegy | クイック支援：レクイエム | 快速支援：葬歌 |  | live | official |
 | [skill:1631:assist:0](terms/skill-21.md#skill1631assist0) | 빠른 지원: 전장 명령 | Quick Assist: Field Orders | クイック支援：前線指令 | 快速支援：火线调令 |  | live | official |
 | [skill:1501:assist:0](terms/skill-17.md#skill1501assist0) | 빠른 지원: 조각난 꿈 | Quick Assist: Shatter Fantasy | クイック支援：夢から夢へ | 快速支援：破碎幻梦 |  | live | official |
@@ -989,6 +1058,7 @@ Use browser Find (Ctrl+F) for names in the four base languages and community out
 | [talent:1641:4](terms/mindscape-name-8.md#talent16414) | 생명의 끝과 냉혹한 원더랜드 | Life's End and the Heartless Wonderland | 命の終りと無慈悲な楽園 | 生命尽头与冷酷仙境 |  | live | official |
 | [talent:1161:6](terms/mindscape-name-2.md#talent11616) | 생존자 | Survivor | 生き残り | 幸存者 |  | live | official |
 | [bangboo:54001](terms/bangboo-1.md#bangboo54001) | 샤크부 | Sharkboo | ガブットボンプ | 鲨牙布 |  | live | official |
+| [talent:1601:5](terms/mindscape-name-8.md#talent16015) | 서로의 안식처 | Where We Belong | 互いの帰る場所 | 彼此的归处 |  | prerelease | official |
 | [talent:1341:3](terms/mindscape-name-4.md#talent13413) | 서리달의 얼음날 | Frostveil Edge | 霜嬋の氷刃 | 霜婵冰刃 |  | live | official |
 | [weapon:14124](terms/w-engine-2.md#weapon14124) | 서프레서 Ⅵ형 | Riot Suppressor Mark VI | サプレッサーⅥ型 | 防暴者Ⅵ型 |  | live | official |
 | [item:100231](terms/material-1.md#item100231) | 선구자 휘장 | Pioneer's Certification Seal | バンガード認証バッジ | 先行者认证章 |  | live | official |
@@ -1004,6 +1074,7 @@ Use browser Find (Ctrl+F) for names in the four base languages and community out
 | [character:1631](terms/agent-2.md#character1631) | 세베리안 | Severian | セヴェリアン | 赛维里安 |  | live | official |
 | [character:1271](terms/agent-1.md#character1271) | 세스 | Seth | セス | 赛斯 |  | live | official |
 | [bangboo:54002](terms/bangboo-1.md#bangboo54002) | 세이프티 | Safety | ゴアンゼン | 阿全 |  | live | official |
+| [talent:1601:3](terms/mindscape-name-8.md#talent16013) | 셋으로 나눈 기대 | Three Glimmers of Hope | 三等分の期待 | 三分的期许 |  | prerelease | official |
 | [talent:1441:4](terms/mindscape-name-6.md#talent14414) | 소년의 맹세 | Childhood Oath | 幼き日の誓い | 幼年的誓言 |  | live | official |
 | [noun:4000005](terms/contextual-term-1.md#noun4000005) | 소라 | Conch | 巻き貝 | 海螺 |  | live | official |
 | [talent:1581:2](terms/mindscape-name-7.md#talent15812) | 소란 속으로 | Fall Into the Noise | 喧噪に傾倒 | 倾落喧嚣 |  | live | official |
@@ -1036,6 +1107,7 @@ Use browser Find (Ctrl+F) for names in the four base languages and community out
 | [monster:10041](terms/enemy-1.md#monster10041) | 순찰국 선봉대 | Airspace Patrol Vanguard | 空巡先遣隊 | 空巡先锋 |  | live | official |
 | [monster:10042](terms/enemy-1.md#monster10042) | 순찰국 창병 | Airspace Patrol Spearguard | 空巡槍兵 | 空巡枪骑 |  | live | official |
 | [talent:1371:4](terms/mindscape-name-5.md#talent13714) | 술도귀일 | The One Path of Mysticism | 道術一如 | 术道归一 |  | live | official |
+| [talent:1601:1](terms/mindscape-name-8.md#talent16011) | 숨은 공허 사냥꾼 | The Reclusive Void Hunter | 世を忍ぶ虚狩り | 隐世的虚狩 |  | prerelease | official |
 | [bangboo:53004](terms/bangboo-1.md#bangboo53004) | 스모부 | Sumoboo | オスモウボンプ | 扑击布 |  | live | official |
 | [equipment:31600](terms/drive-disc-1.md#equipment31600) | 스윙 재즈 | Swing Jazz | スイング・ジャズ | 摇摆爵士 |  | live | official |
 | [item:110004](terms/material-2.md#item110004) | 스칼렛 엔진 | Scarlet Engine | スカーレットエンジン | 猩红引擎 |  | live | official |
@@ -1153,6 +1225,7 @@ Use browser Find (Ctrl+F) for names in the four base languages and community out
 | [character:1191](terms/agent-1.md#character1191) | 엘렌 | Ellen | エレン | 艾莲 |  | live | official |
 | [equipment:33300](terms/drive-disc-1.md#equipment33300) | 여명의 꽃 | Dawn's Bloom | 暁に咲く花 | 拂晓生花 |  | live | official |
 | [talent:1551:6](terms/mindscape-name-7.md#talent15516) | 여명의 샛별 | Morning Star at Dawn | 夜明けの暁光 | 拂晓晨星 |  | live | official |
+| [talent:1601:6](terms/mindscape-name-8.md#talent16016) | 여명의 희망 | The Hope of Day Break | 夜明けの希望 | 破晓的希冀 |  | prerelease | official |
 | [talent:1281:1](terms/mindscape-name-4.md#talent12811) | 여유 시간 | Leisure Moment | のんびりとしたひと時 | 悠闲一刻 |  | live | official |
 | [talent:1521:1](terms/mindscape-name-7.md#talent15211) | 여행자와 사냥감 | Traveler and Prey | 根無し草とエモノ | 旅人与猎物 |  | live | official |
 | [talent:1321:1](terms/mindscape-name-4.md#talent13211) | 엮어가는 꿈 | Dreamweave | 織りなす夢 | 织梦 |  | live | official |
@@ -1199,6 +1272,7 @@ Use browser Find (Ctrl+F) for names in the four base languages and community out
 | [talent:1141:5](terms/mindscape-name-2.md#talent11415) | 우두머리 늑대의 본색 | Alpha Nature | アルファの本性 | 头狼本色 |  | live | official |
 | [talent:1471:3](terms/mindscape-name-6.md#talent14713) | 우둔함은 족쇄와 같다 | Ignorance Binds Like Chains | 愚かは鎖の如く | 痴愚如锁 |  | live | official |
 | [talent:1311:6](terms/mindscape-name-4.md#talent13116) | 우리가 곧 세계 | We Are the World | 私たちが世界 | 我们即是世界 |  | live | official |
+| [talent:1661:3](terms/mindscape-name-8.md#talent16613) | 우리가 노래하는 이유 | Why Do We Sing? | なぜ私たちは歌うのか | 我们为何而高唱 |  | prerelease | official |
 | [monster:30053](terms/enemy-3.md#monster30053) | 우리딤 | Ulidim | ウリディンム | 乌利迪姆 |  | live | official |
 | [weapon:13003](terms/w-engine-1.md#weapon13003) | 우림의 식객 | Rainforest Gourmet | 密林の食いしん坊 | 雨林饕客 |  | live | official |
 | [talent:1571:4](terms/mindscape-name-7.md#talent15714) | 우성 「Bangboo」 학설 | Bangboo Superiority Theory | 優勢ボンプ学説 | 优势邦布学说 |  | live | official |
@@ -1208,6 +1282,7 @@ Use browser Find (Ctrl+F) for names in the four base languages and community out
 | [talent:1101:2](terms/mindscape-name-2.md#talent11012) | 운동 에너지 회수 | Kinetic Recovery | 運動エネルギー回生 | 动能回收 |  | live | official |
 | [talent:1321:4](terms/mindscape-name-4.md#talent13214) | 운명의 울림 | Fate's Melody | 運命の音 | 命运的弦音 |  | live | official |
 | [talent:1551:3](terms/mindscape-name-7.md#talent15513) | 운명의 족쇄 | Chains of Fate | 宿命の枷鎖 | 命定枷锁 |  | live | official |
+| [talent:1651:6](terms/mindscape-name-8.md#talent16516) | 운명이 교차하는 성 | Castle of Intertwined Fates | 運命が交差する城 | 命运交叉的城堡 |  | prerelease | official |
 | [bangboo:53007](terms/bangboo-1.md#bangboo53007) | 울보부 | Cryboo | ウルリンボンプ | 泪眼布 |  | live | official |
 | [equipment:33900](terms/drive-disc-1.md#equipment33900) | 울부짖는 살롱 | Wuthering Salon | 風鳴りのサロン | 呼啸沙龙 |  | live | official |
 | [bangboo:54022](terms/bangboo-1.md#bangboo54022) | 울트라 제이크 | Ultra Jake | ウルトラネイヴ | 超极杰克 |  | live | official |
@@ -1227,17 +1302,20 @@ Use browser Find (Ctrl+F) for names in the four base languages and community out
 | [monster:40009](terms/enemy-3.md#monster40009) | 융합·기르타블리르 | Integrated - Girtablullu | 異性体・ギルタブルル | 异构·基塔布鲁 |  | live | official |
 | [monster:40016](terms/enemy-4.md#monster40016) | 융합·사악한 어릿광대 | Integrated - Heretic Jester | 異性体・ヘレティック・ジェスター | 异构·凶魁愚者 |  | live | official |
 | [monster:40015](terms/enemy-4.md#monster40015) | 융합·연옥을 누비는 자 | Integrated - Infernal Revenant | 異性体・炎獄を往く者 | 异构·熔狱行赭 |  | live | official |
+| [monster:40018](terms/enemy-6.md#monster40018) | 융합·쿠사리쿠 | Integrated - Kusarikku | 異性体・クサリク | 异构·库萨里库 |  | prerelease | official |
 | [monster:40011](terms/enemy-3.md#monster40011) | 융합·태양의 잔불 | Integrated - Scorched Horizon | 異性体・焦天残火 | 异构·焚昼余火 |  | live | official |
 | [monster:40007](terms/enemy-3.md#monster40007) | 융합·태초의 악몽 | Integrated - Primordial Nightmare | 異性体・原初の悪夢 | 异构·太初梦魇 |  | live | official |
 | [monster:40014](terms/enemy-4.md#monster40014) | 융합·퇴행 변종 | Integrated - Stagnant Aberrant | 異性体・歪みし異獣 | 异构·滞变畸兽 |  | live | official |
 | [monster:40017](terms/enemy-4.md#monster40017) | 융합·헤이토 | Integrated - Haytor | 異性体・ハイヨト | 异构·赫由托 |  | live | official |
 | [talent:1361:4](terms/mindscape-name-5.md#talent13614) | 은신 | Concealment | 息を潜めて | 匿息隐踪 |  | live | official |
+| [weapon:14166](terms/w-engine-3.md#weapon14166) | 은하의 운율 | Iridescent Starsong | 流麗なる星々の歌 | 星韵流彩 |  | prerelease | official |
 | [talent:1371:3](terms/mindscape-name-5.md#talent13713) | 음양의 조화 | Cycle of Yin and Yang | 陰陽相生 | 阴阳相生 |  | live | official |
 | [item:103020](terms/material-2.md#item103020) | 음질 강화 메인보드 | Audio Booster Master Copy | 音質ブースト原盤 | 音质增强母盘 |  | live | official |
 | [talent:1391:3](terms/mindscape-name-5.md#talent13913) | 의로운 어린 협객 | Righteous Young Hero | 義を重んじる若き侠客 | 仗义行侠少年郎 |  | live | official |
 | [character:1371](terms/agent-1.md#character1371) | 의현 | Yixuan | 儀玄 | 仪玄 | en: YX | live | official · unofficial |
 | [talent:1351:1](terms/mindscape-name-4.md#talent13511) | 이기주의 | Self-Interest | エゴイスト | 利己主义 |  | live | official |
 | [character:1051](terms/agent-1.md#character1051) | 이드하리 | Yidhari | イドリー | 伊德海莉 |  | live | official |
+| [monster:40019](terms/enemy-6.md#monster40019) | 이루지 못한 매듭 | Incomplete Chain | 未成の結 | 未成之结 |  | prerelease | official |
 | [character:1321](terms/agent-1.md#character1321) | 이블린 | Evelyn | イヴリン | 伊芙琳 |  | live | official |
 | [stat:31300](terms/stat-1.md#stat31300) | 이상 마스터리 | Anomaly Proficiency | 異常マスタリー | 异常精通 | ko: 이상마 · en: AP · ja: 異常マス | live | official · unofficial |
 | [item:101012](terms/material-1.md#item101012) | 이상 부품 | Anomaly Component | 異常キット | 异常组件 |  | live | official |
@@ -1250,11 +1328,14 @@ Use browser Find (Ctrl+F) for names in the four base languages and community out
 | [talent:1071:2](terms/mindscape-name-1.md#talent10712) | 이역 전승 | Legacy of the Far Lands | 異境からの伝承 | 异域传承 |  | live | official |
 | [talent:1381:2](terms/mindscape-name-5.md#talent13812) | 이중화 프로토콜 | Fail-Safe Protocol | フェイルセーフ・プロトコル | 冗余协议 |  | live | official |
 | [talent:1221:6](terms/mindscape-name-3.md#talent12216) | 인간의 것이 아닌 피 | Inhuman Blood | 人ならざる血 | 非人之血 |  | live | official |
+| [noun:4000057](terms/contextual-term-3.md#noun4000057) | 인연 출전 인원수 | Bond Deployment Count | シナジー出撃人数 | 羁绊上阵人数 |  | prerelease | official |
 | [weapon:13014](terms/w-engine-1.md#weapon13014) | 일렉트로 워크 | Radiowave Journey | エレクトロウォーク | 电波漫步 |  | live | official |
 | [noun:4000025](terms/contextual-term-2.md#noun4000025) | 일반 공격 | Basic Attack | 通常攻撃 | 普攻 |  | live | official |
 | [combat:basic-attack](terms/combat-action-1.md#combatbasic-attack) | 일반 공격 | Basic Attack | 通常攻撃 | 普通攻击 | ko: 평타 · en: BA | live | official · unofficial |
 | [skill:1311:basic:0](terms/skill-10.md#skill1311basic0) | 일반 공격: 〈카프리치오〉 | Basic Attack: "Capriccio" | 通常攻撃：カプリチオ | 普通攻击：《随想曲》 |  | live | official |
 | [skill:1391:basic:1](terms/skill-13.md#skill1391basic1) | 일반 공격: 「호위」 | Basic Attack: Hu Wei | 通常攻撃：「虎威」 | 普通攻击：「虎威」 |  | live | official |
+| [skill:1661:basic:0](terms/skill-23.md#skill1661basic0) | 일반 공격: 가벼운 연음 | Basic Attack: Gentle Notes | 通常攻撃：軽やかなレガート | 普通攻击：轻奏连音 |  | prerelease | official |
+| [skill:1601:basic:0](terms/skill-22.md#skill1601basic0) | 일반 공격: 가시를 베며 | Basic Attack: Thornbreak | 通常攻撃：茨をひら拓く | 普通攻击：斩棘 |  | prerelease | official |
 | [skill:1481:basic:1](terms/skill-16.md#skill1481basic1) | 일반 공격: 가위바위보 | Basic Attack: Rock, Paper, Scissors | 通常攻撃：じゃんけんトリック | 普通攻击：猜拳把戏 |  | live | official |
 | [skill:1311:basic:1](terms/skill-10.md#skill1311basic1) | 일반 공격: 간주 | Basic Attack: Interlude | 通常攻撃：インタールード | 普通攻击：间奏 |  | live | official |
 | [skill:1501:basic:0](terms/skill-17.md#skill1501basic0) | 일반 공격: 감미로운 멜로디 | Basic Attack: Sweet Melody | 通常攻撃：スイートリズム | 普通攻击：甜心律动 |  | live | official |
@@ -1262,6 +1343,7 @@ Use browser Find (Ctrl+F) for names in the four base languages and community out
 | [skill:1181:basic:0](terms/skill-6.md#skill1181basic0) | 일반 공격: 고압 네일 슈팅 | Basic Attack: High-Pressure Spike | 通常攻撃：高圧ネイルガン | 普通攻击：高压射钉 |  | live | official |
 | [skill:1181:basic:1](terms/skill-6.md#skill1181basic1) | 일반 공격: 고압 네일 슈팅 | Basic Attack: High-Pressure Spike | 通常攻撃：高圧ネイルガン | 普通攻击：高压射钉 |  | live | official |
 | [skill:1301:basic:0](terms/skill-10.md#skill1301basic0) | 일반 공격: 고압 화기 | Basic Attack: High-Pressure Flamethrower | 通常攻撃：高圧火炎 | 普通攻击：高压火枪 |  | live | official |
+| [skill:1651:basic:0](terms/skill-22.md#skill1651basic0) | 일반 공격: 고통 | Basic Attack: Torture | 通常攻撃：さいな苛み | 普通攻击：折磨 |  | prerelease | official |
 | [skill:1571:basic:0](terms/skill-19.md#skill1571basic0) | 일반 공격: 공학적 안전장치 | Basic Attack: Engineering Insurance | 通常攻撃：技術保険 | 普通攻击：工程保险 |  | live | official |
 | [skill:1071:basic:0](terms/skill-2.md#skill1071basic0) | 일반 공격: 광란의 타격 | Basic Attack: Rampaging Slash | 通常攻撃：ランペイジスラッシュ | 普通攻击：横行斩打 |  | live | official |
 | [skill:1321:basic:2](terms/skill-10.md#skill1321basic2) | 일반 공격: 교살식·Ⅰ형 | Basic Attack: Garrote - First Form | 通常攻撃：絞式・I型 | 普通攻击：绞勒式·I型 |  | live | official |
@@ -1274,6 +1356,8 @@ Use browser Find (Ctrl+F) for names in the four base languages and community out
 | [skill:1421:basic:0](terms/skill-14.md#skill1421basic0) | 일반 공격: 궁극의 연타 | Basic Attack: Unyielding Strikes | 通常攻撃：連打の極意 | 普通攻击：极意连打 |  | live | official |
 | [skill:1191:basic:1](terms/skill-6.md#skill1191basic1) | 일반 공격: 급랭 전지법 | Basic Attack: Flash Freeze Trimming | 通常攻撃：急凍剪定法 | 普通攻击：急冻修剪法 |  | live | official |
 | [skill:1531:basic:0](terms/skill-18.md#skill1531basic0) | 일반 공격: 기사의 기예 | Basic Attack: Knight's Technique | 通常攻撃：ナイトコンビネーション | 普通攻击：骑士斗技 |  | live | official |
+| [skill:1601:basic:1](terms/skill-22.md#skill1601basic1) | 일반 공격: 깃발을 든 자 | Basic Attack: Flagbearer | 通常攻撃：旗を手に | 普通攻击：执旌 |  | prerelease | official |
+| [skill:1601:basic:2](terms/skill-22.md#skill1601basic2) | 일반 공격: 깃발을 든 자·모인 칼날 | Basic Attack: Flagbearer - Gathering Blades | 通常攻撃：旗を手に・しゅうじん集刃 | 普通攻击：执旌·聚锋 |  | prerelease | official |
 | [skill:1331:basic:0](terms/skill-11.md#skill1331basic0) | 일반 공격: 깃털의 쓸림 | Basic Attack: Feathered Strike | 通常攻撃：羽毛の一撃 | 普通攻击：翎羽拂击 |  | live | official |
 | [skill:1241:basic:0](terms/skill-8.md#skill1241basic0) | 일반 공격: 꼼짝 마! | Basic Attack: Don't Move! | 通常攻撃：動くな！ | 普通攻击：不许动！ |  | live | official |
 | [skill:1381:basic:0](terms/skill-12.md#skill1381basic0) | 일반 공격: 꿰뚫는 전격 | Basic Attack: Penetrating Shock | 通常攻撃：絶縁破壊 | 普通攻击：电击穿 |  | live | official |
@@ -1315,6 +1399,7 @@ Use browser Find (Ctrl+F) for names in the four base languages and community out
 | [skill:1131:basic:1](terms/skill-4.md#skill1131basic1) | 일반 공격: 모치츠키(서리로 물든 깃발) | Basic Attack: Making Rice Cakes (Frosted Banner) | 通常攻撃：餅つき（霜染の刃旗） | 普通攻击：打年糕（霜染刃旗） |  | live | official |
 | [skill:1471:basic:4](terms/skill-16.md#skill1471basic4) | 일반 공격: 무너진 산 | Basic Attack: Toppling Mountain | 通常攻撃：傾山 | 普通攻击：倾山 |  | live | official |
 | [skill:1481:basic:0](terms/skill-16.md#skill1481basic0) | 일반 공격: 무엇을 도와드릴까요? | Basic Attack: Happy to Be of Service | 通常攻撃：はい喜んで | 普通攻击：很高兴为您服务 |  | live | official |
+| [skill:1651:basic:1](terms/skill-22.md#skill1651basic1) | 일반 공격: 무질서한 메아리 | Basic Attack: Discordant Echo | 通常攻撃：無秩序のエコー | 普通攻击：失序回响 |  | prerelease | official |
 | [skill:1351:basic:0](terms/skill-11.md#skill1351basic0) | 일반 공격: 민첩한 타격 | Basic Attack: Swift Strike | 通常攻撃：ファストスラッシュ | 普通攻击：捷击 |  | live | official |
 | [skill:1091:basic:0](terms/skill-3.md#skill1091basic0) | 일반 공격: 바람꽃 | Basic Attack: Kazahana | 通常攻撃：風花 | 普通攻击：风花 |  | live | official |
 | [skill:1211:basic:0](terms/skill-7.md#skill1211basic0) | 일반 공격: 바보 때리기 | Basic Attack: Whack the Dimwit | 通常攻撃：アホを痛めつけろ | 普通攻击：痛打呆子 |  | live | official |
@@ -1328,6 +1413,7 @@ Use browser Find (Ctrl+F) for names in the four base languages and community out
 | [skill:1561:basic:0](terms/skill-19.md#skill1561basic0) | 일반 공격: 부채춤 | Basic Attack: Dancing Fans | 通常攻撃：扇の舞 | 普通攻击：扇舞 |  | live | official |
 | [skill:1471:basic:2](terms/skill-16.md#skill1471basic2) | 일반 공격: 분신 | Basic Attack: Immolate | 通常攻撃：焚躯 | 普通攻击：焚身 |  | live | official |
 | [skill:1641:basic:1](terms/skill-21.md#skill1641basic1) | 일반 공격: 분형 | Basic Attack: Purifying Flame | 通常攻撃：炎で処す | 普通攻击：焚罪 |  | live | official |
+| [skill:1601:basic:3](terms/skill-22.md#skill1601basic3) | 일반 공격: 빛 던지기 | Basic Attack: Hurled Light | 通常攻撃：陽は翔ける | 普通攻击：掷光 |  | prerelease | official |
 | [skill:1431:basic:0](terms/skill-14.md#skill1431basic0) | 일반 공격: 빠른 검 | Basic Attack: Swiftedge | 通常攻撃：速剣 | 普通攻击：快剑 |  | live | official |
 | [skill:1471:basic:5](terms/skill-16.md#skill1471basic5) | 일반 공격: 산악 분쇄 | Basic Attack: Crushing Peaks | 通常攻撃：山嵐 | 普通攻击：摧岳 |  | live | official |
 | [skill:1591:basic:0](terms/skill-20.md#skill1591basic0) | 일반 공격: 살을 에는 창끝 | Basic Attack: Frost-Tipped Spear | 通常攻撃：凛冽たる穂先 | 普通攻击：凛冽枪尖 |  | live | official |
@@ -1405,6 +1491,7 @@ Use browser Find (Ctrl+F) for names in the four base languages and community out
 | [skill:1171:basic:1](terms/skill-6.md#skill1171basic1) | 일반 공격: 활활 스티어링 | Basic Attack: Mixed Flame Blend | 通常攻撃：フレイム・ブレンド | 普通攻击：炽焰搅拌式 |  | live | official |
 | [skill:1171:basic:2](terms/skill-6.md#skill1171basic2) | 일반 공격: 활활 스티어링 | Basic Attack: Mixed Flame Blend | 通常攻撃：フレイム・ブレンド | 普通攻击：炽焰搅拌式 |  | live | official |
 | [skill:1331:basic:3](terms/skill-11.md#skill1331basic3) | 일반 공격: 흩날리는 깃과 꽃 | Basic Attack: Featherbloom | 通常攻撃：花咲き羽落つ | 普通攻击：落羽生花 |  | live | official |
+| [skill:1331:basic:4](terms/skill-21.md#skill1331basic4) | 일반 공격: 흩날리는 깃과 꽃 | Basic Attack: Featherbloom | 通常攻撃：花咲き羽落つ | 普通攻击：落羽生花 |  | prerelease | official |
 | [skill:1161:basic:0](terms/skill-5.md#skill1161basic0) | 일반 공격: L식 포효하는 주먹 | Basic Attack: L-Form Thundering Fist | 通常攻撃：L式グラウリング・フィスト | 普通攻击：L式轰鸣拳 |  | live | official |
 | [item:307006](terms/material-3.md#item307006) | 잃지 않은 동심 | Child at Heart | 失われぬ童心 | 未泯童心 |  | live | official |
 | [talent:1121:4](terms/mindscape-name-2.md#talent11214) | 임기응변 | Agile Adaptation | 臨機応変 | 灵活应变 |  | live | official |
@@ -1428,10 +1515,13 @@ Use browser Find (Ctrl+F) for names in the four base languages and community out
 | [talent:1221:4](terms/mindscape-name-3.md#talent12214) | 장기판의 지배자 | Chessmaster | 盤上の支配者 | 掌棋者 |  | live | official |
 | [noun:4000019](terms/contextual-term-2.md#noun4000019) | 장막 | Curtain | ベール | 帷幕 |  | live | official |
 | [talent:1201:2](terms/mindscape-name-3.md#talent12012) | 재능 낭비 | Languish | 持ち腐れ | 挥霍 |  | live | official |
+| [talent:1661:2](terms/mindscape-name-8.md#talent16612) | 재능과 노력 | Talent and Dedication | 才能と努力 | 天赋与努力 |  | prerelease | official |
 | [talent:1411:2](terms/mindscape-name-5.md#talent14112) | 재밌는 친구들 | Full of Colorful Company | 柚葉と愉快な仲間たち | 趣友云集 |  | live | official |
 | [community:cooldown](terms/community-1.md#communitycooldown) | 재사용 대기시간 | cooldown | クールタイム | 冷却时间 | ko: 쿨타임 | live | unofficial · needs-review |
 | [talent:1371:2](terms/mindscape-name-5.md#talent13712) | 재앙을 막고, 액운을 넘어 | Ward Off Misfortune | 災いを滅し魔を払う | 消灾渡厄 |  | live | official |
+| [item:110012](terms/material-3.md#item110012) | 재앙의 날의 흉인 | Doomsday Blade | 太陽を奪う凶刃 | 劫日凶刃 |  | prerelease | official |
 | [item:110006](terms/material-2.md#item110006) | 재창조의 유체 | Exuvia of Refinement | 再創の遺殻 | 塑炼遗蜕 |  | live | official |
+| [monster:40013](terms/enemy-6.md#monster40013) | 재탄생의 매듭 | Newborn Chain | 再誕の結 | 新生之结 |  | prerelease | official |
 | [weapon:14107](terms/w-engine-2.md#weapon14107) | 저돌적인 송곳니 | Tusks of Fury | 猛進するキバ | 奔袭獠牙 |  | live | official |
 | [talent:1511:3](terms/mindscape-name-6.md#talent15113) | 저울 위의 칩 | Chips on the Scales | 天秤に乗せたチップ | 天秤上的筹码 |  | live | official |
 | [talent:1131:4](terms/mindscape-name-2.md#talent11314) | 저체온증 | Hypothermia | 低体温症 | 失温症 |  | live | official |
@@ -1463,7 +1553,10 @@ Use browser Find (Ctrl+F) for names in the four base languages and community out
 | [item:100942](terms/material-1.md#item100942) | 조율 튜너 | Tuning Calibrator | 調律チューナー | 调律校音器 |  | live | official |
 | [talent:1361:5](terms/mindscape-name-5.md#talent13615) | 조준된 의지 | Locked In | 狙いを定める意志 | 锁定的意志 |  | live | official |
 | [skill:1541:basic:2](terms/skill-18.md#skill1541basic2) | 족쇄 사면 | Bound Absolution | 枷の赦し | 镣锁赦罪 |  | live | official |
+| [talent:1651:5](terms/mindscape-name-8.md#talent16515) | 종말에 바치는 여정 | A Journey Dedicated to the Finality | 終焉に捧ぐ旅 | 献予终末的旅途 |  | prerelease | official |
 | [bangboo:53005](terms/bangboo-1.md#bangboo53005) | 종이부 | Paperboo | ハコイリボンプ | 纸壳布 |  | live | official |
+| [combat:switch-lead](terms/combat-action-1.md#combatswitch-lead) | 주 조작 캐릭터 교체 | Switch Lead | キャラ切替 | 切换主控 |  | prerelease | official |
+| [skill:1601:dodge:8](terms/skill-22.md#skill1601dodge8) | 주 조작 캐릭터 교체: 일체동심 | Switch Lead: One Body, One Heart | キャラ切替：一心同体 | 切换主控：一体同心 |  | prerelease | official |
 | [monster:200172](terms/enemy-5.md#monster200172) | 주모자·지명수배 행동대원 | Troublemaker - Wanted Enforcer | 元凶・札付き殴り屋 | 祸首·通缉打手 |  | live | official |
 | [character:1241](terms/agent-1.md#character1241) | 주연 | Zhu Yuan | 朱鳶 | 朱鸢 |  | live | official |
 | [community:main-stat](terms/community-1.md#communitymain-stat) | 주옵션 | main stat | メインステータス | 主词条 | ko: 주옵 · ja: メインステ | live | unofficial · needs-review |
@@ -1502,15 +1595,20 @@ Use browser Find (Ctrl+F) for names in the four base languages and community out
 | [skill:1471:assist:2](terms/skill-16.md#skill1471assist2) | 지원 돌격: 높이 솟은 하늘 | Assist Follow-Up: Lofty Ascent | 支援突撃：高邁 | 支援突击：昂霄 |  | live | official |
 | [skill:1551:assist:2](terms/skill-19.md#skill1551assist2) | 지원 돌격: 다시 찾은 빛 | Assist Follow-Up: Return to Daylight | 支援突撃：太陽の再臨 | 支援突击：重睹天日 |  | live | official |
 | [skill:1431:assist:2](terms/skill-14.md#skill1431assist2) | 지원 돌격: 다툼 종결 | Assist Follow-Up: Cease Hostility | 支援突撃：止戈 | 支援突击：止戈 |  | live | official |
+| [skill:1651:assist:2](terms/skill-22.md#skill1651assist2) | 지원 돌격: 독백 | Assist Follow-Up: Monologue | 支援突撃：独白 | 支援突击：独白 |  | prerelease | official |
 | [skill:1261:assist:3](terms/skill-9.md#skill1261assist3) | 지원 돌격: 돌풍 휩쓸기 | Assist Follow-Up: Gale Sweep | 支援突撃：薙ぎ払う疾風 | 支援突击：疾风扫 |  | live | official |
+| [skill:1601:assist:6](terms/skill-22.md#skill1601assist6) | 지원 돌격: 등대, 창공에 서다 | Assist Follow-Up: Lighthouse in the Sky | 支援突撃：灯台は空にあり | 支援突击：灯塔，立于苍穹 |  | prerelease | official |
 | [skill:1251:assist:2](terms/skill-8.md#skill1251assist2) | 지원 돌격: 맑은 강의 노래 | Assist Follow-Up: Song of the Clear River | 支援突撃：清江引 | 支援突击：清江引 |  | live | official |
 | [skill:1431:assist:5](terms/skill-15.md#skill1431assist5) | 지원 돌격: 명심경·통합 | Assist Follow-Up: Enlightened Mind - Unification | 支援突撃：澄心境・守一 | 支援突击：明心境·抱一 |  | live | official |
+| [skill:1661:assist:3](terms/skill-23.md#skill1661assist3) | 지원 돌격: 반짝이는 응원 | Assist Follow-Up: Shining Aid | 支援突撃：輝きのエール | 支援突击：闪耀应援 |  | prerelease | official |
 | [skill:1201:assist:2](terms/skill-7.md#skill1201assist2) | 지원 돌격: 방어 태세·베기 | Assist Follow-Up: Yugamae - Slash | 支援突撃：弓構・斬 | 支援突击：构身·斩 |  | live | official |
 | [skill:1381:assist:2](terms/skill-13.md#skill1381assist2) | 지원 돌격: 벽력 돌진 | Assist Follow-Up: Conducting Blow | 支援突撃：先行導電 | 支援突击：直击先导 |  | live | official |
+| [skill:1601:assist:3](terms/skill-22.md#skill1601assist3) | 지원 돌격: 변치 않는 헌신 | Assist Follow-Up: Unwavering Devotion | 支援突撃：不変のじゅんしん純心 | 支援突击：虔志如初 |  | prerelease | official |
 | [skill:1351:assist:2](terms/skill-12.md#skill1351assist2) | 지원 돌격: 별도 요금 | Assist Follow-Up: Independent Pricing | 支援突撃：別料金だよ | 支援突击：单独计价 |  | live | official |
 | [skill:1141:assist:3](terms/skill-5.md#skill1141assist3) | 지원 돌격: 복수의 반격 | Assist Follow-Up: Vengeful Counterattack | 支援突撃：復讐の反攻 | 支援突击：复仇反扑 |  | live | official |
 | [skill:1141:assist:4](terms/skill-5.md#skill1141assist4) | 지원 돌격: 복수의 반격·얼음의 춤 | Assist Follow-Up: Vengeful Counterattack - Glacial Waltz | 支援突撃：復讐の反攻・氷のワルツ | 支援突击：复仇反扑·冰舞 |  | live | official |
 | [skill:1161:assist:2](terms/skill-6.md#skill1161assist2) | 지원 돌격: 분쇄 주먹-찌르기 | Assist Follow-Up: Charging Slam - Stab | 支援突撃：ムクロ・スラスト-刺 | 支援突击：骸突-刺 |  | live | official |
+| [skill:1601:assist:1](terms/skill-22.md#skill1601assist1) | 지원 돌격: 불멸의 열정 | Assist Follow-Up: Unfaltering Zeal | 支援突撃：不滅の情熱 | 支援突击：不灭热忱 |  | prerelease | official |
 | [skill:1461:assist:2](terms/skill-15.md#skill1461assist2) | 지원 돌격: 붉은 코어의 폭렬 | Assist Follow-Up: Crimson Core Burst | 支援突撃：紅く爆ぜる花芯 | 支援突击：绯芯爆裂 |  | live | official |
 | [skill:1061:assist:2](terms/skill-2.md#skill1061assist2) | 지원 돌격: 빠른 청소 | Assist Follow-Up: Quick Sweep | 支援突撃：テキパキお掃除 | 支援突击：快速清扫 |  | live | official |
 | [skill:1191:assist:2](terms/skill-7.md#skill1191assist2) | 지원 돌격: 샤크 크루저 | Assist Follow-Up: Shark Cruiser | 支援突撃：巡洋シャーク | 支援突击：巡洋鲨 |  | live | official |
@@ -1522,6 +1620,7 @@ Use browser Find (Ctrl+F) for names in the four base languages and community out
 | [skill:1391:assist:2](terms/skill-13.md#skill1391assist2) | 지원 돌격: 야수의 근성 | Assist Follow-Up: Feral Blazing Maw | 支援突撃：獣の食らいつき | 支援突击：彪形焰颌 |  | live | official |
 | [skill:1291:assist:2](terms/skill-10.md#skill1291assist2) | 지원 돌격: 역전의 카드 | Assist Follow-Up: Ace Reversal | 支援突撃：逆転の切り札 | 支援突击：王牌反转 |  | live | official |
 | [skill:1481:assist:2](terms/skill-16.md#skill1481assist2) | 지원 돌격: 연속 호출 | Assist Follow-Up: Back-to-Back Calls | 支援突撃：連続リダイヤル | 支援突击：连环呼叫 |  | live | official |
+| [skill:1661:assist:5](terms/skill-23.md#skill1661assist5) | 지원 돌격: 완벽한 박자 | Assist Follow-Up: Perfect Rhythm | 支援突撃：理想のリズム | 支援突击：完美节拍 |  | prerelease | official |
 | [skill:1541:assist:2](terms/skill-18.md#skill1541assist2) | 지원 돌격: 요격의 칼날 | Assist Follow-Up: Intercepting Strike | 支援突撃：刃を砕く | 支援突击：截兵 |  | live | official |
 | [skill:1621:assist:3](terms/skill-21.md#skill1621assist3) | 지원 돌격: 자정 수칙 | Assist Follow-Up: Midnight Code | 支援突撃：真夜中の掟 | 支援突击：午夜守则 |  | live | official |
 | [skill:1091:assist:2](terms/skill-3.md#skill1091assist2) | 지원 돌격: 작별하는 꽃 | Assist Follow-Up: Falling Petals | 支援突撃：帰り花 | 支援突击：花辞 |  | live | official |
@@ -1561,6 +1660,7 @@ Use browser Find (Ctrl+F) for names in the four base languages and community out
 | [talent:1221:1](terms/mindscape-name-3.md#talent12211) | 지피지기 | Know Thy Self, Know Thy Enemy | 敵を知り、己を知る | 知己知彼 |  | live | official |
 | [weapon:13142](terms/w-engine-1.md#weapon13142) | 진괘를 담은 함 | Tremor Trigram Vessel | 雷鳴が如き八卦 | 震元奇枢 |  | live | official |
 | [talent:1481:6](terms/mindscape-name-6.md#talent14816) | 진심 어린 말 | Truth | まこと | 真言 |  | live | official |
+| [noun:4000055](terms/contextual-term-3.md#noun4000055) | 진영 | Faction | 陣営 | 阵营 |  | prerelease | official |
 | [weapon:13021](terms/w-engine-1.md#weapon13021) | 진혈의 비갑 | Bloodmarrow Coffer | ブラッドボックス | 血髓秘匣 |  | live | official |
 | [weapon:14162](terms/w-engine-3.md#weapon14162) | 진홍달의 은관 | Crimson Moon Casket | 緋月の銀棺 | 绯月银棺 |  | live | official |
 | [monster:20028](terms/enemy-2.md#monster20028) | 질서 수호자 | Security Enforcer | ルールキーパー | 秩序护卫 |  | live | official |
@@ -1605,6 +1705,7 @@ Use browser Find (Ctrl+F) for names in the four base languages and community out
 | [noun:4000028](terms/contextual-term-2.md#noun4000028) | 추가 공격 | Follow-up Attack | 追加攻撃 | 追击 |  | live | official |
 | [combat:passive-1](terms/combat-action-1.md#combatpassive-1) | 추가 능력 | Additional Ability | 追加能力 | 额外能力 |  | live | official |
 | [passive:1311:1](terms/skill-10.md#passive13111) | 추가 능력: 〈달빛 아래 난무〉 | Additional Ability: "Moonlit Frenzy" | 追加能力：ムーンリット・フレンジー | 额外能力：《月华乱舞》 |  | live | official |
+| [passive:1661:1](terms/skill-23.md#passive16611) | 추가 능력: 강음 공진 | Additional Ability: Rhythmic Resonance | 追加能力：共振のスフォルツァンド | 额外能力：重音共振 |  | prerelease | official |
 | [passive:1431:1](terms/skill-15.md#passive14311) | 추가 능력: 거스르는 빛 | Additional Ability: Shadowtrace Flight | 追加能力：残影の光 | 额外能力：溯影惊鸿 |  | live | official |
 | [passive:1641:1](terms/skill-21.md#passive16411) | 추가 능력: 검은 가지의 에이스 | Additional Ability: Krampus Ace | 追加能力：黒枝の「切り札」 | 额外能力：黑枝王牌 |  | live | official |
 | [passive:1521:1](terms/skill-18.md#passive15211) | 추가 능력: 곪아가는 독 | Additional Ability: Festering Venom | 追加能力：ドキドキトキシック | 额外能力：毒素发酵 |  | live | official |
@@ -1621,6 +1722,7 @@ Use browser Find (Ctrl+F) for names in the four base languages and community out
 | [passive:1221:1](terms/skill-8.md#passive12211) | 추가 능력: 달의 위상 | Additional Ability: Gessou | 追加能力：月相 | 额外能力：月相 |  | live | official |
 | [passive:1471:1](terms/skill-16.md#passive14711) | 추가 능력: 드높은 산꼭대기 | Additional Ability: Mountain's Zenith | 追加能力：天頂 | 额外能力：绝巅 |  | live | official |
 | [passive:1161:1](terms/skill-6.md#passive11611) | 추가 능력: 드높은 투지 | Additional Ability: Fighting Spirit | 追加能力：燃える闘志 | 额外能力：斗志昂扬 |  | live | official |
+| [passive:1601:1](terms/skill-22.md#passive16011) | 추가 능력: 리더의 증표 | Additional Ability: Mark of a Leader | 追加能力：きしゅ旗手の証 | 额外能力：领袖之证 |  | prerelease | official |
 | [passive:1241:1](terms/skill-8.md#passive12411) | 추가 능력: 무장 협력 | Additional Ability: Tactical Coordination | 追加能力：武装間連携 | 额外能力：武装协同 |  | live | official |
 | [passive:1491:1](terms/skill-17.md#passive14911) | 추가 능력: 백일몽 대립법 | Additional Ability: Daydreamer's Counterpoint | 追加能力：白昼夢の対位法 | 额外能力：白日梦对位法 |  | live | official |
 | [passive:1101:1](terms/skill-4.md#passive11011) | 추가 능력: 벨로보그 경영학 | Additional Ability: Belobog Management | 追加能力：白祇式経営学 | 额外能力：白祇管理学 |  | live | official |
@@ -1644,6 +1746,7 @@ Use browser Find (Ctrl+F) for names in the four base languages and community out
 | [passive:1361:1](terms/skill-12.md#passive13611) | 추가 능력: 은빛 등과 영안 | Additional Ability: Silver Lantern's Gaze | 追加能力：銀灯の霊眼 | 额外能力：灵目银灯 |  | live | official |
 | [passive:1341:1](terms/skill-11.md#passive13411) | 추가 능력: 응집력 | Additional Ability: Crystallization | 追加能力：氷結んで手も結んで | 额外能力：凝聚力 |  | live | official |
 | [passive:1371:1](terms/skill-12.md#passive13711) | 추가 능력: 일렁이는 현묵 | Additional Ability: Auric Ink Undercurrent | 追加能力：玄墨の暗流 | 额外能力：玄墨暗涌 |  | live | official |
+| [passive:1651:1](terms/skill-23.md#passive16511) | 추가 능력: 자비와 무관한 용서 | Additional Ability: Mercy Is Not Forgiveness | 追加能力：許しは慈悲に非ず | 额外能力：宽恕无关慈悲 |  | prerelease | official |
 | [passive:1321:1](terms/skill-11.md#passive13211) | 추가 능력: 잠습 포인트 | Additional Ability: Ambush Point | 追加能力：急襲支点 | 额外能力：潜袭支点 |  | live | official |
 | [passive:1481:1](terms/skill-16.md#passive14811) | 추가 능력: 전화 찬스 | Additional Ability: External Line | 追加能力：迷ったらテレフォンを！ | 额外能力：场外连线 |  | live | official |
 | [passive:1291:1](terms/skill-10.md#passive12911) | 추가 능력: 종언의 서곡 | Additional Ability: Prelude to Finality | 追加能力：終焉の序曲 | 额外能力：终焉序曲 |  | live | official |
@@ -1687,6 +1790,7 @@ Use browser Find (Ctrl+F) for names in the four base languages and community out
 | [equipment:32300](terms/drive-disc-1.md#equipment32300) | 카오스 메탈 | Chaotic Metal | 混沌のヘヴィメタル | 混沌重金属 |  | live | official |
 | [equipment:31800](terms/drive-disc-1.md#equipment31800) | 카오스 재즈 | Chaos Jazz | ケイオス・ジャズ | 混沌爵士 |  | live | official |
 | [character:1071](terms/agent-1.md#character1071) | 카이사르 | Caesar | シーザー | 凯撒 |  | live | official |
+| [character:1651](terms/agent-2.md#character1651) | 카프카 | Kafka | カフカ | 卡芙卡 |  | prerelease | official |
 | [weapon:14001](terms/w-engine-2.md#weapon14001) | 캐논 로터 | Cannon Rotor | キャノンローラー | 加农转子 |  | live | official |
 | [skill:1471:special:6](terms/skill-16.md#skill1471special6) | 캔슬 | Cancel | キャンセル | 取消 |  | live | official |
 | [weapon:13135](terms/w-engine-1.md#weapon13135) | 커터칼 | Box Cutter | ペーパーカッター | 裁纸刀 |  | live | official |
@@ -1700,6 +1804,9 @@ Use browser Find (Ctrl+F) for names in the four base languages and community out
 | [noun:4000048](terms/contextual-term-2.md#noun4000048) | 콤보 | Chain Attack | 連携 | 连携 |  | live | official |
 | [combat:chain-attack](terms/combat-action-1.md#combatchain-attack) | 콤보 스킬 | Chain Attack | 連携スキル | 连携技 | ko: 콤스 | live | official · unofficial |
 | [skill:1311:chain:0](terms/skill-10.md#skill1311chain0) | 콤보 스킬: 〈취중 협주곡〉 | Chain Attack: "Tipsy Concerto" | 連携スキル：ほろ酔いコンツェルト | 连携技：《微醺协奏》 |  | live | official |
+| [skill:1601:chain:0](terms/skill-22.md#skill1601chain0) | 콤보 스킬: 「모두를 위한 꿈」 | Chain Attack: "A Dream for All" | 連携スキル：「人々の夢を築いて」 | 连携技：「筑万众之梦」 |  | prerelease | official |
+| [skill:1601:chain:2](terms/skill-22.md#skill1601chain2) | 콤보 스킬: 「태양을 가져온 자의 이름으로」 | Chain Attack: "In the Name of Sunbringer" | 連携スキル：「サンブリンガーの名を以て」 | 连携技：「以挽昼之名」 |  | prerelease | official |
+| [skill:1661:chain:0](terms/skill-23.md#skill1661chain0) | 콤보 스킬: 강렬한 비트 | Chain Attack: Booming Beat | 連携スキル：踏み出すフォルテ | 连携技：强音重拍 |  | prerelease | official |
 | [skill:1181:chain:0](terms/skill-6.md#skill1181chain0) | 콤보 스킬: 건설 합작 | Chain Attack: Collaborative Construction | 連携スキル：協同施工 | 连携技：协作施工 |  | live | official |
 | [skill:1581:chain:0](terms/skill-19.md#skill1581chain0) | 콤보 스킬: 겹치는 춤사위 | Chain Attack: Interwoven Dance Steps | 連携スキル：交差するステップ | 连携技：交叠舞步 |  | live | official |
 | [skill:1031:chain:0](terms/skill-1.md#skill1031chain0) | 콤보 스킬: 고가 에테르 폭탄 | Chain Attack: Ether Shellacking | 連携スキル：高級エーテルボム | 连携技：高价以太爆弹 |  | live | official |
@@ -1711,6 +1818,7 @@ Use browser Find (Ctrl+F) for names in the four base languages and community out
 | [skill:1121:chain:0](terms/skill-4.md#skill1121chain0) | 콤보 스킬: 날인, 결산 | Chain Attack: Signed and Sealed | 連携スキル：押印、決裁 | 连携技：盖章，结算 |  | live | official |
 | [skill:1191:chain:0](terms/skill-7.md#skill1191chain0) | 콤보 스킬: 눈사태 | Chain Attack: Avalanche | 連携スキル：雪崩 | 连携技：雪崩 |  | live | official |
 | [skill:1521:chain:0](terms/skill-17.md#skill1521chain0) | 콤보 스킬: 단체 범행 | Chain Attack: Gang Operation | 連携スキル：みんなでボコせば怖くなくない？ | 连携技：团伙作案 |  | live | official |
+| [skill:1651:chain:0](terms/skill-22.md#skill1651chain0) | 콤보 스킬: 달빛 협주 | Chain Attack: Moonlight Concerto | 連携スキル：げっかのきょうそうきょく月下の協奏曲 | 连携技：月色协奏 |  | prerelease | official |
 | [skill:1321:chain:0](terms/skill-11.md#skill1321chain0) | 콤보 스킬: 달빛타래·올가미 | Chain Attack: Lunalux - Snare | 連携スキル：輝夜の糸・絆 | 连携技：月辉丝·绊 |  | live | official |
 | [skill:1131:chain:0](terms/skill-5.md#skill1131chain0) | 콤보 스킬: 닭죽탕 | Chain Attack: Pudding Slash | 連携スキル：カツ・モツ・斬！ | 连携技：鹅鸡斩 |  | live | official |
 | [skill:1041:chain:0](terms/skill-2.md#skill1041chain0) | 콤보 스킬: 드높은 불꽃 | Chain Attack: Uplifting Flame | 連携スキル：滾る烈火 | 连携技：昂扬烈焰 |  | live | official |
@@ -1780,6 +1888,7 @@ Use browser Find (Ctrl+F) for names in the four base languages and community out
 | [weapon:14117](terms/w-engine-2.md#weapon14117) | 타오르는 셰이커 | Flamemaker Shaker | バーニング・シェイカー | 灼心摇壶 |  | live | official |
 | [monster:10038](terms/enemy-1.md#monster10038) | 탈피·공역 정찰부 | Metamorphosed - Airspace Patrolboo | 羽化・エアスペース・パトローリンナ | 蜕生·空域侦巡布 |  | live | official |
 | [monster:10040](terms/enemy-1.md#monster10040) | 탈피·벌 | Metamorphosed - Hornet | 羽化・ホーネット | 蜕生·骸蜂 |  | live | official |
+| [monster:10049](terms/enemy-6.md#monster10049) | 탈피·블라스트크롤러 | Metamorphosed - Blastcrawler | 羽化・ブラストスパイダー | 蜕生·雷蛛 |  | prerelease | official |
 | [monster:10037](terms/enemy-1.md#monster10037) | 탈피·비홀더 엔진 | Metamorphosed - Beholder Engine | 羽化・エンジンビホルダー | 蜕生·眼魔引擎 |  | live | official |
 | [monster:20036](terms/enemy-2.md#monster20036) | 탈피·성곽 수호부 | Metamorphosed - City Guardboo | 羽化・シティー・ガーディアンナ | 蜕生·城防戍卫布 |  | live | official |
 | [monster:30050](terms/enemy-3.md#monster30050) | 탈피·스콥스 | Metamorphosed - Scorpse | 羽化・ムクロサソリ | 蜕生·蝎骸 |  | live | official |
@@ -1787,11 +1896,13 @@ Use browser Find (Ctrl+F) for names in the four base languages and community out
 | [monster:30056](terms/enemy-3.md#monster30056) | 탈피·체페슈 | Metamorphosed - Tepes | 羽化・ツェペシュ | 蜕生·特佩什 |  | live | official |
 | [monster:20035](terms/enemy-2.md#monster20035) | 탈피·타라스크 화물차 | Metamorphosed - Tarasque Mixer | 羽化・タラスクミキサー | 蜕生·泰拉斯奎祸车 |  | live | official |
 | [monster:10039](terms/enemy-1.md#monster10039) | 탈피·특수 진압부 | Metamorphosed - Special Anti-Riotboo | 羽化・サプレッション・スクワッタ | 蜕生·特勤镇暴布 |  | live | official |
+| [monster:10048](terms/enemy-6.md#monster10048) | 탈피·허스크론 | Metamorphosed - Huskron | 羽化・ハスクロン | 蜕生·赫斯克龙 |  | prerelease | official |
 | [monster:100281](terms/enemy-4.md#monster100281) | 탐욕스러운 총잡이 | Greedy Ranger | 強欲射手 | 贪婪射手 |  | live | official |
 | [talent:1471:1](terms/mindscape-name-6.md#talent14711) | 탐욕은 불과 같다 | Greed Burns Like Fire | 貪欲は火の如く | 贪欲如火 |  | live | official |
 | [talent:1311:2](terms/mindscape-name-4.md#talent13112) | 탐욕의 예술 | Art of Greed | 欲張りの芸術 | 贪心艺术 |  | live | official |
 | [bangboo:53003](terms/bangboo-1.md#bangboo53003) | 탐험부 | Exploreboo | タンケンボンプ | 寻宝布 |  | live | official |
 | [weapon:14136](terms/w-engine-2.md#weapon14136) | 탐혼의 눈동자 | Spectral Gaze | 奪魂の瞑目 | 索魂影眸 |  | live | official |
+| [character:1601](terms/agent-2.md#character1601) | 태양을 가져온 자 | Sunbringer | サンブリンガー | 挽昼 |  | prerelease | official |
 | [weapon:14155](terms/w-engine-2.md#weapon14155) | 태양의 유체 | Sol Exuvia | 太陽の抜け殻 | 日冕遗蜕 |  | live | official |
 | [community:scorched-horizon-base-name](terms/community-1.md#communityscorched-horizon-base-name) | 태양의 잔불 | Scorched Horizon | 焦天残火 | 焚昼余火 |  | live | needs-review |
 | [monster:40004](terms/enemy-3.md#monster40004) | 태양의 잔불·파에톤 | Phaethon of the Scorched Horizon | 焦天残火・パエトーン | 焚昼余火·法厄同 |  | live | official |
@@ -1807,6 +1918,7 @@ Use browser Find (Ctrl+F) for names in the four base languages and community out
 | [talent:1281:3](terms/mindscape-name-4.md#talent12813) | 트럭 전문가 | Truck Expert | トラックのプロ | 卡车专家 |  | live | official |
 | [npc:truvia](terms/contextual-term-2.md#npctruvia) | 트루비아 | Truvia | トリヴィア | 特里薇亚 |  | live | official |
 | [talent:1241:5](terms/mindscape-name-3.md#talent12415) | 특근 경력 | Special Ops Experience | 特務の経験 | 特勤经验 |  | live | official |
+| [noun:4000058](terms/contextual-term-3.md#noun4000058) | 특성 | Specialty | 特性 | 特性 |  | prerelease | official |
 | [combat:special-attack](terms/combat-action-1.md#combatspecial-attack) | 특수 스킬 | Special Attack | 特殊スキル | 特殊技 |  | live | official |
 | [skill:1311:special:0](terms/skill-10.md#skill1311special0) | 특수 스킬: 〈풍령과 오랜 약속〉 | Special Attack: "Windchimes &amp; Oaths" | 特殊スキル：風鈴といつかの約束 | 特殊技：《风铃与旧约》 |  | live | official |
 | [skill:1551:special:2](terms/skill-18.md#skill1551special2) | 특수 스킬: 강습 지침 | Special Attack: Assault Directive | 特殊スキル：強襲指令 | 特殊技：强袭训令 |  | live | official |
@@ -1834,7 +1946,9 @@ Use browser Find (Ctrl+F) for names in the four base languages and community out
 | [skill:1531:special:0](terms/skill-18.md#skill1531special0) | 특수 스킬: 동력 제어 | Special Attack: Drive Suppression | 特殊スキル：この馬力はどうよ！ | 特殊技：动力压制 |  | live | official |
 | [skill:1071:special:0](terms/skill-3.md#skill1071special0) | 특수 스킬: 뒤흔드는 방패 | Special Attack: Shockwave Shield Bash | 特殊スキル：シールドバッシュ | 特殊技：震荡盾击 |  | live | official |
 | [skill:1521:special:0](terms/skill-17.md#skill1521special0) | 특수 스킬: 드러낸 송곳니 | Special Attack: Bared Fangs | 特殊スキル：鋭牙 | 特殊技：獠齿 |  | live | official |
+| [skill:1601:special:4](terms/skill-22.md#skill1601special4) | 특수 스킬: 등불을 켜다 | Special Attack: Kindled Light | 特殊スキル：導くとうか灯火 | 特殊技：燃灯 |  | prerelease | official |
 | [skill:1301:special:0](terms/skill-10.md#skill1301special0) | 특수 스킬: 뜨거운 피의 범람 | Special Attack: Blazing Chamber | 特殊スキル：熱血全開 | 特殊技：热血满膛 |  | live | official |
+| [skill:1661:special:0](terms/skill-23.md#skill1661special0) | 특수 스킬: 만물이 나와 노래하네 | Special Attack: All Voices Sing With Me | 特殊スキル：万象とコーラスを | 特殊技：万籁与我同歌 |  | prerelease | official |
 | [skill:1041:special:0](terms/skill-2.md#skill1041special0) | 특수 스킬: 맹렬한 불꽃 | Special Attack: Raging Fire | 特殊スキル：烈火 | 特殊技：烈火 |  | live | official |
 | [skill:1431:special:2](terms/skill-14.md#skill1431special2) | 특수 스킬: 명심경·옷자락을 털고 | Special Attack: Enlightened Mind - Clean Exit | 特殊スキル：澄心境・去れど跡を濁さず | 特殊技：明心境·拂衣去 |  | live | official |
 | [skill:1131:special:2](terms/skill-5.md#skill1131special2) | 특수 스킬: 모두 모여! | Special Attack: Rally! | 特殊スキル：しゅーごー！ | 特殊技：集合啦！ |  | live | official |
@@ -1845,6 +1959,7 @@ Use browser Find (Ctrl+F) for names in the four base languages and community out
 | [skill:1221:special:0](terms/skill-8.md#skill1221special0) | 특수 스킬: 변천 | Special Attack: Ruten | 特殊スキル：流転 | 特殊技：流转 |  | live | official |
 | [skill:1381:special:0](terms/skill-13.md#skill1381special0) | 특수 스킬: 별빛 천둥 | Special Attack: Celestial Thunder | 特殊スキル：星雷 | 特殊技：星雷 |  | live | official |
 | [skill:1301:special:1](terms/skill-10.md#skill1301special1) | 특수 스킬: 부식의 섬광 | Special Attack: Corrosive Flash | 特殊スキル：蝕光一閃 | 特殊技：蚀光一闪 |  | live | official |
+| [skill:1601:special:0](terms/skill-22.md#skill1601special0) | 특수 스킬: 불타는 밤 | Special Attack: Nightburn | 特殊スキル：焼ける夜 | 特殊技：焚夜 |  | prerelease | official |
 | [skill:1571:special:2](terms/skill-19.md#skill1571special2) | 특수 스킬: 사격 연습 | Special Attack: Target Practice | 特殊スキル：バンバン演習 | 特殊技：打靶练习 |  | live | official |
 | [skill:1141:special:0](terms/skill-5.md#skill1141special0) | 특수 스킬: 사냥 시간 | Special Attack: Time to Hunt | 特殊スキル：狩人の刻 | 特殊技：追猎时刻 |  | live | official |
 | [skill:1451:special:0](terms/skill-15.md#skill1451special0) | 특수 스킬: 사신 협주곡·폭풍 | Special Attack: Symphony of the Reaper - Storm | 特殊スキル：死神協奏曲・嵐 | 特殊技：死神协奏曲·风暴 |  | live | official |
@@ -1870,6 +1985,7 @@ Use browser Find (Ctrl+F) for names in the four base languages and community out
 | [skill:1011:special:0](terms/skill-1.md#skill1011special0) | 특수 스킬: 전광 베기 | Special Attack: Fork Lightning | 特殊スキル：電光斬り | 特殊技：电光挥击 |  | live | official |
 | [skill:1411:special:0](terms/skill-14.md#skill1411special0) | 특수 스킬: 젤리 폭격 | Special Attack: Gummy Bombardment | 特殊スキル：グミ・ブラスト | 特殊技：软糖轰击 |  | live | official |
 | [skill:1511:special:0](terms/skill-17.md#skill1511special0) | 특수 스킬: 조금 무거운 애정 | Special Attack: The Weight of Love | 特殊スキル：ちょっぴり重いラブ | 特殊技：有点沉重的爱意 |  | live | official |
+| [skill:1661:special:1](terms/skill-23.md#skill1661special1) | 특수 스킬: 조화로운 노래 | Special Attack: Songs in Harmony | 特殊スキル：響き合う音色と歌 | 特殊技：弦歌相和 |  | prerelease | official |
 | [skill:1251:special:0](terms/skill-8.md#skill1251special0) | 특수 스킬: 주금당 | Special Attack: Sunlit Glory | 特殊スキル：昼錦堂 | 特殊技：昼锦堂 |  | live | official |
 | [skill:1121:special:0](terms/skill-4.md#skill1121special0) | 특수 스킬: 채「권」 통계 | Special Attack: Fiscal Fist | 特殊スキル：債「拳」格付 | 特殊技：拳债统计 |  | live | official |
 | [skill:1541:special:0](terms/skill-18.md#skill1541special0) | 특수 스킬: 처형식·냉혹한 섬광 | Special Attack: Execution - Cold Flash | 特殊スキル：処刑式、冷刃は閃く | 特殊技：处刑式·寒芒乍现 |  | live | official |
@@ -1895,6 +2011,8 @@ Use browser Find (Ctrl+F) for names in the four base languages and community out
 | [skill:1611:special:3](terms/skill-20.md#skill1611special3) | 특수 스킬: 피의 맹세·묻힌 피 | Special Attack: Bloodbloom Oath - Blood Burial Assault | 特殊スキル：血の誓約・そうけつきょうしゅう葬血強襲 | 特殊技：血华誓·葬血强袭 |  | live | official |
 | [skill:1291:special:0](terms/skill-10.md#skill1291special0) | 특수 스킬: 혼령 사냥·단죄 | Special Attack: Soul Hunter - Judgment | 特殊スキル：魂狩り・断罪 | 特殊技：魂狩·断罪 |  | live | official |
 | [skill:1481:special:1](terms/skill-16.md#skill1481special1) | 특수 스킬: 환영의 제스처 | Special Attack: Welcome Gesture | 特殊スキル：まずはご挨拶 | 特殊技：欢迎手势 |  | live | official |
+| [skill:1651:special:0](terms/skill-22.md#skill1651special0) | 특수 스킬: 황혼의 사냥곡 | Special Attack: Nocturne Hunt | 特殊スキル：よいやみのしゅりょうきょく宵闇の狩猟曲 | 特殊技：暮夜猎曲 |  | prerelease | official |
+| [skill:1651:special:1](terms/skill-22.md#skill1651special1) | 특수 스킬: 황혼의 사냥곡·카프리치오 | Special Attack: Nocturne Hunt - Delirium | 特殊スキル：よいやみのしゅりょうきょく宵闇の狩猟曲・カプリチオ | 特殊技：暮夜猎曲·狂想 |  | prerelease | official |
 | [skill:1581:special:0](terms/skill-19.md#skill1581special0) | 특수 스킬: 희미한 빛 | Special Attack: Sliver of Light | 特殊スキル：薄明 | 特殊技：薄明 |  | live | official |
 | [skill:1161:special:0](terms/skill-5.md#skill1161special0) | 특수 스킬: V식 태양 승권 | Special Attack: V-Form Sunrise Uppercut | 特殊スキル：V式サンライズ・アッパー | 特殊技：V式日轮升拳 |  | live | official |
 | [monster:10035](terms/enemy-1.md#monster10035) | 특수 진압부 | Special Anti-Riotboo | サプレッション・スクワッタ | 特勤镇暴布 |  | live | official |
@@ -1951,6 +2069,7 @@ Use browser Find (Ctrl+F) for names in the four base languages and community out
 | [skill:1441:assist:1](terms/skill-15.md#skill1441assist1) | 패링 지원: 고영·우뚝 솟은 산 | Defensive Assist: Lone Shadow - Mountain Stand | パリィ支援：孤影・不動 | 招架支援：孤影·岳峙 |  | live | official |
 | [skill:1321:assist:1](terms/skill-11.md#skill1321assist1) | 패링 지원: 고요한 엄호 | Defensive Assist: Silent Protection | パリィ支援：静かなる援護 | 招架支援：静默掩护 |  | live | official |
 | [skill:1031:assist:1](terms/skill-1.md#skill1031assist1) | 패링 지원: 교활한 토끼 출동! | Defensive Assist: The Hare Strikes Back! | パリィ支援：邪兎の出番！ | 招架支援：狡兔出手！ |  | live | official |
+| [skill:1601:assist:4](terms/skill-22.md#skill1601assist4) | 패링 지원: 굳건한 맹세 | Defensive Assist: Vow of Protection | パリィ支援：堅守の誓い | 招架支援：坚守之誓 |  | prerelease | official |
 | [skill:1391:assist:1](terms/skill-13.md#skill1391assist1) | 패링 지원: 굳건한 호랑이 | Defensive Assist: Steadfast Crouching Tiger | パリィ支援：不動の虎構え | 招架支援：岿然虎踞 |  | live | official |
 | [skill:1501:assist:1](terms/skill-17.md#skill1501assist1) | 패링 지원: 극한의 구원 | Defensive Assist: Clutch Save | パリィ支援：ギリギリセーフ…！ | 招架支援：极限救场 |  | live | official |
 | [skill:1621:assist:2](terms/skill-21.md#skill1621assist2) | 패링 지원: 근심을 덜어드릴게요 | Defensive Assist: Allow Me to Assist | パリィ支援：お力添えいたします | 招架支援：为您分忧 |  | live | official |
@@ -1966,6 +2085,7 @@ Use browser Find (Ctrl+F) for names in the four base languages and community out
 | [skill:1431:assist:3](terms/skill-15.md#skill1431assist3) | 패링 지원: 돌아갈 때 | Defensive Assist: When I Return | パリィ支援：帰去 | 招架支援：归去时 |  | live | official |
 | [skill:1261:assist:2](terms/skill-9.md#skill1261assist2) | 패링 지원: 마지막 방어선 | Defensive Assist: Last Defense | パリィ支援：最後の一線 | 招架支援：最后防线 |  | live | official |
 | [skill:1191:assist:1](terms/skill-7.md#skill1191assist1) | 패링 지원: 맞파도 | Defensive Assist: Wavefront Impact | パリィ支援：向かい波 | 招架支援：迎头浪 |  | live | official |
+| [skill:1661:assist:2](terms/skill-23.md#skill1661assist2) | 패링 지원: 메아리치는 음파 | Defensive Assist: Soundwave Reverb | パリィ支援：波打つレゾナンス | 招架支援：音浪回荡 |  | prerelease | official |
 | [skill:1491:assist:1](terms/skill-17.md#skill1491assist1) | 패링 지원: 무대 공포증 | Defensive Assist: Stage Fright | パリィ支援：表は緊張してまう…！ | 招架支援：上台恐惧症 |  | live | official |
 | [skill:1131:assist:1](terms/skill-5.md#skill1131assist1) | 패링 지원: 방어 전술 | Defensive Assist: Guarding Tactics | パリィ支援：ディフェンス戦術 | 招架支援：防守战术 |  | live | official |
 | [skill:1201:assist:1](terms/skill-7.md#skill1201assist1) | 패링 지원: 방어 태세 | Defensive Assist: Yugamae | パリィ支援：弓構 | 招架支援：构身 |  | live | official |
@@ -1996,6 +2116,7 @@ Use browser Find (Ctrl+F) for names in the four base languages and community out
 | [skill:1411:assist:1](terms/skill-14.md#skill1411assist1) | 패링 지원: 재미 더하기 | Defensive Assist: Replenish Your Fun | パリィ支援：はじける栄養バー | 招架支援：趣能补给 |  | live | official |
 | [skill:1061:assist:1](terms/skill-2.md#skill1061assist1) | 패링 지원: 제, 제가 할게요! | Defensive Assist: P—Please Allow Me! | パリィ支援：わ、私がやります！ | 招架支援：请、请让我来！ |  | live | official |
 | [skill:1291:assist:1](terms/skill-10.md#skill1291assist1) | 패링 지원: 죽음은 아직 오지 않았다 | Defensive Assist: The End Has Not Come | パリィ支援：死はいまだ遠く | 招架支援：死期未至 |  | live | official |
+| [skill:1651:assist:1](terms/skill-22.md#skill1651assist1) | 패링 지원: 지배 | Defensive Assist: Dominance | パリィ支援：支配 | 招架支援：支配 |  | prerelease | official |
 | [skill:1471:assist:1](terms/skill-16.md#skill1471assist1) | 패링 지원: 철벽 | Defensive Assist: Iron Bastion | パリィ支援：鉄壁 | 招架支援：铁壁 |  | live | official |
 | [skill:1371:assist:1](terms/skill-12.md#skill1371assist1) | 패링 지원: 청천의 경지 | Defensive Assist: Clear Sky Surge | パリィ支援：清霄の型 | 招架支援：清霄劲 |  | live | official |
 | [skill:1481:assist:1](terms/skill-16.md#skill1481assist1) | 패링 지원: 통화 거절 | Defensive Assist: Decline Call | パリィ支援：着信拒否 | 招架支援：拒绝通话 |  | live | official |
@@ -2013,6 +2134,7 @@ Use browser Find (Ctrl+F) for names in the four base languages and community out
 | [monster:10030](terms/enemy-1.md#monster10030) | 포소르 | Fossor | フォッソル | 弗瑟尔 |  | live | official |
 | [monster:100301](terms/enemy-4.md#monster100301) | 포소르·에너지형 | Fossor - Energized | フォッソル・蓄エネ型 | 弗瑟尔·蓄能型 |  | live | official |
 | [talent:1021:6](terms/mindscape-name-1.md#talent10216) | 포식자의 혈통 | Predator Lineage | 捕食者の血 | 捕食者血统 |  | live | official |
+| [noun:4000056](terms/contextual-term-3.md#noun4000056) | 포지션 | Class | 特性 | 职业 |  | prerelease | official |
 | [talent:1101:6](terms/mindscape-name-2.md#talent11016) | 포화 폭파 | Saturated Blast | 飽和爆発 | 饱和爆破 |  | live | official |
 | [talent:1561:2](terms/mindscape-name-7.md#talent15612) | 포화식 플랜 | Saturation Project | 飽和する計画 | 饱和式计划 |  | live | official |
 | [talent:1181:4](terms/mindscape-name-3.md#talent11814) | 폭파 축전기 | Burst Capacitor | 電爆キャパシタ | 爆破电容 |  | live | official |
@@ -2046,6 +2168,7 @@ Use browser Find (Ctrl+F) for names in the four base languages and community out
 | [community:damage-bonus](terms/community-1.md#communitydamage-bonus) | 피해 증가 | DMG Bonus | 与ダメージアップ | 伤害加成 | ko: 피증 · ja: ダメバフ · zh-CN: 增伤 | live | official · unofficial · needs-review |
 | [weapon:14161](terms/w-engine-2.md#weapon14161) | 핏빛 갈망 | Crimson Thirst | 深紅の渇望 | 猩红渴望 |  | live | official |
 | [talent:1301:4](terms/mindscape-name-4.md#talent13014) | 핑크색 홀스터 | Pink Holster | ピンクのホルスター | 粉红色枪套 |  | live | official |
+| [talent:1661:6](terms/mindscape-name-8.md#talent16616) | 하늘은 새들이 돌아갈 곳 | The Sky Is Where Birds Belong | 空は鳥の還る場所 | 天空是鸟儿的归宿 |  | prerelease | official |
 | [talent:1591:6](terms/mindscape-name-7.md#talent15916) | 하늘의 기사 | Knight of the Skies | 天空の騎士 | 天空的骑士 |  | live | official |
 | [character:1201](terms/agent-1.md#character1201) | 하루마사 | Harumasa | 浅羽悠真 | 悠真 |  | live | official |
 | [talent:1201:3](terms/mindscape-name-3.md#talent12013) | 하얀 거짓말 | White Lies | 真っ白な嘘 | 白色谎言 |  | live | official |
@@ -2055,6 +2178,7 @@ Use browser Find (Ctrl+F) for names in the four base languages and community out
 | [monster:200015](terms/enemy-4.md#monster200015) | 하티 리더·에너지형 | Hati Pack Leader — Energized | ハティアルファ・蓄エネ型 | 哈提头犬·蓄能型 |  | live | official |
 | [monster:200011](terms/enemy-4.md#monster200011) | 하티·에너지형 | Hati - Energized | ハティ・蓄エネ型 | 哈提·蓄能型 |  | live | official |
 | [talent:1471:5](terms/mindscape-name-6.md#talent14715) | 학도 | Student | 学びの途 | 学徒 |  | live | official |
+| [talent:1661:1](terms/mindscape-name-8.md#talent16611) | 한 곡의 노래 같은 삶 | Life Is Like a Song | 人生は歌のよう | 生活宛如一支歌 |  | prerelease | official |
 | [talent:1111:6](terms/mindscape-name-2.md#talent11116) | 한계 돌파 | Break the Limit | 極限突破 | 突破极限 |  | live | official |
 | [monster:30005](terms/enemy-2.md#monster30005) | 한스 | Hans | ハンス | 汉斯 |  | live | official |
 | [monster:300051](terms/enemy-5.md#monster300051) | 한스·에너지형 | Hans - Energized | ハンス・蓄エネ型 | 汉斯·蓄能型 |  | live | official |
@@ -2081,6 +2205,7 @@ Use browser Find (Ctrl+F) for names in the four base languages and community out
 | [passive:1411:0](terms/skill-14.md#passive14110) | 핵심 패시브: 다채로운 기교 | Core Passive: Whimsical Wonder | コアパッシブ：ビビッド・カラフル | 核心被动：奇巧缤纷 |  | live | official |
 | [passive:1441:0](terms/skill-15.md#passive14410) | 핵심 패시브: 달궈진 칼날의 기세 | Core Passive: Mighty Molten Edge | コアパッシブ：焔刃の勢 | 核心被动：熔锋之势 |  | live | official |
 | [passive:1041:0](terms/skill-2.md#passive10410) | 핵심 패시브: 뜨거운 파도 | Core Passive: Heatwave | コアパッシブ：熱波 | 核心被动：热浪 |  | live | official |
+| [passive:1601:0](terms/skill-22.md#passive16010) | 핵심 패시브: 몽현·원질 재구축 | Core Passive: Dream Manifestation = Genesis Reconstruction | コアパッシブ：むげん げんしつさいこう夢現=原質再構 | 核心被动：梦现=源质重构 |  | prerelease | official |
 | [passive:1501:0](terms/skill-17.md#passive15010) | 핵심 패시브: 무대를 뒤집는 핵심 | Core Passive: Innate Stage Presence | コアパッシブ：スポットライトの中心 | 核心被动：控场核心 |  | live | official |
 | [passive:1431:0](terms/skill-15.md#passive14310) | 핵심 패시브: 무명 타파 | Core Passive: Burning Clarity | コアパッシブ：無明照破 | 核心被动：照破无明 |  | live | official |
 | [passive:1471:0](terms/skill-16.md#passive14710) | 핵심 패시브: 뭇 산과 같이 | Core Passive: One With the Mountains | コアパッシブ：山岳重畳我の如し | 核心被动：群山如我 |  | live | official |
@@ -2108,6 +2233,7 @@ Use browser Find (Ctrl+F) for names in the four base languages and community out
 | [passive:1381:0](terms/skill-13.md#passive13810) | 핵심 패시브: 전위차 | Core Passive: Voltage Gap | コアパッシブ：電位差 | 核心被动：电位差 |  | live | official |
 | [passive:1571:0](terms/skill-19.md#passive15710) | 핵심 패시브: 정밀 유도 | Core Passive: Precise Guidance | コアパッシブ：精密誘導 | 核心被动：精准制导 |  | live | official |
 | [passive:1161:0](terms/skill-6.md#passive11610) | 핵심 패시브: 조연제 | Core Passive: Accelerant | コアパッシブ：アクセレラント | 核心被动：助燃剂 |  | live | official |
+| [passive:1651:0](terms/skill-23.md#passive16510) | 핵심 패시브: 종말의 소나타 | Core Passive: Terminating Sonata | コアパッシブ：終幕のソナタ | 核心被动：终焉奏鸣 |  | prerelease | official |
 | [passive:1291:0](terms/skill-10.md#passive12910) | 핵심 패시브: 종말의 심판 | Core Passive: Terminating Verdict | コアパッシブ：終末の裁定 | 核心被动：终末裁决 |  | live | official |
 | [passive:1061:0](terms/skill-2.md#passive10610) | 핵심 패시브: 집중 | Core Passive: Hyperfocus | コアパッシブ：集中 | 核心被动：专注 |  | live | official |
 | [passive:1611:0](terms/skill-20.md#passive16110) | 핵심 패시브: 창백한 피의 연회 | Core Passive: Banquet of Pale Blood | コアパッシブ：蒼白の血宴 | 核心被动：苍白血宴 |  | live | official |
@@ -2123,6 +2249,7 @@ Use browser Find (Ctrl+F) for names in the four base languages and community out
 | [passive:1011:0](terms/skill-21.md#passive10110) | 핵심 패시브: 파동 전압 | Core Passive: Fluctuating Voltage | コアパッシブ：波動電圧 | 核心被动：波动电压 |  | live | official |
 | [passive:1281:0](terms/skill-9.md#passive12810) | 핵심 패시브: 파워 차지 | Core Passive: Power Charge | コアパッシブ：パワーチャージ | 核心被动：动力蓄能 |  | live | official |
 | [passive:1101:0](terms/skill-4.md#passive11010) | 핵심 패시브: 폭파 망치 | Core Passive: Demolition Hammer | コアパッシブ：爆砕槌 | 核心被动：爆破锤 |  | live | official |
+| [passive:1661:0](terms/skill-23.md#passive16610) | 핵심 패시브: 폴리포닉 공명 | Core Passive: Polyphonic Resonance | コアパッシブ：共鳴のポリフォニー | 核心被动：复调共鸣 |  | prerelease | official |
 | [passive:1181:0](terms/skill-6.md#passive11810) | 핵심 패시브: 프리 드라이버 격침 | Core Passive: Pre-Driven Needle | コアパッシブ：プリドライバ撃針 | 核心被动：预驱动撞针 |  | live | official |
 | [passive:1361:0](terms/skill-12.md#passive13610) | 핵심 패시브: 허를 찌르는 눈동자 | Core Passive: Soul-Searching Gaze | コアパッシブ：虚を突く幽目 | 核心被动：破隙幽瞳 |  | live | official |
 | [passive:1111:0](terms/skill-4.md#passive11110) | 핵심 패시브: 형제 단합! | Core Passive: Brothers in Arms! | コアパッシブ：兄弟と一つに！ | 核心被动：兄弟齐心！ |  | live | official |
@@ -2136,6 +2263,7 @@ Use browser Find (Ctrl+F) for names in the four base languages and community out
 | [talent:1641:3](terms/mindscape-name-8.md#talent16413) | 허수아비 증후군 | Scarecrow Complex | かかし症候群 | 稻草人症候群 |  | live | official |
 | [monster:930172](terms/enemy-6.md#monster930172) | 허스크론 | Huskron | ハスクロン | 赫斯克龙 |  | live | official |
 | [monster:940001](terms/enemy-6.md#monster940001) | 허스크론 | Huskron | ハスクロン | 赫斯克龙 |  | live | official |
+| [talent:1601:4](terms/mindscape-name-8.md#talent16014) | 헌신자의 허상 | The Devotee's Phantom | 献身の虚像 | 奉献者的虚像 |  | prerelease | official |
 | [monster:30039](terms/enemy-3.md#monster30039) | 헤이토 | Haytor | ハイヨト | 赫由托 |  | live | official |
 | [monster:300391](terms/enemy-5.md#monster300391) | 헤이토 | Haytor | ハイヨト | 赫由托 |  | live | official |
 | [weapon:14110](terms/w-engine-2.md#weapon14110) | 헬파이어 기어 | Hellfire Gears | 燃獄ギア | 燃狱齿轮 |  | live | official |
@@ -2154,6 +2282,7 @@ Use browser Find (Ctrl+F) for names in the four base languages and community out
 | [talent:1441:5](terms/mindscape-name-6.md#talent14415) | 혼자가 아닌 나 | Lone Shadow Returns to the Pack | 影は群れへと帰る | 孤影归群 |  | live | official |
 | [item:110008](terms/material-2.md#item110008) | 혼탁한 무늬의 결정 | Clouded Crystalline Substance | 結晶化沈殿物 | 浊纹晶质 |  | live | official |
 | [talent:1581:6](terms/mindscape-name-7.md#talent15816) | 홀로 선 깃털의 날갯짓 | Lone Feather's Endless Flight | 孤独な翼と幾千の羽ばたき | 千度振翅的孑羽 |  | live | official |
+| [talent:1651:1](terms/mindscape-name-8.md#talent16511) | 화려한 옷의 광상 | Rhapsody of Enchanting Attire | 魅惑の装いと狂想 | 绮梦华服的狂想 |  | prerelease | official |
 | [talent:1551:2](terms/mindscape-name-7.md#talent15512) | 화염의 기사 | Blazing Cavalry | 赫炎の鉄騎 | 煜焰铁骑 |  | live | official |
 | [weapon:14116](terms/w-engine-2.md#weapon14116) | 화염의 월계관 | Blazing Laurel | 炎心の桂冠 | 焰心桂冠 |  | live | official |
 | [skill:1311:special:2](terms/skill-10.md#skill1311special2) | 화음 | Chord | コード | 和弦 |  | live | official |
@@ -2179,6 +2308,7 @@ Use browser Find (Ctrl+F) for names in the four base languages and community out
 | [skill:1311:dodge:2](terms/skill-10.md#skill1311dodge2) | 회피 반격: 〈엄브렐라 왈츠〉 | Dodge Counter: "Umbrella Waltz" | 回避反撃：アンブレラ・ワルツ | 闪避反击：《折伞华尔兹》 |  | live | official |
 | [skill:1211:dodge:2](terms/skill-7.md#skill1211dodge2) | 회피 반격: 「Bangboo」 회생 | Dodge Counter: Bangboo Callback | 回避反撃：ボンプ回生 | 闪避反击：邦布回魂 |  | live | official |
 | [skill:1461:dodge:2](terms/skill-15.md#skill1461dodge2) | 회피 반격: 갈라진 꽃받침 | Dodge Counter: Blossom Burst | 回避反撃：乱れ咲く花々 | 闪避反击：裂萼纷华 |  | live | official |
+| [skill:1601:dodge:2](terms/skill-22.md#skill1601dodge2) | 회피 반격: 거세지는 불길 | Dodge Counter: Rising Embers | 回避反撃：燃えたつおきび熾火 | 闪避反击：潜火渐炽 |  | prerelease | official |
 | [skill:1401:dodge:2](terms/skill-13.md#skill1401dodge2) | 회피 반격: 검빛 의례 | Dodge Counter: Ceremony of Swordlight | 回避反撃：剣閃の儀 | 闪避反击：剑闪之仪 |  | live | official |
 | [skill:1091:dodge:2](terms/skill-3.md#skill1091dodge2) | 회피 반격: 겨울 참새 | Dodge Counter: Kan Suzume | 回避反撃：寒雀 | 闪避反击：寒雀 |  | live | official |
 | [skill:1631:dodge:2](terms/skill-21.md#skill1631dodge2) | 회피 반격: 격살 | Dodge Counter: Fatal End | 回避反撃：ふうめつ風滅 | 闪避反击：梢杀 |  | live | official |
@@ -2210,11 +2340,13 @@ Use browser Find (Ctrl+F) for names in the four base languages and community out
 | [skill:1101:dodge:4](terms/skill-3.md#skill1101dodge4) | 회피 반격: 무시하지 마 | Dodge Counter: Don't Look Down on Me | 回避反撃：見くびるな！ | 闪避反击：别小看我 |  | live | official |
 | [skill:1301:dodge:2](terms/skill-10.md#skill1301dodge2) | 회피 반격: 반격의 기회 | Dodge Counter: Counter Strike Opportunity | 回避反撃：反撃のチャンス | 闪避反击：反攻战机 |  | live | official |
 | [skill:1591:dodge:2](terms/skill-20.md#skill1591dodge2) | 회피 반격: 반격의 창 | Dodge Counter: Counterthrust | 回避反撃：見返りの槍 | 闪避反击：回马枪 |  | live | official |
+| [skill:1661:dodge:2](terms/skill-23.md#skill1661dodge2) | 회피 반격: 반짝이는 박자 | Dodge Counter: Twinkling Rhythm | 回避反撃：きら煌めくビート | 闪避反击：闪烁节拍 |  | prerelease | official |
 | [skill:1451:dodge:2](terms/skill-15.md#skill1451dodge2) | 회피 반격: 별가루 메아리 | Dodge Counter: Stardust Echo | 回避反撃：スターダストエコー | 闪避反击：星尘回响 |  | live | official |
 | [skill:1411:dodge:2](terms/skill-14.md#skill1411dodge2) | 회피 반격: 복수 시작~ | Dodge Counter: Time for Payback~ | 回避反撃：仕返し、はじめ！ | 闪避反击：报复开始~ |  | live | official |
 | [skill:1441:dodge:2](terms/skill-15.md#skill1441dodge2) | 회피 반격: 빛나는 칼날·교란 | Dodge Counter: Radiant Blade - Battle Sweep | 回避反撃：耀刃・撹乱 | 闪避反击：曜刃·掠阵 |  | live | official |
 | [skill:1371:dodge:3](terms/skill-12.md#skill1371dodge3) | 회피 반격: 사수 척결 | Dodge Counter: Banishing Blow | 回避反撃：祓いの一撃 | 闪避反击：除祟一击 |  | live | official |
 | [skill:1421:dodge:2](terms/skill-14.md#skill1421dodge2) | 회피 반격: 산과 바다를 뒤엎다 | Dodge Counter: Moving Mountains and Seas | 回避反撃：天地一変 | 闪避反击：移峰倒海 |  | live | official |
+| [skill:1601:dodge:7](terms/skill-22.md#skill1601dodge7) | 회피 반격: 서리불의 날 | Dodge Counter: Frostflame Edge | 回避反撃：さ冴ゆるれいえん冷焔 | 闪避反击：冷焰凝锋 |  | prerelease | official |
 | [skill:1161:dodge:2](terms/skill-5.md#skill1161dodge2) | 회피 반격: 섬광 | Dodge Counter: Blazing Flash | 回避反撃：ブレイジングドライブ | 闪避反击：烈闪 |  | live | official |
 | [skill:1151:dodge:2](terms/skill-5.md#skill1151dodge2) | 회피 반격: 송곳니 반응! | Dodge Counter: Returning Tusk! | 回避反撃：牙を剥く！ | 闪避反击：獠牙折转！ |  | live | official |
 | [skill:1481:dodge:2](terms/skill-16.md#skill1481dodge2) | 회피 반격: 수신 불가 | Dodge Counter: Number Unavailable | 回避反撃：いま出られないんですぅ | 闪避反击：无法接听 |  | live | official |
@@ -2237,6 +2369,7 @@ Use browser Find (Ctrl+F) for names in the four base languages and community out
 | [skill:1381:dodge:3](terms/skill-13.md#skill1381dodge3) | 회피 반격: 접지 회격 | Dodge Counter: Ground Flash Counter | 回避反撃：対地放電 | 闪避反击：地闪回击 |  | live | official |
 | [skill:1431:dodge:3](terms/skill-14.md#skill1431dodge3) | 회피 반격: 제비 같은 민첩함 | Dodge Counter: Swallow Strike | 回避反撃：燕襲 | 闪避反击：燕袭 |  | live | official |
 | [skill:1341:dodge:2](terms/skill-11.md#skill1341dodge2) | 회피 반격: 찰나의 섬광 | Dodge Counter: Swift Blink | 回避反撃：瞬閃の一撃 | 闪避反击：倏忽闪 |  | live | official |
+| [skill:1651:dodge:2](terms/skill-22.md#skill1651dodge2) | 회피 반격: 찰나의 소멸 | Dodge Counter: Ephemeral | 回避反撃：またた瞬き | 闪避反击：倏逝 |  | prerelease | official |
 | [skill:1351:dodge:2](terms/skill-11.md#skill1351dodge2) | 회피 반격: 철저한 보복 | Dodge Counter: Relentless Retribution | 回避反撃：目には目を | 闪避反击：睚眦必报 |  | live | official |
 | [skill:1121:dodge:2](terms/skill-4.md#skill1121dodge2) | 회피 반격: 청산 | Dodge Counter: Accounts Settled | 回避反撃：清算 | 闪避反击：清算 |  | live | official |
 | [skill:1281:dodge:2](terms/skill-9.md#skill1281dodge2) | 회피 반격: 파워 드리프트 | Dodge Counter: Power Drift | 回避反撃：パワー・ドリフト | 闪避反击：动力漂移 |  | live | official |
@@ -2256,9 +2389,11 @@ Use browser Find (Ctrl+F) for names in the four base languages and community out
 | [skill:1311:dodge:0](terms/skill-10.md#skill1311dodge0) | 회피: 〈미니 왈츠〉 | Dodge: "Mini Waltz" | 回避：マイナーワルツ | 闪避：《小华尔兹》 |  | live | official |
 | [skill:1571:dodge:0](terms/skill-19.md#skill1571dodge0) | 회피: 개발 규범 | Dodge: Development Protocols | 回避：開発ガイドライン | 闪避：开发规范 |  | live | official |
 | [skill:1581:dodge:0](terms/skill-19.md#skill1581dodge0) | 회피: 거두어진 빛 | Dodge: Retreating Light | 回避：暗転 | 闪避：敛光 |  | live | official |
+| [skill:1601:dodge:3](terms/skill-22.md#skill1601dodge3) | 회피: 공간 재구축 | Dodge: Spatial Reconstruction | 回避：くうかんさいこう空間再構 | 闪避：空间重构 |  | prerelease | official |
 | [skill:1591:dodge:0](terms/skill-20.md#skill1591dodge0) | 회피: 구름을 밟듯 | Dodge: Cloudstep | 回避：雲踏むがごとく | 闪避：蹑云 |  | live | official |
 | [skill:1431:dodge:1](terms/skill-14.md#skill1431dodge1) | 회피: 구름의 종적 | Dodge: Wandering Cloud | 回避：逍遥雲跡 | 闪避：逍遥云踪 |  | live | official |
 | [skill:1451:dodge:0](terms/skill-15.md#skill1451dodge0) | 회피: 그림자 끌기 | Dodge: Fading Silhouette | 回避：ティルトシャドウ | 闪避：曳影 |  | live | official |
+| [skill:1651:dodge:0](terms/skill-22.md#skill1651dodge0) | 회피: 그림자 추격 | Dodge: Shadow Pursuit | 回避：影追い | 闪避：逐影 |  | prerelease | official |
 | [skill:1251:dodge:0](terms/skill-8.md#skill1251dodge0) | 회피: 기러기가 남긴 소리 | Dodge: Swan Song | 回避：雁の聲 | 闪避：雁过声 |  | live | official |
 | [skill:1291:dodge:0](terms/skill-9.md#skill1291dodge0) | 회피: 기만의 그림자 | Dodge: Phantasm | 回避：シェード | 闪避：诡影 |  | live | official |
 | [skill:1411:dodge:0](terms/skill-14.md#skill1411dodge0) | 회피: 깜짝 놀랐지? | Dodge: Did I Scare You? | 回避：びっくりしたぁ？ | 闪避：吓到了吗？ |  | live | official |
@@ -2282,6 +2417,7 @@ Use browser Find (Ctrl+F) for names in the four base languages and community out
 | [skill:1521:dodge:0](terms/skill-17.md#skill1521dodge0) | 회피: 사행 | Dodge: Slither | 回避：クネっとね | 闪避：蛇行 |  | live | official |
 | [skill:1471:dodge:1](terms/skill-16.md#skill1471dodge1) | 회피: 산맥 넘기 | Dodge: Overcome Peaks | 回避：越山 | 闪避：越岭 |  | live | official |
 | [skill:1471:dodge:0](terms/skill-16.md#skill1471dodge0) | 회피: 산처럼 굳건한 | Dodge: Immovable Mountain | 回避：動かざること山の如し | 闪避：不动如山 |  | live | official |
+| [skill:1661:dodge:0](terms/skill-23.md#skill1661dodge0) | 회피: 살랑이는 춤사위 | Dodge: Sway to the Music | 回避：たゆた揺蕩うスウィング | 闪避：摇曳轻舞 |  | prerelease | official |
 | [skill:1381:dodge:0](terms/skill-12.md#skill1381dodge0) | 회피: 섬전 | Dodge: Strobe | 回避：閃輝 | 闪避：频闪 |  | live | official |
 | [skill:1191:dodge:0](terms/skill-6.md#skill1191dodge0) | 회피: 소용돌이 | Dodge: Vortex | 回避：渦 | 闪避：涡漩 |  | live | official |
 | [skill:1331:dodge:3](terms/skill-11.md#skill1331dodge3) | 회피: 숙녀의 걸음 | Dodge: Dainty Steps | 回避：レディーワルツ | 闪避：淑女滑步 |  | live | official |
@@ -2302,6 +2438,8 @@ Use browser Find (Ctrl+F) for names in the four base languages and community out
 | [skill:1371:dodge:0](terms/skill-12.md#skill1371dodge0) | 회피: 운무 은신법 | Dodge: Hidden Cloud Technique | 回避：雲隠れの術 | 闪避：隐云身法 |  | live | official |
 | [skill:1051:dodge:0](terms/skill-2.md#skill1051dodge0) | 회피: 움직이는 꿈 | Dodge: Dreamshift | 回避：夢遊歩 | 闪避：迁梦 |  | live | official |
 | [skill:1111:dodge:0](terms/skill-4.md#skill1111dodge0) | 회피: 움직이자고 | Dodge: Let's Move | 回避：体を動かせ！ | 闪避：动起来 |  | live | official |
+| [skill:1601:dodge:5](terms/skill-22.md#skill1601dodge5) | 회피: 원정 | Dodge: Expedition | 回避：せいどう征道 | 闪避：巡征 |  | prerelease | official |
+| [skill:1601:dodge:0](terms/skill-22.md#skill1601dodge0) | 회피: 위상 충돌 | Dodge: Phase Collapse | 回避：位相圧縮 | 闪避：相位折叠 |  | prerelease | official |
 | [skill:1531:dodge:1](terms/skill-18.md#skill1531dodge1) | 회피: 은하 횡단 | Dodge: Through the Galaxy | 回避：銀河爆走 | 闪避：银河横行 |  | live | official |
 | [skill:1301:dodge:0](terms/skill-10.md#skill1301dodge0) | 회피: 일렁이는 불빛 | Dodge: Flickering Flames | 回避：揺らめく炎光 | 闪避：摇曳火光 |  | live | official |
 | [skill:1631:dodge:3](terms/skill-21.md#skill1631dodge3) | 회피: 자발적 | Dodge: Spontaneity | 回避：意のままに | 闪避：写意 |  | live | official |
@@ -2337,7 +2475,8 @@ Use browser Find (Ctrl+F) for names in the four base languages and community out
 | [item:116](terms/currency-1.md#item116) | Bangboo 코인 | Bangbuck | ボンプコイン | 邦布币 |  | live | official |
 | [stat:33100](terms/stat-1.md#stat33100) | HP | HP | HP | 生命值 |  | live | official |
 | [stat-percent-hp](terms/community-1.md#stat-percent-hp) | HP% | HP% | HP% | 生命值百分比 | ko: 체퍼 · en: HP% · zh-CN: 大生命 | live | unofficial · needs-review |
-| [monster:40039](terms/enemy-6.md#monster40039) | — | Integrated · Haytor | 異性体・ハイヨト | — |  | prerelease | official |
+| [monster:40039](terms/enemy-6.md#monster40039) | — | Integrated · Haytor | 異性体・ハイヨト | — |  | needs-review | official |
+| [monster:30057](terms/enemy-6.md#monster30057) | — | — | — | 复写体·僭越者 |  | prerelease | official |
 | [talent:1621:4](terms/mindscape-name-8.md#talent16214) | R.I.P | R.I.P. | R.I.P. | R.I.P. |  | live | official |
 | [community:preserve-san-z](terms/community-1.md#communitypreserve-san-z) | san-z | san-z | san-z | san-z |  | live | unofficial |
 | [item:301001](terms/material-3.md#item301001) | W-엔진 배터리 | W-Engine Battery | 音動機用蓄電池 | 音擎蓄电池 |  | live | official |

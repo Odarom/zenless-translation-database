@@ -69,7 +69,7 @@ const glossary = db.prompt(candidates, {
 | `classification` | 이름·별칭·현재 대표 출력을 각각 `official`, `unofficial`, `needs-review`로 분류합니다. |
 | `tags` | 개념에 포함된 표현 분류의 합집합. 개별 표현의 분류는 `classification`을 확인하세요. |
 
-`live`는 공식성이나 제작사 검수를 뜻하지 않습니다. `prerelease`는 기존 미출시 자료이며, `unspecified`는 출시 상태 미지정입니다. 이름이 없는 언어는 원문을 유지하고 새 이름을 만들지 마세요. 의미와 규칙은 주로 한국어인 DB 원문을 유지합니다.
+`live`는 공식성이나 제작사 검수를 뜻하지 않습니다. `prerelease`는 기존 미출시 자료이며, `unspecified`는 출시 상태 미지정입니다. 최신 원본에서 사라져 검토 중인 항목도 기존 SDK 호환을 위해 `unspecified` 및 `autoUse: false`로 제공하며, 전체 `zzz.json`에는 `needs-review` 상태를 그대로 남깁니다. 이름이 없는 언어는 원문을 유지하고 새 이름을 만들지 마세요. 의미와 규칙은 주로 한국어인 DB 원문을 유지합니다.
 
 ## 요청 크기와 업데이트
 

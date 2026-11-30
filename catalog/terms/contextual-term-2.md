@@ -1,6 +1,6 @@
-# 참고 명사 / Contextual terms / 文脈を要する用語 / 语境用语 (2/2)
+# 참고 명사 / Contextual terms / 文脈を要する用語 / 语境用语 (2/3)
 
-[←](./contextual-term-1.md) · [분류 / Categories / 分類 / 分类](../BROWSE.md) · [전체 / Index / 全件 / 全部](../INDEX.md)
+[←](./contextual-term-1.md) · [분류 / Categories / 分類 / 分类](../BROWSE.md) · [전체 / Index / 全件 / 全部](../INDEX.md) · [→](./contextual-term-3.md)
 
 [한국어](#한국어) · [English](#english) · [日本語](#日本語) · [简体中文](#简体中文)
 
@@ -1214,7 +1214,7 @@ One ID represents one concept. Names, input aliases and community-style output h
 
 - ID: noun:4000050 · Status: live · autoUse: false
 - [태그 / Tags / タグ / 标签](../TAGS.md): 공식 / Official / 正式 / 官方
-- 입력 별칭 / Input aliases / 入力別名 / 输入别名 [공식 / Official / 正式 / 官方]: 에너지 축적 · 에너지축적 · Kinetic Buildup · エネルギー蓄積 · 动能积蓄 · 운동 에너지 축적 · 運動エネルギー蓄積
+- 입력 별칭 / Input aliases / 入力別名 / 输入别名 [공식 / Official / 正式 / 官方]: 에너지 축적 · 에너지축적 · Kinetic Buildup · エネルギー蓄積 · 动能积蓄 · 運動エネルギー蓄積 · 운동 에너지 축적
 - 의미 / Meaning / 意味 / 含义: 젠레스 존 제로 contextual-term 명칭. 동일 원본 항목의 언어별 표기를 연결함.
 - 적용 규칙 / Usage rule / 適用規則 / 使用规则: 참고 용어·특정 효과·모드의 명칭. 일반 전투 동작과 동명이의어 및 사이트 표기와의 혼동이 있으므로 검수 전 자동 조회에서 제외한다. 예: 효과 이름 Chain Attack=콤보는 전투 동작 Chain Attack=콤보 스킬과 별개다.
 - 출처 / Sources / 出典 / 来源: [1](https://static.nanoka.cc/zzz/3.3/ko/noun.json) · [2](https://static.nanoka.cc/zzz/3.3/en/noun.json) · [3](https://static.nanoka.cc/zzz/3.3/ja/noun.json) · [4](https://static.nanoka.cc/zzz/3.3/zh/noun.json)
@@ -1244,7 +1244,7 @@ One ID represents one concept. Names, input aliases and community-style output h
 
 - ID: noun:4000051 · Status: live · autoUse: false
 - [태그 / Tags / タグ / 标签](../TAGS.md): 공식 / Official / 正式 / 官方
-- 입력 별칭 / Input aliases / 入力別名 / 输入别名 [공식 / Official / 正式 / 官方]: 정밀 축적 · 정밀축적 · Precise Buildup · 高精度蓄積 · 精准积蓄 · 精密チャージ · Precision Charge · 精密蓄積
+- 입력 별칭 / Input aliases / 入力別名 / 输入别名 [공식 / Official / 正式 / 官方]: 정밀 축적 · 정밀축적 · Precise Buildup · 高精度蓄積 · 精准积蓄 · Precision Charge · 精密蓄積 · 精密チャージ
 - 의미 / Meaning / 意味 / 含义: 젠레스 존 제로 contextual-term 명칭. 동일 원본 항목의 언어별 표기를 연결함.
 - 적용 규칙 / Usage rule / 適用規則 / 使用规则: 참고 용어·특정 효과·모드의 명칭. 일반 전투 동작과 동명이의어 및 사이트 표기와의 혼동이 있으므로 검수 전 자동 조회에서 제외한다. 예: 효과 이름 Chain Attack=콤보는 전투 동작 Chain Attack=콤보 스킬과 별개다.
 - 출처 / Sources / 出典 / 来源: [1](https://static.nanoka.cc/zzz/3.3/ko/noun.json) · [2](https://static.nanoka.cc/zzz/3.3/en/noun.json) · [3](https://static.nanoka.cc/zzz/3.3/ja/noun.json) · [4](https://static.nanoka.cc/zzz/3.3/zh/noun.json)
@@ -1521,4 +1521,4 @@ One ID represents one concept. Names, input aliases and community-style output h
 - 출처 / Sources / 出典 / 来源: [1](https://zenless.hoyoverse.com/en-us/news/167015) · [2](https://static.nanoka.cc/zzz/3.3/monster.json) · [3](https://zenless-zone-zero.fandom.com/wiki/Truvia)
 
 
-[←](./contextual-term-1.md) · [분류 / Categories / 分類 / 分类](../BROWSE.md) · [전체 / Index / 全件 / 全部](../INDEX.md)
+[←](./contextual-term-1.md) · [분류 / Categories / 分類 / 分类](../BROWSE.md) · [전체 / Index / 全件 / 全部](../INDEX.md) · [→](./contextual-term-3.md)

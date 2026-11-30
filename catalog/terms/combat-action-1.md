@@ -705,4 +705,34 @@ One ID represents one concept. Names, input aliases and community-style output h
 - 출처 / Sources / 出典 / 来源: [1](https://static.nanoka.cc/zzz/3.2/ko/character/1011.json) · [2](https://static.nanoka.cc/zzz/3.2/en/character/1011.json) · [3](https://static.nanoka.cc/zzz/3.2/ja/character/1011.json) · [4](https://static.nanoka.cc/zzz/3.2/zh/character/1011.json)
 
 
+### combat:switch-lead
+
+| 한국어 | English | 日本語 | 简体中文 |
+|---|---|---|---|
+| 주 조작 캐릭터 교체 [공식 / Official / 正式 / 官方] | Switch Lead [공식 / Official / 正式 / 官方] | キャラ切替 [공식 / Official / 正式 / 官方] | 切换主控 [공식 / Official / 正式 / 官方] |
+
+<details><summary>추가 언어 / More languages / その他の言語 / 其他语言</summary>
+
+| Language | Name |
+|---|---|
+| 繁體中文 (zh-Hant) | — |
+| Deutsch (de) | — |
+| Français (fr) | — |
+| Español (es) | — |
+| Português (pt) | — |
+| Русский (ru) | — |
+| ไทย (th) | — |
+| Tiếng Việt (vi) | — |
+| Bahasa Indonesia (id) | — |
+
+</details>
+
+- ID: combat:switch-lead · Status: prerelease · autoUse: true
+- [태그 / Tags / タグ / 标签](../TAGS.md): 공식 / Official / 正式 / 官方
+- 입력 별칭 / Input aliases / 入力別名 / 输入别名 [공식 / Official / 正式 / 官方]: 주 조작 캐릭터 교체 · 주조작캐릭터교체 · Switch Lead · キャラ切替 · 切换主控
+- 의미 / Meaning / 意味 / 含义: 젠레스 존 제로 combat-action 명칭. 동일 원본 항목의 언어별 표기를 연결함.
+- 적용 규칙 / Usage rule / 適用規則 / 使用规则: 게임 문맥에서 해당 항목을 뜻할 때만 적용. 일반 단어와 동명이의 항목은 문맥으로 구분한다.
+- 출처 / Sources / 出典 / 来源: [1](https://static.nanoka.cc/zzz/3.4.12+20888497/ko/character/1601.json) · [2](https://static.nanoka.cc/zzz/3.4.12+20888497/en/character/1601.json) · [3](https://static.nanoka.cc/zzz/3.4.12+20888497/ja/character/1601.json) · [4](https://static.nanoka.cc/zzz/3.4.12+20888497/zh/character/1601.json)
+
+
 [분류 / Categories / 分類 / 分类](../BROWSE.md) · [전체 / Index / 全件 / 全部](../INDEX.md)

@@ -344,7 +344,7 @@ One ID represents one concept. Names, input aliases and community-style output h
 
 - ID: talent:1631:1 · Status: live · autoUse: true
 - [태그 / Tags / タグ / 标签](../TAGS.md): 공식 / Official / 正式 / 官方
-- 입력 별칭 / Input aliases / 入力別名 / 输入别名 [공식 / Official / 正式 / 官方]: 더블 에스프레소 · 더블에스프레소 · Double Espresso · エスプレッソ・ダブル · 双份浓缩 · ダブルエスプレッソ · ...
+- 입력 별칭 / Input aliases / 入力別名 / 输入别名 [공식 / Official / 正式 / 官方]: 더블 에스프레소 · 더블에스프레소 · Double Espresso · エスプレッソ・ダブル · 双份浓缩 · ... · ダブルエスプレッソ
 - 의미 / Meaning / 意味 / 含义: 젠레스 존 제로 mindscape-name 명칭. 동일 원본 항목의 언어별 표기를 연결함.
 - 적용 규칙 / Usage rule / 適用規則 / 使用规则: 게임 문맥에서 해당 항목을 뜻할 때만 적용. 일반 단어와 동명이의 항목은 문맥으로 구분한다.
 - 출처 / Sources / 出典 / 来源: [1](https://static.nanoka.cc/zzz/3.3/ko/character/1631.json) · [2](https://static.nanoka.cc/zzz/3.3/en/character/1631.json) · [3](https://static.nanoka.cc/zzz/3.3/ja/character/1631.json) · [4](https://static.nanoka.cc/zzz/3.3/zh/character/1631.json)
@@ -434,7 +434,7 @@ One ID represents one concept. Names, input aliases and community-style output h
 
 - ID: talent:1631:4 · Status: live · autoUse: true
 - [태그 / Tags / タグ / 标签](../TAGS.md): 공식 / Official / 正式 / 官方
-- 입력 별칭 / Input aliases / 入力別名 / 输入别名 [공식 / Official / 正式 / 官方]: 빛과 그림자의 경계 · 빛과그림자의경계 · Between Light and Shadow · 光と影のはざまに · 光与影的界限 · 光と影の境界線 · ...
+- 입력 별칭 / Input aliases / 入力別名 / 输入别名 [공식 / Official / 正式 / 官方]: 빛과 그림자의 경계 · 빛과그림자의경계 · Between Light and Shadow · 光と影のはざまに · 光与影的界限 · ... · 光と影の境界線
 - 의미 / Meaning / 意味 / 含义: 젠레스 존 제로 mindscape-name 명칭. 동일 원본 항목의 언어별 표기를 연결함.
 - 적용 규칙 / Usage rule / 適用規則 / 使用规则: 게임 문맥에서 해당 항목을 뜻할 때만 적용. 일반 단어와 동명이의 항목은 문맥으로 구분한다.
 - 출처 / Sources / 出典 / 来源: [1](https://static.nanoka.cc/zzz/3.3/ko/character/1631.json) · [2](https://static.nanoka.cc/zzz/3.3/en/character/1631.json) · [3](https://static.nanoka.cc/zzz/3.3/ja/character/1631.json) · [4](https://static.nanoka.cc/zzz/3.3/zh/character/1631.json)
@@ -464,7 +464,7 @@ One ID represents one concept. Names, input aliases and community-style output h
 
 - ID: talent:1631:5 · Status: live · autoUse: true
 - [태그 / Tags / タグ / 标签](../TAGS.md): 공식 / Official / 正式 / 官方
-- 입력 별칭 / Input aliases / 入力別名 / 输入别名 [공식 / Official / 正式 / 官方]: 얼지 않은 마음 · 얼지않은마음 · A Heart Above 0°C · 心は零度になりきれない · 非零度的心 · 영도가 아닌 마음 · 心は零度にあらず · ...
+- 입력 별칭 / Input aliases / 入力別名 / 输入别名 [공식 / Official / 正式 / 官方]: 얼지 않은 마음 · 얼지않은마음 · A Heart Above 0°C · 心は零度になりきれない · 非零度的心 · ... · 영도가 아닌 마음 · 心は零度にあらず
 - 의미 / Meaning / 意味 / 含义: 젠레스 존 제로 mindscape-name 명칭. 동일 원본 항목의 언어별 표기를 연결함.
 - 적용 규칙 / Usage rule / 適用規則 / 使用规则: 게임 문맥에서 해당 항목을 뜻할 때만 적용. 일반 단어와 동명이의 항목은 문맥으로 구분한다.
 - 출처 / Sources / 出典 / 来源: [1](https://static.nanoka.cc/zzz/3.3/ko/character/1631.json) · [2](https://static.nanoka.cc/zzz/3.3/en/character/1631.json) · [3](https://static.nanoka.cc/zzz/3.3/ja/character/1631.json) · [4](https://static.nanoka.cc/zzz/3.3/zh/character/1631.json)
@@ -678,6 +678,546 @@ One ID represents one concept. Names, input aliases and community-style output h
 - 의미 / Meaning / 意味 / 含义: 젠레스 존 제로 mindscape-name 명칭. 동일 원본 항목의 언어별 표기를 연결함.
 - 적용 규칙 / Usage rule / 適用規則 / 使用规则: 게임 문맥에서 해당 항목을 뜻할 때만 적용. 일반 단어와 동명이의 항목은 문맥으로 구분한다.
 - 출처 / Sources / 出典 / 来源: [1](https://static.nanoka.cc/zzz/3.3/ko/character/1641.json) · [2](https://static.nanoka.cc/zzz/3.3/en/character/1641.json) · [3](https://static.nanoka.cc/zzz/3.3/ja/character/1641.json) · [4](https://static.nanoka.cc/zzz/3.3/zh/character/1641.json)
+
+
+### talent:1601:1
+
+| 한국어 | English | 日本語 | 简体中文 |
+|---|---|---|---|
+| 숨은 공허 사냥꾼 [공식 / Official / 正式 / 官方] | The Reclusive Void Hunter [공식 / Official / 正式 / 官方] | 世を忍ぶ虚狩り [공식 / Official / 正式 / 官方] | 隐世的虚狩 [공식 / Official / 正式 / 官方] |
+
+<details><summary>추가 언어 / More languages / その他の言語 / 其他语言</summary>
+
+| Language | Name |
+|---|---|
+| 繁體中文 (zh-Hant) | — |
+| Deutsch (de) | — |
+| Français (fr) | — |
+| Español (es) | — |
+| Português (pt) | — |
+| Русский (ru) | — |
+| ไทย (th) | — |
+| Tiếng Việt (vi) | — |
+| Bahasa Indonesia (id) | — |
+
+</details>
+
+- ID: talent:1601:1 · Status: prerelease · autoUse: true
+- [태그 / Tags / タグ / 标签](../TAGS.md): 공식 / Official / 正式 / 官方
+- 입력 별칭 / Input aliases / 入力別名 / 输入别名 [공식 / Official / 正式 / 官方]: 숨은 공허 사냥꾼 · 숨은공허사냥꾼 · The Reclusive Void Hunter · 世を忍ぶ虚狩り · 隐世的虚狩
+- 의미 / Meaning / 意味 / 含义: 젠레스 존 제로 mindscape-name 명칭. 동일 원본 항목의 언어별 표기를 연결함.
+- 적용 규칙 / Usage rule / 適用規則 / 使用规则: 게임 문맥에서 해당 항목을 뜻할 때만 적용. 일반 단어와 동명이의 항목은 문맥으로 구분한다.
+- 출처 / Sources / 出典 / 来源: [1](https://static.nanoka.cc/zzz/3.4.12+20888497/ko/character/1601.json) · [2](https://static.nanoka.cc/zzz/3.4.12+20888497/en/character/1601.json) · [3](https://static.nanoka.cc/zzz/3.4.12+20888497/ja/character/1601.json) · [4](https://static.nanoka.cc/zzz/3.4.12+20888497/zh/character/1601.json)
+
+
+### talent:1601:2
+
+| 한국어 | English | 日本語 | 简体中文 |
+|---|---|---|---|
+| 계승자의 반기 [공식 / Official / 正式 / 官方] | Heir's Rebel Flag [공식 / Official / 正式 / 官方] | 継承者の反旗 [공식 / Official / 正式 / 官方] | 继承者的叛旗 [공식 / Official / 正式 / 官方] |
+
+<details><summary>추가 언어 / More languages / その他の言語 / 其他语言</summary>
+
+| Language | Name |
+|---|---|
+| 繁體中文 (zh-Hant) | — |
+| Deutsch (de) | — |
+| Français (fr) | — |
+| Español (es) | — |
+| Português (pt) | — |
+| Русский (ru) | — |
+| ไทย (th) | — |
+| Tiếng Việt (vi) | — |
+| Bahasa Indonesia (id) | — |
+
+</details>
+
+- ID: talent:1601:2 · Status: prerelease · autoUse: true
+- [태그 / Tags / タグ / 标签](../TAGS.md): 공식 / Official / 正式 / 官方
+- 입력 별칭 / Input aliases / 入力別名 / 输入别名 [공식 / Official / 正式 / 官方]: 계승자의 반기 · 계승자의반기 · Heir's Rebel Flag · 継承者の反旗 · 继承者的叛旗
+- 의미 / Meaning / 意味 / 含义: 젠레스 존 제로 mindscape-name 명칭. 동일 원본 항목의 언어별 표기를 연결함.
+- 적용 규칙 / Usage rule / 適用規則 / 使用规则: 게임 문맥에서 해당 항목을 뜻할 때만 적용. 일반 단어와 동명이의 항목은 문맥으로 구분한다.
+- 출처 / Sources / 出典 / 来源: [1](https://static.nanoka.cc/zzz/3.4.12+20888497/ko/character/1601.json) · [2](https://static.nanoka.cc/zzz/3.4.12+20888497/en/character/1601.json) · [3](https://static.nanoka.cc/zzz/3.4.12+20888497/ja/character/1601.json) · [4](https://static.nanoka.cc/zzz/3.4.12+20888497/zh/character/1601.json)
+
+
+### talent:1601:3
+
+| 한국어 | English | 日本語 | 简体中文 |
+|---|---|---|---|
+| 셋으로 나눈 기대 [공식 / Official / 正式 / 官方] | Three Glimmers of Hope [공식 / Official / 正式 / 官方] | 三等分の期待 [공식 / Official / 正式 / 官方] | 三分的期许 [공식 / Official / 正式 / 官方] |
+
+<details><summary>추가 언어 / More languages / その他の言語 / 其他语言</summary>
+
+| Language | Name |
+|---|---|
+| 繁體中文 (zh-Hant) | — |
+| Deutsch (de) | — |
+| Français (fr) | — |
+| Español (es) | — |
+| Português (pt) | — |
+| Русский (ru) | — |
+| ไทย (th) | — |
+| Tiếng Việt (vi) | — |
+| Bahasa Indonesia (id) | — |
+
+</details>
+
+- ID: talent:1601:3 · Status: prerelease · autoUse: true
+- [태그 / Tags / タグ / 标签](../TAGS.md): 공식 / Official / 正式 / 官方
+- 입력 별칭 / Input aliases / 入力別名 / 输入别名 [공식 / Official / 正式 / 官方]: 셋으로 나눈 기대 · 셋으로나눈기대 · Three Glimmers of Hope · 三等分の期待 · 三分的期许
+- 의미 / Meaning / 意味 / 含义: 젠레스 존 제로 mindscape-name 명칭. 동일 원본 항목의 언어별 표기를 연결함.
+- 적용 규칙 / Usage rule / 適用規則 / 使用规则: 게임 문맥에서 해당 항목을 뜻할 때만 적용. 일반 단어와 동명이의 항목은 문맥으로 구분한다.
+- 출처 / Sources / 出典 / 来源: [1](https://static.nanoka.cc/zzz/3.4.12+20888497/ko/character/1601.json) · [2](https://static.nanoka.cc/zzz/3.4.12+20888497/en/character/1601.json) · [3](https://static.nanoka.cc/zzz/3.4.12+20888497/ja/character/1601.json) · [4](https://static.nanoka.cc/zzz/3.4.12+20888497/zh/character/1601.json)
+
+
+### talent:1601:4
+
+| 한국어 | English | 日本語 | 简体中文 |
+|---|---|---|---|
+| 헌신자의 허상 [공식 / Official / 正式 / 官方] | The Devotee's Phantom [공식 / Official / 正式 / 官方] | 献身の虚像 [공식 / Official / 正式 / 官方] | 奉献者的虚像 [공식 / Official / 正式 / 官方] |
+
+<details><summary>추가 언어 / More languages / その他の言語 / 其他语言</summary>
+
+| Language | Name |
+|---|---|
+| 繁體中文 (zh-Hant) | — |
+| Deutsch (de) | — |
+| Français (fr) | — |
+| Español (es) | — |
+| Português (pt) | — |
+| Русский (ru) | — |
+| ไทย (th) | — |
+| Tiếng Việt (vi) | — |
+| Bahasa Indonesia (id) | — |
+
+</details>
+
+- ID: talent:1601:4 · Status: prerelease · autoUse: true
+- [태그 / Tags / タグ / 标签](../TAGS.md): 공식 / Official / 正式 / 官方
+- 입력 별칭 / Input aliases / 入力別名 / 输入别名 [공식 / Official / 正式 / 官方]: 헌신자의 허상 · 헌신자의허상 · The Devotee's Phantom · 献身の虚像 · 奉献者的虚像
+- 의미 / Meaning / 意味 / 含义: 젠레스 존 제로 mindscape-name 명칭. 동일 원본 항목의 언어별 표기를 연결함.
+- 적용 규칙 / Usage rule / 適用規則 / 使用规则: 게임 문맥에서 해당 항목을 뜻할 때만 적용. 일반 단어와 동명이의 항목은 문맥으로 구분한다.
+- 출처 / Sources / 出典 / 来源: [1](https://static.nanoka.cc/zzz/3.4.12+20888497/ko/character/1601.json) · [2](https://static.nanoka.cc/zzz/3.4.12+20888497/en/character/1601.json) · [3](https://static.nanoka.cc/zzz/3.4.12+20888497/ja/character/1601.json) · [4](https://static.nanoka.cc/zzz/3.4.12+20888497/zh/character/1601.json)
+
+
+### talent:1601:5
+
+| 한국어 | English | 日本語 | 简体中文 |
+|---|---|---|---|
+| 서로의 안식처 [공식 / Official / 正式 / 官方] | Where We Belong [공식 / Official / 正式 / 官方] | 互いの帰る場所 [공식 / Official / 正式 / 官方] | 彼此的归处 [공식 / Official / 正式 / 官方] |
+
+<details><summary>추가 언어 / More languages / その他の言語 / 其他语言</summary>
+
+| Language | Name |
+|---|---|
+| 繁體中文 (zh-Hant) | — |
+| Deutsch (de) | — |
+| Français (fr) | — |
+| Español (es) | — |
+| Português (pt) | — |
+| Русский (ru) | — |
+| ไทย (th) | — |
+| Tiếng Việt (vi) | — |
+| Bahasa Indonesia (id) | — |
+
+</details>
+
+- ID: talent:1601:5 · Status: prerelease · autoUse: true
+- [태그 / Tags / タグ / 标签](../TAGS.md): 공식 / Official / 正式 / 官方
+- 입력 별칭 / Input aliases / 入力別名 / 输入别名 [공식 / Official / 正式 / 官方]: 서로의 안식처 · 서로의안식처 · Where We Belong · 互いの帰る場所 · 彼此的归处
+- 의미 / Meaning / 意味 / 含义: 젠레스 존 제로 mindscape-name 명칭. 동일 원본 항목의 언어별 표기를 연결함.
+- 적용 규칙 / Usage rule / 適用規則 / 使用规则: 게임 문맥에서 해당 항목을 뜻할 때만 적용. 일반 단어와 동명이의 항목은 문맥으로 구분한다.
+- 출처 / Sources / 出典 / 来源: [1](https://static.nanoka.cc/zzz/3.4.12+20888497/ko/character/1601.json) · [2](https://static.nanoka.cc/zzz/3.4.12+20888497/en/character/1601.json) · [3](https://static.nanoka.cc/zzz/3.4.12+20888497/ja/character/1601.json) · [4](https://static.nanoka.cc/zzz/3.4.12+20888497/zh/character/1601.json)
+
+
+### talent:1601:6
+
+| 한국어 | English | 日本語 | 简体中文 |
+|---|---|---|---|
+| 여명의 희망 [공식 / Official / 正式 / 官方] | The Hope of Day Break [공식 / Official / 正式 / 官方] | 夜明けの希望 [공식 / Official / 正式 / 官方] | 破晓的希冀 [공식 / Official / 正式 / 官方] |
+
+<details><summary>추가 언어 / More languages / その他の言語 / 其他语言</summary>
+
+| Language | Name |
+|---|---|
+| 繁體中文 (zh-Hant) | — |
+| Deutsch (de) | — |
+| Français (fr) | — |
+| Español (es) | — |
+| Português (pt) | — |
+| Русский (ru) | — |
+| ไทย (th) | — |
+| Tiếng Việt (vi) | — |
+| Bahasa Indonesia (id) | — |
+
+</details>
+
+- ID: talent:1601:6 · Status: prerelease · autoUse: true
+- [태그 / Tags / タグ / 标签](../TAGS.md): 공식 / Official / 正式 / 官方
+- 입력 별칭 / Input aliases / 入力別名 / 输入别名 [공식 / Official / 正式 / 官方]: 여명의 희망 · 여명의희망 · The Hope of Day Break · 夜明けの希望 · 破晓的希冀
+- 의미 / Meaning / 意味 / 含义: 젠레스 존 제로 mindscape-name 명칭. 동일 원본 항목의 언어별 표기를 연결함.
+- 적용 규칙 / Usage rule / 適用規則 / 使用规则: 게임 문맥에서 해당 항목을 뜻할 때만 적용. 일반 단어와 동명이의 항목은 문맥으로 구분한다.
+- 출처 / Sources / 出典 / 来源: [1](https://static.nanoka.cc/zzz/3.4.12+20888497/ko/character/1601.json) · [2](https://static.nanoka.cc/zzz/3.4.12+20888497/en/character/1601.json) · [3](https://static.nanoka.cc/zzz/3.4.12+20888497/ja/character/1601.json) · [4](https://static.nanoka.cc/zzz/3.4.12+20888497/zh/character/1601.json)
+
+
+### talent:1651:1
+
+| 한국어 | English | 日本語 | 简体中文 |
+|---|---|---|---|
+| 화려한 옷의 광상 [공식 / Official / 正式 / 官方] | Rhapsody of Enchanting Attire [공식 / Official / 正式 / 官方] | 魅惑の装いと狂想 [공식 / Official / 正式 / 官方] | 绮梦华服的狂想 [공식 / Official / 正式 / 官方] |
+
+<details><summary>추가 언어 / More languages / その他の言語 / 其他语言</summary>
+
+| Language | Name |
+|---|---|
+| 繁體中文 (zh-Hant) | — |
+| Deutsch (de) | — |
+| Français (fr) | — |
+| Español (es) | — |
+| Português (pt) | — |
+| Русский (ru) | — |
+| ไทย (th) | — |
+| Tiếng Việt (vi) | — |
+| Bahasa Indonesia (id) | — |
+
+</details>
+
+- ID: talent:1651:1 · Status: prerelease · autoUse: true
+- [태그 / Tags / タグ / 标签](../TAGS.md): 공식 / Official / 正式 / 官方
+- 입력 별칭 / Input aliases / 入力別名 / 输入别名 [공식 / Official / 正式 / 官方]: 화려한 옷의 광상 · 화려한옷의광상 · Rhapsody of Enchanting Attire · 魅惑の装いと狂想 · 绮梦华服的狂想
+- 의미 / Meaning / 意味 / 含义: 젠레스 존 제로 mindscape-name 명칭. 동일 원본 항목의 언어별 표기를 연결함.
+- 적용 규칙 / Usage rule / 適用規則 / 使用规则: 게임 문맥에서 해당 항목을 뜻할 때만 적용. 일반 단어와 동명이의 항목은 문맥으로 구분한다.
+- 출처 / Sources / 出典 / 来源: [1](https://static.nanoka.cc/zzz/3.4.12+20888497/ko/character/1651.json) · [2](https://static.nanoka.cc/zzz/3.4.12+20888497/en/character/1651.json) · [3](https://static.nanoka.cc/zzz/3.4.12+20888497/ja/character/1651.json) · [4](https://static.nanoka.cc/zzz/3.4.12+20888497/zh/character/1651.json)
+
+
+### talent:1651:2
+
+| 한국어 | English | 日本語 | 简体中文 |
+|---|---|---|---|
+| 깊은 안개 속의 악몽 [공식 / Official / 正式 / 官方] | Nightmare in the Mist [공식 / Official / 正式 / 官方] | 霧の奥に潜む悪夢 [공식 / Official / 正式 / 官方] | 雾霭深处的梦魇 [공식 / Official / 正式 / 官方] |
+
+<details><summary>추가 언어 / More languages / その他の言語 / 其他语言</summary>
+
+| Language | Name |
+|---|---|
+| 繁體中文 (zh-Hant) | — |
+| Deutsch (de) | — |
+| Français (fr) | — |
+| Español (es) | — |
+| Português (pt) | — |
+| Русский (ru) | — |
+| ไทย (th) | — |
+| Tiếng Việt (vi) | — |
+| Bahasa Indonesia (id) | — |
+
+</details>
+
+- ID: talent:1651:2 · Status: prerelease · autoUse: true
+- [태그 / Tags / タグ / 标签](../TAGS.md): 공식 / Official / 正式 / 官方
+- 입력 별칭 / Input aliases / 入力別名 / 输入别名 [공식 / Official / 正式 / 官方]: 깊은 안개 속의 악몽 · 깊은안개속의악몽 · Nightmare in the Mist · 霧の奥に潜む悪夢 · 雾霭深处的梦魇
+- 의미 / Meaning / 意味 / 含义: 젠레스 존 제로 mindscape-name 명칭. 동일 원본 항목의 언어별 표기를 연결함.
+- 적용 규칙 / Usage rule / 適用規則 / 使用规则: 게임 문맥에서 해당 항목을 뜻할 때만 적용. 일반 단어와 동명이의 항목은 문맥으로 구분한다.
+- 출처 / Sources / 出典 / 来源: [1](https://static.nanoka.cc/zzz/3.4.12+20888497/ko/character/1651.json) · [2](https://static.nanoka.cc/zzz/3.4.12+20888497/en/character/1651.json) · [3](https://static.nanoka.cc/zzz/3.4.12+20888497/ja/character/1651.json) · [4](https://static.nanoka.cc/zzz/3.4.12+20888497/zh/character/1651.json)
+
+
+### talent:1651:3
+
+| 한국어 | English | 日本語 | 简体中文 |
+|---|---|---|---|
+| 비극 끝의 떨리는 소리 [공식 / Official / 正式 / 官方] | Twilight Trill [공식 / Official / 正式 / 官方] | 悲劇の果てのトレモロ [공식 / Official / 正式 / 官方] | 悲剧尽头的颤音 [공식 / Official / 正式 / 官方] |
+
+<details><summary>추가 언어 / More languages / その他の言語 / 其他语言</summary>
+
+| Language | Name |
+|---|---|
+| 繁體中文 (zh-Hant) | — |
+| Deutsch (de) | — |
+| Français (fr) | — |
+| Español (es) | — |
+| Português (pt) | — |
+| Русский (ru) | — |
+| ไทย (th) | — |
+| Tiếng Việt (vi) | — |
+| Bahasa Indonesia (id) | — |
+
+</details>
+
+- ID: talent:1651:3 · Status: prerelease · autoUse: true
+- [태그 / Tags / タグ / 标签](../TAGS.md): 공식 / Official / 正式 / 官方
+- 입력 별칭 / Input aliases / 入力別名 / 输入别名 [공식 / Official / 正式 / 官方]: 비극 끝의 떨리는 소리 · 비극끝의떨리는소리 · Twilight Trill · 悲劇の果てのトレモロ · 悲剧尽头的颤音
+- 의미 / Meaning / 意味 / 含义: 젠레스 존 제로 mindscape-name 명칭. 동일 원본 항목의 언어별 표기를 연결함.
+- 적용 규칙 / Usage rule / 適用規則 / 使用规则: 게임 문맥에서 해당 항목을 뜻할 때만 적용. 일반 단어와 동명이의 항목은 문맥으로 구분한다.
+- 출처 / Sources / 出典 / 来源: [1](https://static.nanoka.cc/zzz/3.4.12+20888497/ko/character/1651.json) · [2](https://static.nanoka.cc/zzz/3.4.12+20888497/en/character/1651.json) · [3](https://static.nanoka.cc/zzz/3.4.12+20888497/ja/character/1651.json) · [4](https://static.nanoka.cc/zzz/3.4.12+20888497/zh/character/1651.json)
+
+
+### talent:1651:4
+
+| 한국어 | English | 日本語 | 简体中文 |
+|---|---|---|---|
+| 달그림자 아래의 사냥 [공식 / Official / 正式 / 官方] | Hunting by Moonlight [공식 / Official / 正式 / 官方] | 月影の下の狩猟 [공식 / Official / 正式 / 官方] | 月影之下的狩猎 [공식 / Official / 正式 / 官方] |
+
+<details><summary>추가 언어 / More languages / その他の言語 / 其他语言</summary>
+
+| Language | Name |
+|---|---|
+| 繁體中文 (zh-Hant) | — |
+| Deutsch (de) | — |
+| Français (fr) | — |
+| Español (es) | — |
+| Português (pt) | — |
+| Русский (ru) | — |
+| ไทย (th) | — |
+| Tiếng Việt (vi) | — |
+| Bahasa Indonesia (id) | — |
+
+</details>
+
+- ID: talent:1651:4 · Status: prerelease · autoUse: true
+- [태그 / Tags / タグ / 标签](../TAGS.md): 공식 / Official / 正式 / 官方
+- 입력 별칭 / Input aliases / 入力別名 / 输入别名 [공식 / Official / 正式 / 官方]: 달그림자 아래의 사냥 · 달그림자아래의사냥 · Hunting by Moonlight · 月影の下の狩猟 · 月影之下的狩猎
+- 의미 / Meaning / 意味 / 含义: 젠레스 존 제로 mindscape-name 명칭. 동일 원본 항목의 언어별 표기를 연결함.
+- 적용 규칙 / Usage rule / 適用規則 / 使用规则: 게임 문맥에서 해당 항목을 뜻할 때만 적용. 일반 단어와 동명이의 항목은 문맥으로 구분한다.
+- 출처 / Sources / 出典 / 来源: [1](https://static.nanoka.cc/zzz/3.4.12+20888497/ko/character/1651.json) · [2](https://static.nanoka.cc/zzz/3.4.12+20888497/en/character/1651.json) · [3](https://static.nanoka.cc/zzz/3.4.12+20888497/ja/character/1651.json) · [4](https://static.nanoka.cc/zzz/3.4.12+20888497/zh/character/1651.json)
+
+
+### talent:1651:5
+
+| 한국어 | English | 日本語 | 简体中文 |
+|---|---|---|---|
+| 종말에 바치는 여정 [공식 / Official / 正式 / 官方] | A Journey Dedicated to the Finality [공식 / Official / 正式 / 官方] | 終焉に捧ぐ旅 [공식 / Official / 正式 / 官方] | 献予终末的旅途 [공식 / Official / 正式 / 官方] |
+
+<details><summary>추가 언어 / More languages / その他の言語 / 其他语言</summary>
+
+| Language | Name |
+|---|---|
+| 繁體中文 (zh-Hant) | — |
+| Deutsch (de) | — |
+| Français (fr) | — |
+| Español (es) | — |
+| Português (pt) | — |
+| Русский (ru) | — |
+| ไทย (th) | — |
+| Tiếng Việt (vi) | — |
+| Bahasa Indonesia (id) | — |
+
+</details>
+
+- ID: talent:1651:5 · Status: prerelease · autoUse: true
+- [태그 / Tags / タグ / 标签](../TAGS.md): 공식 / Official / 正式 / 官方
+- 입력 별칭 / Input aliases / 入力別名 / 输入别名 [공식 / Official / 正式 / 官方]: 종말에 바치는 여정 · 종말에바치는여정 · A Journey Dedicated to the Finality · 終焉に捧ぐ旅 · 献予终末的旅途
+- 의미 / Meaning / 意味 / 含义: 젠레스 존 제로 mindscape-name 명칭. 동일 원본 항목의 언어별 표기를 연결함.
+- 적용 규칙 / Usage rule / 適用規則 / 使用规则: 게임 문맥에서 해당 항목을 뜻할 때만 적용. 일반 단어와 동명이의 항목은 문맥으로 구분한다.
+- 출처 / Sources / 出典 / 来源: [1](https://static.nanoka.cc/zzz/3.4.12+20888497/ko/character/1651.json) · [2](https://static.nanoka.cc/zzz/3.4.12+20888497/en/character/1651.json) · [3](https://static.nanoka.cc/zzz/3.4.12+20888497/ja/character/1651.json) · [4](https://static.nanoka.cc/zzz/3.4.12+20888497/zh/character/1651.json)
+
+
+### talent:1651:6
+
+| 한국어 | English | 日本語 | 简体中文 |
+|---|---|---|---|
+| 운명이 교차하는 성 [공식 / Official / 正式 / 官方] | Castle of Intertwined Fates [공식 / Official / 正式 / 官方] | 運命が交差する城 [공식 / Official / 正式 / 官方] | 命运交叉的城堡 [공식 / Official / 正式 / 官方] |
+
+<details><summary>추가 언어 / More languages / その他の言語 / 其他语言</summary>
+
+| Language | Name |
+|---|---|
+| 繁體中文 (zh-Hant) | — |
+| Deutsch (de) | — |
+| Français (fr) | — |
+| Español (es) | — |
+| Português (pt) | — |
+| Русский (ru) | — |
+| ไทย (th) | — |
+| Tiếng Việt (vi) | — |
+| Bahasa Indonesia (id) | — |
+
+</details>
+
+- ID: talent:1651:6 · Status: prerelease · autoUse: true
+- [태그 / Tags / タグ / 标签](../TAGS.md): 공식 / Official / 正式 / 官方
+- 입력 별칭 / Input aliases / 入力別名 / 输入别名 [공식 / Official / 正式 / 官方]: 운명이 교차하는 성 · 운명이교차하는성 · Castle of Intertwined Fates · 運命が交差する城 · 命运交叉的城堡
+- 의미 / Meaning / 意味 / 含义: 젠레스 존 제로 mindscape-name 명칭. 동일 원본 항목의 언어별 표기를 연결함.
+- 적용 규칙 / Usage rule / 適用規則 / 使用规则: 게임 문맥에서 해당 항목을 뜻할 때만 적용. 일반 단어와 동명이의 항목은 문맥으로 구분한다.
+- 출처 / Sources / 出典 / 来源: [1](https://static.nanoka.cc/zzz/3.4.12+20888497/ko/character/1651.json) · [2](https://static.nanoka.cc/zzz/3.4.12+20888497/en/character/1651.json) · [3](https://static.nanoka.cc/zzz/3.4.12+20888497/ja/character/1651.json) · [4](https://static.nanoka.cc/zzz/3.4.12+20888497/zh/character/1651.json)
+
+
+### talent:1661:1
+
+| 한국어 | English | 日本語 | 简体中文 |
+|---|---|---|---|
+| 한 곡의 노래 같은 삶 [공식 / Official / 正式 / 官方] | Life Is Like a Song [공식 / Official / 正式 / 官方] | 人生は歌のよう [공식 / Official / 正式 / 官方] | 生活宛如一支歌 [공식 / Official / 正式 / 官方] |
+
+<details><summary>추가 언어 / More languages / その他の言語 / 其他语言</summary>
+
+| Language | Name |
+|---|---|
+| 繁體中文 (zh-Hant) | — |
+| Deutsch (de) | — |
+| Français (fr) | — |
+| Español (es) | — |
+| Português (pt) | — |
+| Русский (ru) | — |
+| ไทย (th) | — |
+| Tiếng Việt (vi) | — |
+| Bahasa Indonesia (id) | — |
+
+</details>
+
+- ID: talent:1661:1 · Status: prerelease · autoUse: true
+- [태그 / Tags / タグ / 标签](../TAGS.md): 공식 / Official / 正式 / 官方
+- 입력 별칭 / Input aliases / 入力別名 / 输入别名 [공식 / Official / 正式 / 官方]: 한 곡의 노래 같은 삶 · 한곡의노래같은삶 · Life Is Like a Song · 人生は歌のよう · 生活宛如一支歌
+- 의미 / Meaning / 意味 / 含义: 젠레스 존 제로 mindscape-name 명칭. 동일 원본 항목의 언어별 표기를 연결함.
+- 적용 규칙 / Usage rule / 適用規則 / 使用规则: 게임 문맥에서 해당 항목을 뜻할 때만 적용. 일반 단어와 동명이의 항목은 문맥으로 구분한다.
+- 출처 / Sources / 出典 / 来源: [1](https://static.nanoka.cc/zzz/3.4.12+20888497/ko/character/1661.json) · [2](https://static.nanoka.cc/zzz/3.4.12+20888497/en/character/1661.json) · [3](https://static.nanoka.cc/zzz/3.4.12+20888497/ja/character/1661.json) · [4](https://static.nanoka.cc/zzz/3.4.12+20888497/zh/character/1661.json)
+
+
+### talent:1661:2
+
+| 한국어 | English | 日本語 | 简体中文 |
+|---|---|---|---|
+| 재능과 노력 [공식 / Official / 正式 / 官方] | Talent and Dedication [공식 / Official / 正式 / 官方] | 才能と努力 [공식 / Official / 正式 / 官方] | 天赋与努力 [공식 / Official / 正式 / 官方] |
+
+<details><summary>추가 언어 / More languages / その他の言語 / 其他语言</summary>
+
+| Language | Name |
+|---|---|
+| 繁體中文 (zh-Hant) | — |
+| Deutsch (de) | — |
+| Français (fr) | — |
+| Español (es) | — |
+| Português (pt) | — |
+| Русский (ru) | — |
+| ไทย (th) | — |
+| Tiếng Việt (vi) | — |
+| Bahasa Indonesia (id) | — |
+
+</details>
+
+- ID: talent:1661:2 · Status: prerelease · autoUse: true
+- [태그 / Tags / タグ / 标签](../TAGS.md): 공식 / Official / 正式 / 官方
+- 입력 별칭 / Input aliases / 入力別名 / 输入别名 [공식 / Official / 正式 / 官方]: 재능과 노력 · 재능과노력 · Talent and Dedication · 才能と努力 · 天赋与努力
+- 의미 / Meaning / 意味 / 含义: 젠레스 존 제로 mindscape-name 명칭. 동일 원본 항목의 언어별 표기를 연결함.
+- 적용 규칙 / Usage rule / 適用規則 / 使用规则: 게임 문맥에서 해당 항목을 뜻할 때만 적용. 일반 단어와 동명이의 항목은 문맥으로 구분한다.
+- 출처 / Sources / 出典 / 来源: [1](https://static.nanoka.cc/zzz/3.4.12+20888497/ko/character/1661.json) · [2](https://static.nanoka.cc/zzz/3.4.12+20888497/en/character/1661.json) · [3](https://static.nanoka.cc/zzz/3.4.12+20888497/ja/character/1661.json) · [4](https://static.nanoka.cc/zzz/3.4.12+20888497/zh/character/1661.json)
+
+
+### talent:1661:3
+
+| 한국어 | English | 日本語 | 简体中文 |
+|---|---|---|---|
+| 우리가 노래하는 이유 [공식 / Official / 正式 / 官方] | Why Do We Sing? [공식 / Official / 正式 / 官方] | なぜ私たちは歌うのか [공식 / Official / 正式 / 官方] | 我们为何而高唱 [공식 / Official / 正式 / 官方] |
+
+<details><summary>추가 언어 / More languages / その他の言語 / 其他语言</summary>
+
+| Language | Name |
+|---|---|
+| 繁體中文 (zh-Hant) | — |
+| Deutsch (de) | — |
+| Français (fr) | — |
+| Español (es) | — |
+| Português (pt) | — |
+| Русский (ru) | — |
+| ไทย (th) | — |
+| Tiếng Việt (vi) | — |
+| Bahasa Indonesia (id) | — |
+
+</details>
+
+- ID: talent:1661:3 · Status: prerelease · autoUse: true
+- [태그 / Tags / タグ / 标签](../TAGS.md): 공식 / Official / 正式 / 官方
+- 입력 별칭 / Input aliases / 入力別名 / 输入别名 [공식 / Official / 正式 / 官方]: 우리가 노래하는 이유 · 우리가노래하는이유 · Why Do We Sing? · なぜ私たちは歌うのか · 我们为何而高唱
+- 의미 / Meaning / 意味 / 含义: 젠레스 존 제로 mindscape-name 명칭. 동일 원본 항목의 언어별 표기를 연결함.
+- 적용 규칙 / Usage rule / 適用規則 / 使用规则: 게임 문맥에서 해당 항목을 뜻할 때만 적용. 일반 단어와 동명이의 항목은 문맥으로 구분한다.
+- 출처 / Sources / 出典 / 来源: [1](https://static.nanoka.cc/zzz/3.4.12+20888497/ko/character/1661.json) · [2](https://static.nanoka.cc/zzz/3.4.12+20888497/en/character/1661.json) · [3](https://static.nanoka.cc/zzz/3.4.12+20888497/ja/character/1661.json) · [4](https://static.nanoka.cc/zzz/3.4.12+20888497/zh/character/1661.json)
+
+
+### talent:1661:4
+
+| 한국어 | English | 日本語 | 简体中文 |
+|---|---|---|---|
+| 무대 위와 무대 뒤 [공식 / Official / 正式 / 官方] | Onstage and Backstage [공식 / Official / 正式 / 官方] | 舞台の表と裏 [공식 / Official / 正式 / 官方] | 台前与幕后 [공식 / Official / 正式 / 官方] |
+
+<details><summary>추가 언어 / More languages / その他の言語 / 其他语言</summary>
+
+| Language | Name |
+|---|---|
+| 繁體中文 (zh-Hant) | — |
+| Deutsch (de) | — |
+| Français (fr) | — |
+| Español (es) | — |
+| Português (pt) | — |
+| Русский (ru) | — |
+| ไทย (th) | — |
+| Tiếng Việt (vi) | — |
+| Bahasa Indonesia (id) | — |
+
+</details>
+
+- ID: talent:1661:4 · Status: prerelease · autoUse: true
+- [태그 / Tags / タグ / 标签](../TAGS.md): 공식 / Official / 正式 / 官方
+- 입력 별칭 / Input aliases / 入力別名 / 输入别名 [공식 / Official / 正式 / 官方]: 무대 위와 무대 뒤 · 무대위와무대뒤 · Onstage and Backstage · 舞台の表と裏 · 台前与幕后
+- 의미 / Meaning / 意味 / 含义: 젠레스 존 제로 mindscape-name 명칭. 동일 원본 항목의 언어별 표기를 연결함.
+- 적용 규칙 / Usage rule / 適用規則 / 使用规则: 게임 문맥에서 해당 항목을 뜻할 때만 적용. 일반 단어와 동명이의 항목은 문맥으로 구분한다.
+- 출처 / Sources / 出典 / 来源: [1](https://static.nanoka.cc/zzz/3.4.12+20888497/ko/character/1661.json) · [2](https://static.nanoka.cc/zzz/3.4.12+20888497/en/character/1661.json) · [3](https://static.nanoka.cc/zzz/3.4.12+20888497/ja/character/1661.json) · [4](https://static.nanoka.cc/zzz/3.4.12+20888497/zh/character/1661.json)
+
+
+### talent:1661:5
+
+| 한국어 | English | 日本語 | 简体中文 |
+|---|---|---|---|
+| 노래는 끝났지만 떠나지 않는 사람 [공식 / Official / 正式 / 官方] | The Song Ends, but We Remain [공식 / Official / 正式 / 官方] | 曲は終われど、人は去らず [공식 / Official / 正式 / 官方] | 曲终人未散 [공식 / Official / 正式 / 官方] |
+
+<details><summary>추가 언어 / More languages / その他の言語 / 其他语言</summary>
+
+| Language | Name |
+|---|---|
+| 繁體中文 (zh-Hant) | — |
+| Deutsch (de) | — |
+| Français (fr) | — |
+| Español (es) | — |
+| Português (pt) | — |
+| Русский (ru) | — |
+| ไทย (th) | — |
+| Tiếng Việt (vi) | — |
+| Bahasa Indonesia (id) | — |
+
+</details>
+
+- ID: talent:1661:5 · Status: prerelease · autoUse: true
+- [태그 / Tags / タグ / 标签](../TAGS.md): 공식 / Official / 正式 / 官方
+- 입력 별칭 / Input aliases / 入力別名 / 输入别名 [공식 / Official / 正式 / 官方]: 노래는 끝났지만 떠나지 않는 사람 · 노래는끝났지만떠나지않는사람 · The Song Ends, but We Remain · 曲は終われど、人は去らず · 曲终人未散
+- 의미 / Meaning / 意味 / 含义: 젠레스 존 제로 mindscape-name 명칭. 동일 원본 항목의 언어별 표기를 연결함.
+- 적용 규칙 / Usage rule / 適用規則 / 使用规则: 게임 문맥에서 해당 항목을 뜻할 때만 적용. 일반 단어와 동명이의 항목은 문맥으로 구분한다.
+- 출처 / Sources / 出典 / 来源: [1](https://static.nanoka.cc/zzz/3.4.12+20888497/ko/character/1661.json) · [2](https://static.nanoka.cc/zzz/3.4.12+20888497/en/character/1661.json) · [3](https://static.nanoka.cc/zzz/3.4.12+20888497/ja/character/1661.json) · [4](https://static.nanoka.cc/zzz/3.4.12+20888497/zh/character/1661.json)
+
+
+### talent:1661:6
+
+| 한국어 | English | 日本語 | 简体中文 |
+|---|---|---|---|
+| 하늘은 새들이 돌아갈 곳 [공식 / Official / 正式 / 官方] | The Sky Is Where Birds Belong [공식 / Official / 正式 / 官方] | 空は鳥の還る場所 [공식 / Official / 正式 / 官方] | 天空是鸟儿的归宿 [공식 / Official / 正式 / 官方] |
+
+<details><summary>추가 언어 / More languages / その他の言語 / 其他语言</summary>
+
+| Language | Name |
+|---|---|
+| 繁體中文 (zh-Hant) | — |
+| Deutsch (de) | — |
+| Français (fr) | — |
+| Español (es) | — |
+| Português (pt) | — |
+| Русский (ru) | — |
+| ไทย (th) | — |
+| Tiếng Việt (vi) | — |
+| Bahasa Indonesia (id) | — |
+
+</details>
+
+- ID: talent:1661:6 · Status: prerelease · autoUse: true
+- [태그 / Tags / タグ / 标签](../TAGS.md): 공식 / Official / 正式 / 官方
+- 입력 별칭 / Input aliases / 入力別名 / 输入别名 [공식 / Official / 正式 / 官方]: 하늘은 새들이 돌아갈 곳 · 하늘은새들이돌아갈곳 · The Sky Is Where Birds Belong · 空は鳥の還る場所 · 天空是鸟儿的归宿
+- 의미 / Meaning / 意味 / 含义: 젠레스 존 제로 mindscape-name 명칭. 동일 원본 항목의 언어별 표기를 연결함.
+- 적용 규칙 / Usage rule / 適用規則 / 使用规则: 게임 문맥에서 해당 항목을 뜻할 때만 적용. 일반 단어와 동명이의 항목은 문맥으로 구분한다.
+- 출처 / Sources / 出典 / 来源: [1](https://static.nanoka.cc/zzz/3.4.12+20888497/ko/character/1661.json) · [2](https://static.nanoka.cc/zzz/3.4.12+20888497/en/character/1661.json) · [3](https://static.nanoka.cc/zzz/3.4.12+20888497/ja/character/1661.json) · [4](https://static.nanoka.cc/zzz/3.4.12+20888497/zh/character/1661.json)
 
 
 [←](./mindscape-name-7.md) · [분류 / Categories / 分類 / 分类](../BROWSE.md) · [전체 / Index / 全件 / 全部](../INDEX.md)

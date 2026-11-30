@@ -1,4 +1,4 @@
-# 참고 명사 / Contextual terms / 文脈を要する用語 / 语境用语 (1/2)
+# 참고 명사 / Contextual terms / 文脈を要する用語 / 语境用语 (1/3)
 
 [분류 / Categories / 分類 / 分类](../BROWSE.md) · [전체 / Index / 全件 / 全部](../INDEX.md) · [→](./contextual-term-2.md)
 

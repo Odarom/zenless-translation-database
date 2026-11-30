@@ -1,4 +1,4 @@
-# 스킬·패시브 / Skills and passives / スキル・パッシブ / 技能与被动 (4/21)
+# 스킬·패시브 / Skills and passives / スキル・パッシブ / 技能与被动 (4/23)
 
 [←](./skill-3.md) · [분류 / Categories / 分類 / 分类](../BROWSE.md) · [전체 / Index / 全件 / 全部](../INDEX.md) · [→](./skill-5.md)
 

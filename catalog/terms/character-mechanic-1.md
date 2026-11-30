@@ -1,6 +1,6 @@
-# 캐릭터 기믹 / Character mechanics / キャラ固有要素 / 角色机制 (1/1)
+# 캐릭터 기믹 / Character mechanics / キャラ固有要素 / 角色机制 (1/2)
 
-[분류 / Categories / 分類 / 分类](../BROWSE.md) · [전체 / Index / 全件 / 全部](../INDEX.md)
+[분류 / Categories / 分類 / 分类](../BROWSE.md) · [전체 / Index / 全件 / 全部](../INDEX.md) · [→](./character-mechanic-2.md)
 
 [한국어](#한국어) · [English](#english) · [日本語](#日本語) · [简体中文](#简体中文)
 
@@ -1343,4 +1343,184 @@ One ID represents one concept. Names, input aliases and community-style output h
 - 출처 / Sources / 出典 / 来源: [1](https://static.nanoka.cc/zzz/3.3/ko/character/1431.json) · [2](https://static.nanoka.cc/zzz/3.3/en/character/1431.json) · [3](https://static.nanoka.cc/zzz/3.3/ja/character/1431.json) · [4](https://static.nanoka.cc/zzz/3.3/zh/character/1431.json)
 
 
-[분류 / Categories / 分類 / 分类](../BROWSE.md) · [전체 / Index / 全件 / 全部](../INDEX.md)
+### noun:1000044
+
+| 한국어 | English | 日本語 | 简体中文 |
+|---|---|---|---|
+| \[즉흥 연주\] [공식 / Official / 正式 / 官方] | Improvised Performance [공식 / Official / 正式 / 官方] | 「即興演奏」 [공식 / Official / 正式 / 官方] | \[即兴宣奏\] [공식 / Official / 正式 / 官方] |
+
+<details><summary>추가 언어 / More languages / その他の言語 / 其他语言</summary>
+
+| Language | Name |
+|---|---|
+| 繁體中文 (zh-Hant) | — |
+| Deutsch (de) | — |
+| Français (fr) | — |
+| Español (es) | — |
+| Português (pt) | — |
+| Русский (ru) | — |
+| ไทย (th) | — |
+| Tiếng Việt (vi) | — |
+| Bahasa Indonesia (id) | — |
+
+</details>
+
+- ID: noun:1000044 · Status: prerelease · autoUse: true
+- [태그 / Tags / タグ / 标签](../TAGS.md): 공식 / Official / 正式 / 官方
+- 입력 별칭 / Input aliases / 入力別名 / 输入别名 [공식 / Official / 正式 / 官方]: \[즉흥 연주\] · 즉흥 연주 · 즉흥연주 · Improvised Performance · 「即興演奏」 · 即興演奏 · \[即兴宣奏\] · 即兴宣奏
+- 의미 / Meaning / 意味 / 含义: 젠레스 존 제로 character-mechanic 명칭. 동일 원본 항목의 언어별 표기를 연결함.
+- 적용 규칙 / Usage rule / 適用規則 / 使用规则: 전투 기믹 문맥에서만 적용. relatedSkills가 있으면 해당 스킬·캐릭터를 참고하며 다른 캐릭터의 효과와 동일시하지 않는다.
+- 출처 / Sources / 出典 / 来源: [1](https://static.nanoka.cc/zzz/3.4.12+20888497/ko/noun.json) · [2](https://static.nanoka.cc/zzz/3.4.12+20888497/en/noun.json) · [3](https://static.nanoka.cc/zzz/3.4.12+20888497/ja/noun.json) · [4](https://static.nanoka.cc/zzz/3.4.12+20888497/zh/noun.json)
+
+
+### noun:1000045
+
+| 한국어 | English | 日本語 | 简体中文 |
+|---|---|---|---|
+| \[사냥의 서곡\] [공식 / Official / 正式 / 官方] | Hunter's Overture [공식 / Official / 正式 / 官方] | 「狩りの序曲」 [공식 / Official / 正式 / 官方] | \[狩猎序曲\] [공식 / Official / 正式 / 官方] |
+
+<details><summary>추가 언어 / More languages / その他の言語 / 其他语言</summary>
+
+| Language | Name |
+|---|---|
+| 繁體中文 (zh-Hant) | — |
+| Deutsch (de) | — |
+| Français (fr) | — |
+| Español (es) | — |
+| Português (pt) | — |
+| Русский (ru) | — |
+| ไทย (th) | — |
+| Tiếng Việt (vi) | — |
+| Bahasa Indonesia (id) | — |
+
+</details>
+
+- ID: noun:1000045 · Status: prerelease · autoUse: true
+- [태그 / Tags / タグ / 标签](../TAGS.md): 공식 / Official / 正式 / 官方
+- 입력 별칭 / Input aliases / 入力別名 / 输入别名 [공식 / Official / 正式 / 官方]: \[사냥의 서곡\] · 사냥의 서곡 · 사냥의서곡 · Hunter's Overture · 「狩りの序曲」 · 狩りの序曲 · \[狩猎序曲\] · 狩猎序曲
+- 의미 / Meaning / 意味 / 含义: 젠레스 존 제로 character-mechanic 명칭. 동일 원본 항목의 언어별 표기를 연결함.
+- 적용 규칙 / Usage rule / 適用規則 / 使用规则: 전투 기믹 문맥에서만 적용. relatedSkills가 있으면 해당 스킬·캐릭터를 참고하며 다른 캐릭터의 효과와 동일시하지 않는다.
+- 출처 / Sources / 出典 / 来源: [1](https://static.nanoka.cc/zzz/3.4.12+20888497/ko/noun.json) · [2](https://static.nanoka.cc/zzz/3.4.12+20888497/en/noun.json) · [3](https://static.nanoka.cc/zzz/3.4.12+20888497/ja/noun.json) · [4](https://static.nanoka.cc/zzz/3.4.12+20888497/zh/noun.json)
+
+
+### noun:1000050
+
+| 한국어 | English | 日本語 | 简体中文 |
+|---|---|---|---|
+| \[벼락불\] [공식 / Official / 正式 / 官方] | Lightning Surge [공식 / Official / 正式 / 官方] | 「紫電」 [공식 / Official / 正式 / 官方] | \[掣电\] [공식 / Official / 正式 / 官方] |
+
+<details><summary>추가 언어 / More languages / その他の言語 / 其他语言</summary>
+
+| Language | Name |
+|---|---|
+| 繁體中文 (zh-Hant) | — |
+| Deutsch (de) | — |
+| Français (fr) | — |
+| Español (es) | — |
+| Português (pt) | — |
+| Русский (ru) | — |
+| ไทย (th) | — |
+| Tiếng Việt (vi) | — |
+| Bahasa Indonesia (id) | — |
+
+</details>
+
+- ID: noun:1000050 · Status: prerelease · autoUse: true
+- [태그 / Tags / タグ / 标签](../TAGS.md): 공식 / Official / 正式 / 官方
+- 입력 별칭 / Input aliases / 入力別名 / 输入别名 [공식 / Official / 正式 / 官方]: \[벼락불\] · 벼락불 · Lightning Surge · 「紫電」 · 紫電 · \[掣电\] · 掣电
+- 의미 / Meaning / 意味 / 含义: 젠레스 존 제로 character-mechanic 명칭. 동일 원본 항목의 언어별 표기를 연결함.
+- 적용 규칙 / Usage rule / 適用規則 / 使用规则: 전투 기믹 문맥에서만 적용. relatedSkills가 있으면 해당 스킬·캐릭터를 참고하며 다른 캐릭터의 효과와 동일시하지 않는다.
+- 출처 / Sources / 出典 / 来源: [1](https://static.nanoka.cc/zzz/3.4.12+20888497/ko/noun.json) · [2](https://static.nanoka.cc/zzz/3.4.12+20888497/en/noun.json) · [3](https://static.nanoka.cc/zzz/3.4.12+20888497/ja/noun.json) · [4](https://static.nanoka.cc/zzz/3.4.12+20888497/zh/noun.json)
+
+
+### noun:1000051
+
+| 한국어 | English | 日本語 | 简体中文 |
+|---|---|---|---|
+| \[무대 뒤 협주\] [공식 / Official / 正式 / 官方] | Backstage Concerto [공식 / Official / 正式 / 官方] | 「影の協奏」 [공식 / Official / 正式 / 官方] | \[幕后协奏\] [공식 / Official / 正式 / 官方] |
+
+<details><summary>추가 언어 / More languages / その他の言語 / 其他语言</summary>
+
+| Language | Name |
+|---|---|
+| 繁體中文 (zh-Hant) | — |
+| Deutsch (de) | — |
+| Français (fr) | — |
+| Español (es) | — |
+| Português (pt) | — |
+| Русский (ru) | — |
+| ไทย (th) | — |
+| Tiếng Việt (vi) | — |
+| Bahasa Indonesia (id) | — |
+
+</details>
+
+- ID: noun:1000051 · Status: prerelease · autoUse: true
+- [태그 / Tags / タグ / 标签](../TAGS.md): 공식 / Official / 正式 / 官方
+- 입력 별칭 / Input aliases / 入力別名 / 输入别名 [공식 / Official / 正式 / 官方]: \[무대 뒤 협주\] · 무대 뒤 협주 · 무대뒤협주 · Backstage Concerto · 「影の協奏」 · 影の協奏 · \[幕后协奏\] · 幕后协奏
+- 의미 / Meaning / 意味 / 含义: 젠레스 존 제로 character-mechanic 명칭. 동일 원본 항목의 언어별 표기를 연결함.
+- 적용 규칙 / Usage rule / 適用規則 / 使用规则: 전투 기믹 문맥에서만 적용. relatedSkills가 있으면 해당 스킬·캐릭터를 참고하며 다른 캐릭터의 효과와 동일시하지 않는다.
+- 출처 / Sources / 出典 / 来源: [1](https://static.nanoka.cc/zzz/3.4.12+20888497/ko/noun.json) · [2](https://static.nanoka.cc/zzz/3.4.12+20888497/en/noun.json) · [3](https://static.nanoka.cc/zzz/3.4.12+20888497/ja/noun.json) · [4](https://static.nanoka.cc/zzz/3.4.12+20888497/zh/noun.json)
+
+
+### noun:1000052
+
+| 한국어 | English | 日本語 | 简体中文 |
+|---|---|---|---|
+| \[성채 게이지\] [공식 / Official / 正式 / 官方] | Starglow [공식 / Official / 正式 / 官方] | 「シャイン」 [공식 / Official / 正式 / 官方] | \[星耀值\] [공식 / Official / 正式 / 官方] |
+
+<details><summary>추가 언어 / More languages / その他の言語 / 其他语言</summary>
+
+| Language | Name |
+|---|---|
+| 繁體中文 (zh-Hant) | — |
+| Deutsch (de) | — |
+| Français (fr) | — |
+| Español (es) | — |
+| Português (pt) | — |
+| Русский (ru) | — |
+| ไทย (th) | — |
+| Tiếng Việt (vi) | — |
+| Bahasa Indonesia (id) | — |
+
+</details>
+
+- ID: noun:1000052 · Status: prerelease · autoUse: true
+- [태그 / Tags / タグ / 标签](../TAGS.md): 공식 / Official / 正式 / 官方
+- 입력 별칭 / Input aliases / 入力別名 / 输入别名 [공식 / Official / 正式 / 官方]: \[성채 게이지\] · 성채 게이지 · 성채게이지 · Starglow · 「シャイン」 · シャイン · \[星耀值\] · 星耀值
+- 의미 / Meaning / 意味 / 含义: 젠레스 존 제로 character-mechanic 명칭. 동일 원본 항목의 언어별 표기를 연결함.
+- 적용 규칙 / Usage rule / 適用規則 / 使用规则: 전투 기믹 문맥에서만 적용. relatedSkills가 있으면 해당 스킬·캐릭터를 참고하며 다른 캐릭터의 효과와 동일시하지 않는다.
+- 출처 / Sources / 出典 / 来源: [1](https://static.nanoka.cc/zzz/3.4.12+20888497/ko/noun.json) · [2](https://static.nanoka.cc/zzz/3.4.12+20888497/en/noun.json) · [3](https://static.nanoka.cc/zzz/3.4.12+20888497/ja/noun.json) · [4](https://static.nanoka.cc/zzz/3.4.12+20888497/zh/noun.json)
+
+
+### noun:1000053
+
+| 한국어 | English | 日本語 | 简体中文 |
+|---|---|---|---|
+| \[강세 박자\] [공식 / Official / 正式 / 官方] | Accent Beat [공식 / Official / 正式 / 官方] | 「アクセント」 [공식 / Official / 正式 / 官方] | \[重音节拍\] [공식 / Official / 正式 / 官方] |
+
+<details><summary>추가 언어 / More languages / その他の言語 / 其他语言</summary>
+
+| Language | Name |
+|---|---|
+| 繁體中文 (zh-Hant) | — |
+| Deutsch (de) | — |
+| Français (fr) | — |
+| Español (es) | — |
+| Português (pt) | — |
+| Русский (ru) | — |
+| ไทย (th) | — |
+| Tiếng Việt (vi) | — |
+| Bahasa Indonesia (id) | — |
+
+</details>
+
+- ID: noun:1000053 · Status: prerelease · autoUse: true
+- [태그 / Tags / タグ / 标签](../TAGS.md): 공식 / Official / 正式 / 官方
+- 입력 별칭 / Input aliases / 入力別名 / 输入别名 [공식 / Official / 正式 / 官方]: \[강세 박자\] · 강세 박자 · 강세박자 · Accent Beat · 「アクセント」 · アクセント · \[重音节拍\] · 重音节拍
+- 의미 / Meaning / 意味 / 含义: 젠레스 존 제로 character-mechanic 명칭. 동일 원본 항목의 언어별 표기를 연결함.
+- 적용 규칙 / Usage rule / 適用規則 / 使用规则: 전투 기믹 문맥에서만 적용. relatedSkills가 있으면 해당 스킬·캐릭터를 참고하며 다른 캐릭터의 효과와 동일시하지 않는다.
+- 출처 / Sources / 出典 / 来源: [1](https://static.nanoka.cc/zzz/3.4.12+20888497/ko/noun.json) · [2](https://static.nanoka.cc/zzz/3.4.12+20888497/en/noun.json) · [3](https://static.nanoka.cc/zzz/3.4.12+20888497/ja/noun.json) · [4](https://static.nanoka.cc/zzz/3.4.12+20888497/zh/noun.json)
+
+
+[분류 / Categories / 分類 / 分类](../BROWSE.md) · [전체 / Index / 全件 / 全部](../INDEX.md) · [→](./character-mechanic-2.md)

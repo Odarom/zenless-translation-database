@@ -69,7 +69,7 @@ const glossary = db.prompt(candidates, {
 | `classification` | 分别将名称、别名、当前代表输出标为`official`、`unofficial`或`needs-review`。 |
 | `tags` | 概念中各种表达分类的并集；具体表达请查看`classification`。 |
 
-`live`不表示名称为官方名称或本词典获制作方审核。`prerelease`表示已有未发布资料；`unspecified`表示未指定发布状态。某语言没有名称时保留原文，不编造名称。含义与规则保留DB原有编辑语言，目前主要为韩语。
+`live`不表示名称为官方名称或本词典获制作方审核。`prerelease`表示已有未发布资料；`unspecified`表示发布状态未确定。消失待核的条目为兼容既有SDK使用`unspecified`与`autoUse: false`，完整`zzz.json`仍保留`needs-review`。某语言没有名称时保留原文，不编造名称。含义与规则保留DB原有编辑语言，目前主要为韩语。
 
 ## 请求大小与更新
 

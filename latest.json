@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "version": "2026-11-11-8c7f481a5f7b",
-  "sha256": "8c7f481a5f7bc5e2ef9fc6fef3ce2f70c0338c1015894d8d51e5d97543c180d9",
-  "bytes": 8046385,
-  "count": 2320,
-  "file": "releases/8c7f481a5f7bc5e2ef9fc6fef3ce2f70c0338c1015894d8d51e5d97543c180d9.json",
+  "version": "2026-11-30-4d92d49ed396",
+  "sha256": "4d92d49ed39678fed674074943056aaa634bfa8994499d5dec528611dbdc8c60",
+  "bytes": 8371596,
+  "count": 2459,
+  "file": "releases/4d92d49ed39678fed674074943056aaa634bfa8994499d5dec528611dbdc8c60.json",
   "sourceVersion": "3.3",
   "languages": [
     "ko",
@@ -22,10 +22,10 @@
     "id"
   ],
   "coverage": {
-    "ko": 2319,
-    "en": 2320,
-    "ja": 2318,
-    "zh-CN": 2317,
+    "ko": 2457,
+    "en": 2458,
+    "ja": 2456,
+    "zh-CN": 2456,
     "zh-Hant": 1868,
     "de": 1868,
     "fr": 1868,

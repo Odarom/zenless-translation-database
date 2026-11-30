@@ -1070,4 +1070,64 @@ One ID represents one concept. Names, input aliases and community-style output h
 - 출처 / Sources / 出典 / 来源: [1](https://static.nanoka.cc/zzz/3.3/ko/item.json) · [2](https://static.nanoka.cc/zzz/3.3/en/item.json) · [3](https://static.nanoka.cc/zzz/3.3/ja/item.json) · [4](https://static.nanoka.cc/zzz/3.3/zh/item.json)
 
 
+### item:110012
+
+| 한국어 | English | 日本語 | 简体中文 |
+|---|---|---|---|
+| 재앙의 날의 흉인 [공식 / Official / 正式 / 官方] | Doomsday Blade [공식 / Official / 正式 / 官方] | 太陽を奪う凶刃 [공식 / Official / 正式 / 官方] | 劫日凶刃 [공식 / Official / 正式 / 官方] |
+
+<details><summary>추가 언어 / More languages / その他の言語 / 其他语言</summary>
+
+| Language | Name |
+|---|---|
+| 繁體中文 (zh-Hant) | — |
+| Deutsch (de) | — |
+| Français (fr) | — |
+| Español (es) | — |
+| Português (pt) | — |
+| Русский (ru) | — |
+| ไทย (th) | — |
+| Tiếng Việt (vi) | — |
+| Bahasa Indonesia (id) | — |
+
+</details>
+
+- ID: item:110012 · Status: prerelease · autoUse: true
+- [태그 / Tags / タグ / 标签](../TAGS.md): 공식 / Official / 正式 / 官方
+- 입력 별칭 / Input aliases / 入力別名 / 输入别名 [공식 / Official / 正式 / 官方]: 재앙의 날의 흉인 · 재앙의날의흉인 · Doomsday Blade · 太陽を奪う凶刃 · 劫日凶刃
+- 의미 / Meaning / 意味 / 含义: 젠레스 존 제로 material 명칭. 동일 원본 항목의 언어별 표기를 연결함.
+- 적용 규칙 / Usage rule / 適用規則 / 使用规则: 게임 문맥에서 해당 항목을 뜻할 때만 적용. 일반 단어와 동명이의 항목은 문맥으로 구분한다.
+- 출처 / Sources / 出典 / 来源: [1](https://static.nanoka.cc/zzz/3.4.12+20888497/ko/item.json) · [2](https://static.nanoka.cc/zzz/3.4.12+20888497/en/item.json) · [3](https://static.nanoka.cc/zzz/3.4.12+20888497/ja/item.json) · [4](https://static.nanoka.cc/zzz/3.4.12+20888497/zh/item.json)
+
+
+### item:110517
+
+| 한국어 | English | 日本語 | 简体中文 |
+|---|---|---|---|
+| 고차원 데이터: 저열한 꿈의 베일 [공식 / Official / 正式 / 官方] | Higher Dimensional Data: Tattered Dreamveil [공식 / Official / 正式 / 官方] | 高次元データ：朽ちた夢のベール [공식 / Official / 正式 / 官方] | 高维数据：劣梦残纱 [공식 / Official / 正式 / 官方] |
+
+<details><summary>추가 언어 / More languages / その他の言語 / 其他语言</summary>
+
+| Language | Name |
+|---|---|
+| 繁體中文 (zh-Hant) | — |
+| Deutsch (de) | — |
+| Français (fr) | — |
+| Español (es) | — |
+| Português (pt) | — |
+| Русский (ru) | — |
+| ไทย (th) | — |
+| Tiếng Việt (vi) | — |
+| Bahasa Indonesia (id) | — |
+
+</details>
+
+- ID: item:110517 · Status: prerelease · autoUse: true
+- [태그 / Tags / タグ / 标签](../TAGS.md): 공식 / Official / 正式 / 官方
+- 입력 별칭 / Input aliases / 入力別名 / 输入别名 [공식 / Official / 正式 / 官方]: 고차원 데이터: 저열한 꿈의 베일 · 고차원데이터:저열한꿈의베일 · Higher Dimensional Data: Tattered Dreamveil · 高次元データ：朽ちた夢のベール · 高维数据：劣梦残纱
+- 의미 / Meaning / 意味 / 含义: 젠레스 존 제로 material 명칭. 동일 원본 항목의 언어별 표기를 연결함.
+- 적용 규칙 / Usage rule / 適用規則 / 使用规则: 게임 문맥에서 해당 항목을 뜻할 때만 적용. 일반 단어와 동명이의 항목은 문맥으로 구분한다.
+- 출처 / Sources / 出典 / 来源: [1](https://static.nanoka.cc/zzz/3.4.12+20888497/ko/item.json) · [2](https://static.nanoka.cc/zzz/3.4.12+20888497/en/item.json) · [3](https://static.nanoka.cc/zzz/3.4.12+20888497/ja/item.json) · [4](https://static.nanoka.cc/zzz/3.4.12+20888497/zh/item.json)
+
+
 [←](./material-2.md) · [분류 / Categories / 分類 / 分类](../BROWSE.md) · [전체 / Index / 全件 / 全部](../INDEX.md)
