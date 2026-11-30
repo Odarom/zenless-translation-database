@@ -3,6 +3,17 @@
   "description": "공식 명칭과 구분해 관리하는 약어·커뮤니티 표현. 사용자 제공 또는 확인한 출처를 기록하며 build-glossary.js가 원본 명칭 자료와 병합합니다.",
   "entries": [
     {
+      "id": "rupture-korean-phonetic-aliases",
+      "targetId": "specialty:rupture",
+      "aliases": ["럽쳐", "럽처"],
+      "meaning": "Rupture 특성의 한국어 음차 입력 표현.",
+      "rule": "게임 특성·에이전트·W-엔진·파티 구성 문맥의 럽쳐·럽처는 명파(Rupture)를 뜻한다. 미야비 형상 시네마 4단계의 이름 동상(Rupture)이나 마인드스케이프로 바꾸지 않는다. 해당 특성을 가리키는 경우 언어별 공식 이름을 사용하고 음차는 인식 별칭으로만 둔다.",
+      "status": "user-provided",
+      "reviewedAt": "2026-11-30",
+      "sources": ["사용자 제공 음차 표현 및 영어 공식 특성명 https://zenless.hoyoverse.com/en-us/news/156655"],
+      "communityPreferredDrafts": {"zh-Hant":null,"de":null,"fr":null,"es":null,"pt":null,"ru":null,"th":null,"vi":null,"id":null}
+    },
+    {
       "id": "ye-shunguang-short-names",
       "targetId": "character:1431",
       "aliases": [

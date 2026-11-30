@@ -11,7 +11,7 @@
     "enemy": 286,
     "character-mechanic": 62,
     "combat-mechanic": 8,
-    "contextual-term": 109,
+    "contextual-term": 110,
     "currency": 13,
     "material": 137,
     "skill": 1119,
@@ -89729,7 +89729,7 @@
         "zh-CN": "皲裂"
       },
       "meaning": "젠레스 존 제로 mindscape-name 명칭. 동일 원본 항목의 언어별 표기를 연결함.",
-      "rule": "게임 문맥에서 해당 항목을 뜻할 때만 적용. 일반 단어와 동명이의 항목은 문맥으로 구분한다.",
+      "rule": "호시미 미야비의 형상 시네마 4단계 고유 명칭을 실제로 지칭할 때만 적용한다. Rupture가 에이전트 특성·조합·W-엔진·명파 딜러를 뜻하는 경우 specialty:rupture의 공식 명칭 명파를 사용한다. 미야비가 대화에 등장했다는 이유만으로 Rupture를 동상으로 바꾸거나 4돌을 추정하지 않는다. 일반적인 파열이나 얼음 관련 효과도 이 고유 이름으로 치환하지 않는다.",
       "status": "source-matched",
       "releaseStatus": "live",
       "releaseVersion": "3.3",
@@ -223519,6 +223519,78 @@
       }
     },
     {
+      "id": "specialty:rupture",
+      "category": "contextual-term",
+      "aliases": [
+        "명파",
+        "Rupture",
+        "命破",
+        "럽쳐",
+        "럽처"
+      ],
+      "preferred": {
+        "ko": "명파",
+        "en": "Rupture",
+        "ja": "命破",
+        "zh-CN": "命破"
+      },
+      "meaning": "젠레스 존 제로 에이전트 및 W-엔진의 명파(Rupture) 특성.",
+      "rule": "에이전트 특성·직군·조합·명파 딜러·전용 지원·W-엔진·장비·육성 재료 문맥의 명파/Rupture/命破는 해당 특성을 뜻한다. 영어는 Rupture, 한국어는 명파로 옮긴다. Mindscape, 형상 시네마, 미야비 4돌의 명칭 동상(Rupture), 일반적인 파열이나 Frostbite와 혼동하지 않는다. Rupture가 단독으로 쓰인 게임 특성 문맥에서는 명파로 해석한다. 미야비 4돌의 고유 이름을 명시하는 경우에만 talent:1091:4를 검토한다. 일반 대화의 파열·단절은 이 특성으로 치환하지 않는다. 원문에 없는 성능·수치·직군을 추가하지 않는다.",
+      "status": "source-supported-curated",
+      "sourceVersion": "2.0",
+      "retrievedAt": "2026-11-30",
+      "sources": [
+        "https://zenless.hoyoverse.com/ko-kr/news/156655",
+        "https://zenless.hoyoverse.com/en-us/news/156655",
+        "https://zenless.hoyoverse.com/ja-jp/news/162496",
+        "https://zenless.hoyoverse.com/zh-cn/news/156655"
+      ],
+      "sourceNotes": "제작사 정식 채널 공지에서 의현 및 전용 W-엔진의 네 언어 특성 명칭을 대조했다.",
+      "communityRule": "게임 특성·에이전트·W-엔진·파티 구성 문맥의 럽쳐·럽처는 명파(Rupture)를 뜻한다. 미야비 형상 시네마 4단계의 이름 동상(Rupture)이나 마인드스케이프로 바꾸지 않는다. 해당 특성을 가리키는 경우 언어별 공식 이름을 사용하고 음차는 인식 별칭으로만 둔다.",
+      "communitySources": [
+        "사용자 제공 음차 표현 및 영어 공식 특성명 https://zenless.hoyoverse.com/en-us/news/156655"
+      ],
+      "communityPreferredDrafts": {
+        "zh-Hant": null,
+        "de": null,
+        "fr": null,
+        "es": null,
+        "pt": null,
+        "ru": null,
+        "th": null,
+        "vi": null,
+        "id": null
+      },
+      "communityReviewedAt": "2026-11-30",
+      "tags": [
+        "official",
+        "unofficial"
+      ],
+      "classification": {
+        "version": 1,
+        "names": {
+          "ko": "official",
+          "en": "official",
+          "ja": "official",
+          "zh-CN": "official"
+        },
+        "aliases": {
+          "official": [
+            "명파",
+            "Rupture",
+            "命破"
+          ],
+          "unofficial": [
+            "럽쳐",
+            "럽처"
+          ],
+          "needs-review": []
+        }
+      },
+      "releaseStatus": "live",
+      "releaseVersion": "3.3"
+    },
+    {
       "id": "mode:deadly-assault",
       "category": "game-mode",
       "aliases": [
@@ -237073,18 +237145,18 @@
   "classificationVersion": 1,
   "classificationCounts": {
     "entries": {
-      "official": 2422,
-      "unofficial": 70,
+      "official": 2423,
+      "unofficial": 71,
       "needs-review": 23
     },
     "names": {
-      "official": 26482,
+      "official": 26486,
       "unofficial": 76,
       "needs-review": 71
     },
     "aliases": {
-      "official": 36682,
-      "unofficial": 349,
+      "official": 36685,
+      "unofficial": 351,
       "needs-review": 59
     },
     "communityOutputs": {
@@ -237094,7 +237166,7 @@
     }
   },
   "betaVersion": "3.4.12+20888497",
-  "checkedAt": "2026-11-30T03:24:21.425Z",
+  "checkedAt": "2026-11-30T03:52:27.992Z",
   "textLanguages": [
     "ko",
     "en",
@@ -237111,10 +237183,10 @@
     "id"
   ],
   "localizationCoverage": {
-    "ko": 2457,
-    "en": 2458,
-    "ja": 2456,
-    "zh-CN": 2456,
+    "ko": 2458,
+    "en": 2459,
+    "ja": 2457,
+    "zh-CN": 2457,
     "zh-Hant": 1868,
     "de": 1868,
     "fr": 1868,

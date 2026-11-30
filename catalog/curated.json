@@ -3,6 +3,19 @@
   "description": "자동 수집 범위 밖의 게임 명칭을 출처와 대조해 보완한 항목. 커뮤니티 약어는 community.json에서 별도로 관리합니다.",
   "entries": [
     {
+      "id": "specialty:rupture",
+      "category": "contextual-term",
+      "aliases": ["명파", "Rupture", "命破"],
+      "preferred": {"ko": "명파", "en": "Rupture", "ja": "命破", "zh-CN": "命破"},
+      "meaning": "젠레스 존 제로 에이전트 및 W-엔진의 명파(Rupture) 특성.",
+      "rule": "에이전트 특성·직군·조합·명파 딜러·전용 지원·W-엔진·장비·육성 재료 문맥의 명파/Rupture/命破는 해당 특성을 뜻한다. 영어는 Rupture, 한국어는 명파로 옮긴다. Mindscape, 형상 시네마, 미야비 4돌의 명칭 동상(Rupture), 일반적인 파열이나 Frostbite와 혼동하지 않는다. Rupture가 단독으로 쓰인 게임 특성 문맥에서는 명파로 해석한다. 미야비 4돌의 고유 이름을 명시하는 경우에만 talent:1091:4를 검토한다. 일반 대화의 파열·단절은 이 특성으로 치환하지 않는다. 원문에 없는 성능·수치·직군을 추가하지 않는다.",
+      "status": "source-supported-curated",
+      "sourceVersion": "2.0",
+      "retrievedAt": "2026-11-30",
+      "sources": ["https://zenless.hoyoverse.com/ko-kr/news/156655", "https://zenless.hoyoverse.com/en-us/news/156655", "https://zenless.hoyoverse.com/ja-jp/news/162496", "https://zenless.hoyoverse.com/zh-cn/news/156655"],
+      "sourceNotes": "제작사 정식 채널 공지에서 의현 및 전용 W-엔진의 네 언어 특성 명칭을 대조했다."
+    },
+    {
       "id": "designation:enchainer",
       "category": "combat-mechanic",
       "aliases": ["결사", "Enchainer", "結使", "结使"],

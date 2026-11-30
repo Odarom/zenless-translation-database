@@ -1370,6 +1370,38 @@ One ID represents one concept. Names, input aliases and community-style output h
 - 출처 / Sources / 出典 / 来源: [1](https://static.nanoka.cc/zzz/3.3/ko/noun.json) · [2](https://static.nanoka.cc/zzz/3.3/en/noun.json) · [3](https://static.nanoka.cc/zzz/3.3/ja/noun.json) · [4](https://static.nanoka.cc/zzz/3.3/zh/noun.json)
 
 
+### specialty:rupture
+
+| 한국어 | English | 日本語 | 简体中文 |
+|---|---|---|---|
+| 명파 [공식 / Official / 正式 / 官方] | Rupture [공식 / Official / 正式 / 官方] | 命破 [공식 / Official / 正式 / 官方] | 命破 [공식 / Official / 正式 / 官方] |
+
+<details><summary>추가 언어 / More languages / その他の言語 / 其他语言</summary>
+
+| Language | Name |
+|---|---|
+| 繁體中文 (zh-Hant) | — |
+| Deutsch (de) | — |
+| Français (fr) | — |
+| Español (es) | — |
+| Português (pt) | — |
+| Русский (ru) | — |
+| ไทย (th) | — |
+| Tiếng Việt (vi) | — |
+| Bahasa Indonesia (id) | — |
+
+</details>
+
+- ID: specialty:rupture · Status: live · autoUse: true
+- [태그 / Tags / タグ / 标签](../TAGS.md): 공식 / Official / 正式 / 官方 · 비공식 / Unofficial / 非公式 / 非官方
+- 입력 별칭 / Input aliases / 入力別名 / 输入别名 [공식 / Official / 正式 / 官方]: 명파 · Rupture · 命破
+- 입력 별칭 / Input aliases / 入力別名 / 输入别名 [비공식 / Unofficial / 非公式 / 非官方]: 럽쳐 · 럽처
+- 의미 / Meaning / 意味 / 含义: 젠레스 존 제로 에이전트 및 W-엔진의 명파(Rupture) 특성.
+- 적용 규칙 / Usage rule / 適用規則 / 使用规则: 에이전트 특성·직군·조합·명파 딜러·전용 지원·W-엔진·장비·육성 재료 문맥의 명파/Rupture/命破는 해당 특성을 뜻한다. 영어는 Rupture, 한국어는 명파로 옮긴다. Mindscape, 형상 시네마, 미야비 4돌의 명칭 동상(Rupture), 일반적인 파열이나 Frostbite와 혼동하지 않는다. Rupture가 단독으로 쓰인 게임 특성 문맥에서는 명파로 해석한다. 미야비 4돌의 고유 이름을 명시하는 경우에만 talent:1091:4를 검토한다. 일반 대화의 파열·단절은 이 특성으로 치환하지 않는다. 원문에 없는 성능·수치·직군을 추가하지 않는다.
+- 약어 규칙 / Shorthand rule / 略語規則 / 简称规则: 게임 특성·에이전트·W-엔진·파티 구성 문맥의 럽쳐·럽처는 명파(Rupture)를 뜻한다. 미야비 형상 시네마 4단계의 이름 동상(Rupture)이나 마인드스케이프로 바꾸지 않는다. 해당 특성을 가리키는 경우 언어별 공식 이름을 사용하고 음차는 인식 별칭으로만 둔다.
+- 출처 / Sources / 出典 / 来源: [1](https://zenless.hoyoverse.com/ko-kr/news/156655) · [2](https://zenless.hoyoverse.com/en-us/news/156655) · [3](https://zenless.hoyoverse.com/ja-jp/news/162496) · [4](https://zenless.hoyoverse.com/zh-cn/news/156655)
+
+
 ### specialty:armorer
 
 | 한국어 | English | 日本語 | 简体中文 |
@@ -1489,36 +1521,6 @@ One ID represents one concept. Names, input aliases and community-style output h
 - 의미 / Meaning / 意味 / 含义: 로스캘리퍼 스토리에 등장한 인물 Eldreda Sunbringer의 이름. 이 항목은 기존 NPC의 명칭 대응만 보완한다.
 - 적용 규칙 / Usage rule / 適用規則 / 使用规则: 해당 인물을 지칭하는 문맥에서 언어별 preferred 이름을 적용하고 일반 명사·식물 이름 등 동음이의어에는 적용하지 않는다. 짧은 이름에는 짧은 현지화 이름을 쓰며, 원문에 Sunbringer/태양을 가져온 자/サンブリンガー/挽昼 호칭이 있으면 그 호칭을 보존한다. 다른 두 인물이나 원래의 Sunbringer와 이름을 합치지 않는다. 이름만으로 미출시 플레이어블 특성·속성·스킬·전투 성능을 보충하거나 확정하지 않는다. 등장 비중이라는 표현만으로 스토리 분량이나 전투 기여도 중 하나를 임의로 확정하지 않는다.
 - 출처 / Sources / 出典 / 来源: [1](https://www.youtube.com/watch?v=oOgREhYTMLw) · [2](https://www.hoyolab.com/article/47172014) · [3](https://zenless-zone-zero.fandom.com/wiki/Eldreda_Sunbringer)
-
-
-### npc:truvia
-
-| 한국어 | English | 日本語 | 简体中文 |
-|---|---|---|---|
-| 트루비아 [공식 / Official / 正式 / 官方] | Truvia [공식 / Official / 正式 / 官方] | トリヴィア [공식 / Official / 正式 / 官方] | 特里薇亚 [공식 / Official / 正式 / 官方] |
-
-<details><summary>추가 언어 / More languages / その他の言語 / 其他语言</summary>
-
-| Language | Name |
-|---|---|
-| 繁體中文 (zh-Hant) | — |
-| Deutsch (de) | — |
-| Français (fr) | — |
-| Español (es) | — |
-| Português (pt) | — |
-| Русский (ru) | — |
-| ไทย (th) | — |
-| Tiếng Việt (vi) | — |
-| Bahasa Indonesia (id) | — |
-
-</details>
-
-- ID: npc:truvia · Status: live · autoUse: true
-- [태그 / Tags / タグ / 标签](../TAGS.md): 공식 / Official / 正式 / 官方
-- 입력 별칭 / Input aliases / 入力別名 / 输入别名 [공식 / Official / 正式 / 官方]: 트루비아 · Truvia · トリヴィア · 特里薇亚
-- 의미 / Meaning / 意味 / 含义: 정식 스토리 및 적 도감에 등장하는 Truvia의 짧은 인명.
-- 적용 규칙 / Usage rule / 適用規則 / 使用规则: 이 인물을 가리키는 문맥에서 짧은 이름은 짧은 현지화 인명으로 옮긴다. Truvia/트루비아만 있는 문장을 에테르 이형체·트루비아나 참월자 등 다른 전체 표제로 자동 확장하지 않는다. 에테르 이형체 등의 수식어가 원문에 있으면 보존하고, 이름만으로 플레이어블 에이전트 출시·특성·속성·능력·스토리 사실을 추가하지 않는다.
-- 출처 / Sources / 出典 / 来源: [1](https://zenless.hoyoverse.com/en-us/news/167015) · [2](https://static.nanoka.cc/zzz/3.3/monster.json) · [3](https://zenless-zone-zero.fandom.com/wiki/Truvia)
 
 
 [←](./contextual-term-1.md) · [분류 / Categories / 分類 / 分类](../BROWSE.md) · [전체 / Index / 全件 / 全部](../INDEX.md) · [→](./contextual-term-3.md)

@@ -6,7 +6,10 @@
     "url": "https://static.nanoka.cc/manifest.json",
     "observedLive": "3.3",
     "observedLatest": "3.5.0+20904810",
-    "checkedAt": "2026-11-30T03:24:21.425Z"
+    "checkedAt": "2026-11-30T03:52:27.992Z",
+    "selection": "existing-versions",
+    "selectedLive": "3.3",
+    "selectedBeta": "3.4.12+20888497"
   },
   "sources": [
     {

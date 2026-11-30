@@ -811,6 +811,7 @@ Use browser Find (Ctrl+F) for names in the four base languages and community out
 | [monster:30046](terms/enemy-3.md#monster30046) | 명 받은 자·「테러 랩터」 | The Decider - Terror Raptor | テラー・ラプトル・「エグゼキューター」 | 遴命者·「骇鸟」 |  | live | official |
 | [talent:1301:5](terms/mindscape-name-4.md#talent13015) | 명계의 동전 | Ferry Toll | 冥府の記念コイン | 渡河的钱币 |  | live | official |
 | [talent:1471:6](terms/mindscape-name-6.md#talent14716) | 명왕의 강림 | Descended Vidyaraja | 明王降世 | 降世明王 |  | live | official |
+| [specialty:rupture](terms/contextual-term-2.md#specialtyrupture) | 명파 | Rupture | 命破 | 命破 |  | live | official · unofficial |
 | [item:101015](terms/material-2.md#item101015) | 명파 부품 | Rupture Component | 命破キット | 命破组件 |  | live | official |
 | [community:mindscape-0](terms/community-1.md#communitymindscape-0) | 명함 | M0 | 無凸 | 0影 |  | live | unofficial |
 | [community:m0w1-build](terms/community-1.md#communitym0w1-build) | 명함과 전용 W-엔진 1단계 | M0 with a signature W-Engine at overclock level 1 | M0W1 | M0W1 | ko: 명전 · en: M0W1 · ja: M0W1 · zh-CN: M0W1 | live | unofficial · needs-review |
@@ -1916,7 +1917,7 @@ Use browser Find (Ctrl+F) for names in the four base languages and community out
 | [monster:10009](terms/enemy-1.md#monster10009) | 투척 엽병 | Grenadier Jaegers | 擲弾猟兵 | 掷弹猎兵 |  | live | official |
 | [monster:30023](terms/enemy-3.md#monster30023) | 트라키안 | Thracian | トラキアン | 色雷斯人 |  | live | official |
 | [talent:1281:3](terms/mindscape-name-4.md#talent12813) | 트럭 전문가 | Truck Expert | トラックのプロ | 卡车专家 |  | live | official |
-| [npc:truvia](terms/contextual-term-2.md#npctruvia) | 트루비아 | Truvia | トリヴィア | 特里薇亚 |  | live | official |
+| [npc:truvia](terms/contextual-term-3.md#npctruvia) | 트루비아 | Truvia | トリヴィア | 特里薇亚 |  | live | official |
 | [talent:1241:5](terms/mindscape-name-3.md#talent12415) | 특근 경력 | Special Ops Experience | 特務の経験 | 特勤经验 |  | live | official |
 | [noun:4000058](terms/contextual-term-3.md#noun4000058) | 특성 | Specialty | 特性 | 特性 |  | prerelease | official |
 | [combat:special-attack](terms/combat-action-1.md#combatspecial-attack) | 특수 스킬 | Special Attack | 特殊スキル | 特殊技 |  | live | official |

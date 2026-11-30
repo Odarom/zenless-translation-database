@@ -20,6 +20,36 @@ One ID represents one concept. Names, input aliases and community-style output h
 
 同一ID代表同一概念。请区分语言名称、输入匹配别名与社区风格输出。含义及规则保留DB原文，目前主要为韩语；不编造缺失名称。prerelease表示既有未发布资料，autoUse:false表示不自动引用。live不等于制作方直接审核。
 
+### npc:truvia
+
+| 한국어 | English | 日本語 | 简体中文 |
+|---|---|---|---|
+| 트루비아 [공식 / Official / 正式 / 官方] | Truvia [공식 / Official / 正式 / 官方] | トリヴィア [공식 / Official / 正式 / 官方] | 特里薇亚 [공식 / Official / 正式 / 官方] |
+
+<details><summary>추가 언어 / More languages / その他の言語 / 其他语言</summary>
+
+| Language | Name |
+|---|---|
+| 繁體中文 (zh-Hant) | — |
+| Deutsch (de) | — |
+| Français (fr) | — |
+| Español (es) | — |
+| Português (pt) | — |
+| Русский (ru) | — |
+| ไทย (th) | — |
+| Tiếng Việt (vi) | — |
+| Bahasa Indonesia (id) | — |
+
+</details>
+
+- ID: npc:truvia · Status: live · autoUse: true
+- [태그 / Tags / タグ / 标签](../TAGS.md): 공식 / Official / 正式 / 官方
+- 입력 별칭 / Input aliases / 入力別名 / 输入别名 [공식 / Official / 正式 / 官方]: 트루비아 · Truvia · トリヴィア · 特里薇亚
+- 의미 / Meaning / 意味 / 含义: 정식 스토리 및 적 도감에 등장하는 Truvia의 짧은 인명.
+- 적용 규칙 / Usage rule / 適用規則 / 使用规则: 이 인물을 가리키는 문맥에서 짧은 이름은 짧은 현지화 인명으로 옮긴다. Truvia/트루비아만 있는 문장을 에테르 이형체·트루비아나 참월자 등 다른 전체 표제로 자동 확장하지 않는다. 에테르 이형체 등의 수식어가 원문에 있으면 보존하고, 이름만으로 플레이어블 에이전트 출시·특성·속성·능력·스토리 사실을 추가하지 않는다.
+- 출처 / Sources / 出典 / 来源: [1](https://zenless.hoyoverse.com/en-us/news/167015) · [2](https://static.nanoka.cc/zzz/3.3/monster.json) · [3](https://zenless-zone-zero.fandom.com/wiki/Truvia)
+
+
 ### noun:3000041
 
 | 한국어 | English | 日本語 | 简体中文 |

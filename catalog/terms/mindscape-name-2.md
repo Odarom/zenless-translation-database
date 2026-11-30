@@ -76,7 +76,7 @@ One ID represents one concept. Names, input aliases and community-style output h
 - [태그 / Tags / タグ / 标签](../TAGS.md): 공식 / Official / 正式 / 官方
 - 입력 별칭 / Input aliases / 入力別名 / 输入别名 [공식 / Official / 正式 / 官方]: 동상 · Rupture · 皸裂 · 皲裂
 - 의미 / Meaning / 意味 / 含义: 젠레스 존 제로 mindscape-name 명칭. 동일 원본 항목의 언어별 표기를 연결함.
-- 적용 규칙 / Usage rule / 適用規則 / 使用规则: 게임 문맥에서 해당 항목을 뜻할 때만 적용. 일반 단어와 동명이의 항목은 문맥으로 구분한다.
+- 적용 규칙 / Usage rule / 適用規則 / 使用规则: 호시미 미야비의 형상 시네마 4단계 고유 명칭을 실제로 지칭할 때만 적용한다. Rupture가 에이전트 특성·조합·W-엔진·명파 딜러를 뜻하는 경우 specialty:rupture의 공식 명칭 명파를 사용한다. 미야비가 대화에 등장했다는 이유만으로 Rupture를 동상으로 바꾸거나 4돌을 추정하지 않는다. 일반적인 파열이나 얼음 관련 효과도 이 고유 이름으로 치환하지 않는다.
 - 출처 / Sources / 出典 / 来源: [1](https://static.nanoka.cc/zzz/3.3/ko/character/1091.json) · [2](https://static.nanoka.cc/zzz/3.3/en/character/1091.json) · [3](https://static.nanoka.cc/zzz/3.3/ja/character/1091.json) · [4](https://static.nanoka.cc/zzz/3.3/zh/character/1091.json)
 
 
